@@ -56,6 +56,12 @@
     twitter: https://twitter.com/quobbe
     bluesky: # no account
 
+"Eilles-Chan-Way":
+    firstname: Stéphane
+    position: Pre-doc
+    profilepic: stephane_eilles-chan-way.jpg
+    bib_firstname: ["Stéphane", "Stephane", "S."]
+
 "Galaaoui":
     firstname: Salma
     position: PhD Student W/ ENPC
@@ -100,6 +106,12 @@
     position: Postdoc
     profilepic: marc_lafon.jpg
     url: https://marclafon.github.io/
+
+"Lequeux":
+    firstname: Marlone
+    position: Pre-doc
+    profilepic: marlone_lequeux.jpg
+    bib_firstname: ["Marlone", "M."]
 
 "Letzelter":
     firstname: Victor
@@ -173,6 +185,16 @@
   profilepic: elias_ramzi.png
   url: https://elias-ramzi.github.io/
   scholar: https://scholar.google.com/citations?user=mbfTD_UAAAAJ
+
+"Romac":
+    firstname: Clément
+    position: Postdoc
+    profilepic: clement_romac.jpg
+    bib_firstname: ["Clément", "Clement", "C."]
+    url: https://clementromac.github.io/
+    scholar: https://scholar.google.fr/citations?user=L7YK6t0AAAAJ
+    github: https://github.com/ClementRomac
+    twitter: https://twitter.com/ClementRomac
 
 "Samet":
     firstname: Nermin
@@ -458,7 +480,7 @@
     twitter: https://twitter.com/gillespuy
     bluesky: https://bsky.app/profile/gillespuy.bsky.social
     alumni: True
-    alumni_now:
+    alumni_now: now at Meta
 
 "Rebut":
     firstname: Julien
@@ -485,7 +507,7 @@
     profilepic: tristan_schultz.jpg
     bib_firstname: ["Tristan", "T."]
     alumni: True
-    alumni_now: now at Valeo DSIS
+    alumni_now: now at Air Liquide
 
 "Siméoni":
     firstname: Oriane
