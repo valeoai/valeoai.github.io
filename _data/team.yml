@@ -144,6 +144,9 @@
     scholar: https://scholar.google.com/citations?user=Ur0vgfMAAAAJ&hl=en
     twitter: https://twitter.com/mtmthh
     bluesky: https://bsky.app/profile/t-martyniuk.bsky.social
+    alumni_phd: True
+    alumni: True
+    phd_defense: 2026
 
 "Meddahi":
    firstname: Lounes
