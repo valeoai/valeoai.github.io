@@ -7,11 +7,20 @@ categories: [driving, reinforcement-learning, open-source, simulation]
 title: "OpenGigaflow: opening up self-driving research, together"
 permalink: /posts/opengigaflow
 hide: false
+image: assets/img/posts/opengigaflow/selfplay_town10.jpg
 ---
 
 Last year, Apple's [GIGAFLOW](https://arxiv.org/abs/2502.03349) showed that a car can learn to drive in simulation by practicing with copies of itself. It needed no human driving data. This result inspired many of us, but it was hard and expensive to reproduce.
 
 Today, we are happy to share [OpenGigaflow](https://opengigaflow.github.io/). It includes a fast driving simulator, the training code, and three trained models, all open source. A full training run takes about 26 hours on one server with 8 GPUs. Without training on the test benchmarks, our models come close to the best published results on nuPlan and CARLA. You can find the results in our [announcement](https://opengigaflow.github.io/blog/announcing-opengigaflow.html).
+
+<div align="center">
+  <video width="100%" controls autoplay loop muted playsinline>
+    <source src="{{ site.baseurl }}/assets/img/posts/opengigaflow/selfplay_town10_150_agents.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</div>
+<div class="caption">Self-play in CARLA Town 10 with 150 agents, seen from above at 2x speed. The same model drives every car.</div>
 
 ### Built together
 
@@ -28,6 +37,14 @@ But self-driving cars will share the road with all of us. We believe a technolog
 ### Trust needs access
 
 Driving AI makes decisions that affect people's safety. To trust a model, people need to be able to test it.
+
+<div align="center">
+  <video width="100%" controls autoplay loop muted playsinline>
+    <source src="{{ site.baseurl }}/assets/img/posts/opengigaflow/pedestrian_darts_out.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</div>
+<div class="caption">One of our scenario tests. A pedestrian (small orange box) steps out between parked cars, and the model (white car) brakes.</div>
 
 With an open model, anyone can check the results, look for failures, and suggest fixes. Openness alone does not make a model safe, but it lets many more people help make it safer. That is why we share the models themselves.
 
