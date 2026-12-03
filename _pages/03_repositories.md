@@ -134,13 +134,8 @@ nav_order: 3
 {% if site.data.repositories.github_repos %}
 <h2 class="repos-section-title">All open-source releases</h2>
 <div class="repositories repo-grid">
-  {% for repo in site.data.repositories.pinned_repos %}
-    {% include repository/repo.html repository=repo %}
-  {% endfor %}
   {% for repo in site.data.repositories.github_repos %}
-    {% unless site.data.repositories.pinned_repos contains repo %}
-      {% include repository/repo.html repository=repo %}
-    {% endunless %}
+    {% include repository/repo.html repository=repo %}
   {% endfor %}
 </div>
 {% endif %}
