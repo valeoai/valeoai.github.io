@@ -12,7 +12,7 @@ image: assets/img/posts/opengigaflow/selfplay_town10.jpg
 
 Last year, Apple's [GIGAFLOW](https://arxiv.org/abs/2502.03349) showed that a car can learn to drive in simulation by practicing with copies of itself. It needed no human driving data. This result inspired many of us, but it was hard and expensive to reproduce.
 
-Today, we are happy to share [OpenGigaflow](https://opengigaflow.github.io/). It includes a fast driving simulator, the training code, and three trained models, all open source. A full training run takes about 26 hours on one server with 8 GPUs. Without training on the test benchmarks, our models come close to the best published results on nuPlan and CARLA. You can find the results in our [announcement](https://opengigaflow.github.io/blog/announcing-opengigaflow.html).
+Today, we are happy to share [OpenGigaflow](https://opengigaflow.github.io/). It includes a fast driving simulator, the training code, and a trained model, all open source. A full training run takes about 26 hours on one server with 8 GPUs. Without training on the test benchmarks, our model comes close to the best published results on nuPlan and CARLA. You can find the results in our [announcement](https://opengigaflow.github.io/blog/announcing-opengigaflow.html).
 
 <div align="center">
   <video width="100%" controls autoplay loop muted playsinline>
@@ -46,10 +46,10 @@ Driving AI makes decisions that affect people's safety. To trust a model, people
 </div>
 <div class="caption">One of our scenario tests. A pedestrian (small orange box) steps out between parked cars, and the model (white car) brakes.</div>
 
-With an open model, anyone can check the results, look for failures, and suggest fixes. Openness alone does not make a model safe, but it lets many more people help make it safer. That is why we share the models themselves.
+With an open model, anyone can check the results, look for failures, and suggest fixes. Openness alone does not make a model safe, but it lets many more people help make it safer. That is why we share the model itself.
 
-Our models still make mistakes, and they drive in a simplified world, without cameras or other sensors. They are a starting point for research, not a finished self-driving system.
+Our model still makes mistakes, and it drives in a simplified world, without cameras or other sensors. It is a starting point for research, not a finished self-driving system.
 
-So please try them, break them, and tell us what you find. The [code and models](https://github.com/OpenGigaflow/OpenGigaflow) are free to use under the Apache 2.0 license.
+So please try it, break it, and tell us what you find. The [code and model](https://github.com/OpenGigaflow/OpenGigaflow) are free to use under the Apache 2.0 license.
 
 *\* Equal contribution with Bernhard Jaeger (KE:SAI). OpenGigaflow was built with Bernhard Jaeger, Aditya Gupta, Riccardo Savorgnan, Yvonne Wu, Pragnay Mandavilli, Andreas Geiger and Eugene Vinitsky.*
