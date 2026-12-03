@@ -18,6 +18,12 @@ datasets:
   - { name: VASAD,            repo: palanglois/vasad }
   - { name: Valeo Near-Field, repo: valeoai/Valeo_Near_Field }
 
+# Repositories pinned first in the "All open-source releases" grid, in this
+# order. Each one must also be in `github_repos` below, which keeps it in
+# the banner counts. Pinning does not change the "Featured releases" strip.
+pinned_repos:
+  - OpenGigaflow/OpenGigaflow
+
 # -----------------------------------------------------------------------------
 # Repositories
 # -----------------------------------------------------------------------------
