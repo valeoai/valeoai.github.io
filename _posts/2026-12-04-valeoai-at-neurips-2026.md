@@ -5,11 +5,12 @@ categories: [driving, 3d-perception, foundation, generative-model, reliability, 
 title: "valeo.ai at NeurIPS 2026"
 permalink: /posts/neurips-2026
 hide: false
+image: assets/img/posts/2026_neurips.jpg
 ---
 
 The [Neural Information Processing Systems Conference (NeurIPS)](https://neurips.cc/) is a major inter-disciplinary event that brings together researchers and practitioners in machine learning, computer vision, natural language processing, optimization, statistics, but also neuroscience, natural sciences, social sciences, etc. This year, at the 40th edition of NeurIPS, the [valeo.ai](../) team will present 7 papers in the main conference, including 2 position papers.
 
-The team will be at NeurIPS to present these works, exchange ideas, and share our exciting ongoing research. We look forward to seeing you there!
+The team will be at NeurIPS to present these works, exchange ideas, and share our exciting ongoing research. We look forward to seeing you in Paris!
 
 <!-- ![valeo.ai papers at NeurIPS 2026]({{ site.baseurl }}/assets/img/posts/2026_neurips_valeoai_papers.png){:height="100%" width="100%"} -->
 
