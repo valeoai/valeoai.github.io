@@ -1,7 +1,7 @@
 ---
 layout: publication
 title: "MCL-VLA: Multiple Choice Driving with Vision-Language-Action Models"
-image:
+image: assets/img/publications/2026_mcl_vla/mcl_vla.png
 hide: false
 category: [driving, foundation, reliability]
 authors: Amaia Cardiel, Monika Wysoczańska, Sara Meziane, Ellington Kirby, Éloi Zablocki, Elias Ramzi, Eric Gaussier
