@@ -7,25 +7,32 @@ seo_description: Past interns and visiting MSc students at valeo.ai — six-mont
 nav: true
 nav_order: 6
 ---
-
-<!---
-# Open Internship Proposals
-
-We are looking for students finishing their MSc with a solid background in computer vision and machine learning, particularly in deep learning with strong PyTorch coding skills.
-Interns work on research topics, typically for 6 months (usually spring and summer), resulting for a great part in paper submissions to top-tier conferences. Some trainees go on to do a PhD thesis in the lab.
-We currently have four exciting internship opportunities for MSc students!
-
-### How to Apply
-Send an email to the supervisors (one email per application) with the following:
-- A cover letter explaining your interest and qualifications for the topic.
-- Your CV/resume.
-- Transcripts of your grades from last year (and this year, if available).
--->
-
 <div class="interns-page">
 
 <h1 class="page-title">Internships</h1>
-<p class="page-lede">Interns work with us on open research topics for ~6 months, often resulting in top-tier publications. Many go on to do a PhD with the team. Below: former interns and visiting students, and the papers they led or contributed to.</p>
+<p class="page-lede">Interns work with us on open research topics for ~6 months, often resulting in top-tier publications. Many go on to do a PhD with the team. Below: our open positions for 2027, former interns and visiting students, and the papers they led or contributed to.</p>
+
+<h2 id="open-positions">Open internship positions <u>2027</u></h2>
+
+<p>We are looking for students finishing their MSc with a solid background in computer vision and machine learning, particularly deep learning, with strong PyTorch coding skills. Internships last about 6 months (usually spring and summer) and take place in our lab in Paris. To apply, email one of the contacts of the topic you are interested in, with a cover letter, your CV, and your transcripts (last year's, and this year's if available).</p>
+
+<div class="intern-opening">
+  <h3>Scalable Autoencoders for Driving Video Synthesis</h3>
+  <p>Build a large-scale video autoencoder (tokenizer) tailored to driving, so that latent video generators keep fine details such as traffic signs, lane markings and traffic lights. We will compare encoder, latent-space and decoder designs, and evaluate on reconstruction, probing and downstream driving tasks.</p>
+  <p class="intern-opening-contact">Contact: <a href="mailto:victor.besnier@valeo.com">Victor Besnier</a>, <a href="mailto:nermin.samet@valeo.com">Nermin Samet</a></p>
+</div>
+
+<div class="intern-opening">
+  <h3>Toward Efficient Self-Play RL for E2E Driving</h3>
+  <p>Take self-play driving policies further, from scaling laws and distillation to efficient fine-tuning, sim-to-real alignment and robustness. You will join the team behind Pictura and Argus and run self-play experiments at the scale of billions of simulation steps.</p>
+  <p class="intern-opening-contact">Contact: <a href="mailto:elias.ramzi@valeo.com">Elias Ramzi</a>, <a href="mailto:yuan.yin@valeo.com">Yuan Yin</a></p>
+</div>
+
+<div class="intern-opening">
+  <h3>Scaling the Long Tail: Agentic Corner-Case Generation for Autonomous Driving</h3>
+  <p>Use code-writing agents to stress-test and harden driving systems in simulation: a Scenario Agent that synthesizes diverse, validated long-tail scenarios, and an exploratory Rule Agent that patches a rule-based driver under a strict regression gate.</p>
+  <p class="intern-opening-contact">Contact: <a href="mailto:eloi.zablocki@valeo.com">Éloi Zablocki</a>, <a href="mailto:andrei.bursuc@valeo.com">Andrei Bursuc</a></p>
+</div>
 
 <h2>Alumni interns &amp; visiting students</h2>
 

@@ -381,6 +381,26 @@ h1.page-title,
     }
   }
 
+  // Open internship positions
+  .intern-opening {
+    margin: 1.25rem 0;
+    padding: 0.25rem 0 0.25rem 1rem;
+    border-left: 3px solid var(--global-theme-color);
+
+    h3 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin: 0 0 0.4rem 0;
+    }
+
+    p { margin-bottom: 0.4rem; }
+
+    .intern-opening-contact {
+      font-size: 0.9rem;
+      color: var(--global-text-color-light);
+    }
+  }
+
   .interns-year {
     margin-bottom: 1rem;
   }
