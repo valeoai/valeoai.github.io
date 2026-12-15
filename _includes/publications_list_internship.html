@@ -38,7 +38,7 @@
         <div id="{{entry.title}}" class="col-sm-8">
             <!-- Title -->
             <div class="title">
-            {%- if entry.blog_url %}
+            {%- if entry.blog_url and entry.use_publication_title_link != true %}
             <a href="{{ entry.blog_url }}" target="_blank" rel="noopener noreferrer">
             {%- else -%}
                 <a href="{{ entry.permalink | relative_url }}">
