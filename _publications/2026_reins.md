@@ -1,7 +1,7 @@
 ---
 layout: publication
 title: "Reins: Agentic Autonomous Driving"
-image:
+image: assets/img/publications/2026_reins/reins.png
 hide: false
 category: [driving, foundation]
 authors: Ellington Kirby, Elias Ramzi, Éloi Zablocki, Monika Wysoczańska, Amaia Cardiel, Andrei Bursuc, Alexandre Boulch
