@@ -7,7 +7,7 @@
 - slug: 3d-perception
   label: "3D Perception"
   long_label: "3D Perception and Scene Understanding"
-  image: research/axis_multi2.PNG
+  image: research/axis_3d_occany.webp
   description: >
     Autonomous vehicles rely on cameras, LiDARs, radars, and ultrasonics to
     perceive their surroundings. We study how to fuse and interpret these
@@ -39,7 +39,7 @@
 - slug: foundation
   label: "Foundation & World Models"
   long_label: "Foundation Models and World Modeling"
-  image: research/axis_wm.jpg
+  image: research/axis_wm_vatix.webp
   description: >
     Large-scale pretrained models can go beyond fixed ontologies and adapt to
     a wide variety of downstream tasks. We investigate vision and
@@ -83,7 +83,7 @@
 - slug: physical-ai
   label: "Physical AI & E2E"
   long_label: "Physical AI and End-to-End Planning"
-  image: research/axis_e2e.jpg
+  image: research/axis_e2e_argus.webp
   description: >
     Rather than treating perception and decision-making as separate modules,
     end-to-end approaches learn to map sensor inputs directly to driving
@@ -109,7 +109,7 @@
 - slug: robust
   label: "Robust & Reliable"
   long_label: "Robust, Reliable and Explainable Models"
-  image: research/axis_dependable2.PNG
+  image: research/axis_robust_preact.png
   description: >
     Safety-critical applications demand models that are resilient to
     distribution shifts, adverse conditions, and unexpected inputs. We work
