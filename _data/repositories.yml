@@ -80,6 +80,7 @@ github_repos:
   - facebookresearch/SSDD
   - valeoai/LightConvPoint
   - Victorletzelter/timeMCL
+  - valeoai/LearningByCheating
   - vobecant/DriveAndSegment
   - astra-vision/DenseMTL
   - nicolas-dufour/CAD
@@ -189,4 +190,3 @@ github_repos:
   - valeoai/Valeo_Near_Field
   - eiglerl/meta-judge
   - valeoai/HuLiGen
-  - valeoai/LearningByCheating
