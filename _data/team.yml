@@ -253,19 +253,6 @@
     scholar: https://scholar.google.com/citations?user=DGhPzZ0AAAAJ&hl
     github: https://github.com/vobecant
 
-"Vu":
-    firstname: Tuan-Hung
-    position: Senior Scientist
-    profilepic: tuan-hung_vu.jpg
-    bib_firstname: ["Tuan-Hung", "T."]
-    url: https://tuanhungvu.github.io/
-    scholar: https://scholar.google.fr/citations?user=QIHrPZQAAAAJ&hl=en
-    github: https://github.com/tuanhungvu
-    twitter: https://twitter.com/tuanhungvu89
-    bluesky: https://bsky.app/profile/tuanhungvu.bsky.social
-    alumni: True
-    alumni_now: now at VinFast
-
 "Wysoczanska":
     firstname: Monika
     position: Research Scientist
@@ -546,6 +533,19 @@
     twitter: https://x.com/shawshank_v
     alumni: True
     alumni_now: now at Qualcomm AI Research
+
+"Vu":
+    firstname: Tuan-Hung
+    position: Senior Scientist
+    profilepic: tuan-hung_vu.jpg
+    bib_firstname: ["Tuan-Hung", "T."]
+    url: https://tuanhungvu.github.io/
+    scholar: https://scholar.google.fr/citations?user=QIHrPZQAAAAJ&hl=en
+    github: https://github.com/tuanhungvu
+    twitter: https://twitter.com/tuanhungvu89
+    bluesky: https://bsky.app/profile/tuanhungvu.bsky.social
+    alumni: True
+    alumni_now: now at VinFast
 
 "Wirbel":
     firstname: Emilie
