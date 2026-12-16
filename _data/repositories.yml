@@ -45,11 +45,11 @@ github_repos:
   - valeoai/ZS3
   - aboulch/ConvPoint
   - zelaki/eqvae
-  - valeoai/ALSO
   - Sta8is/DINO-Foresight
+  - valeoai/ALSO
   - valeoai/OccAny
-  - valeoai/ConfidNet
   - valeoai/VideoActionModel
+  - valeoai/ConfidNet
   - vita-epfl/RAP
   - valeoai/V-Max
   - valeoai/PointBeV
@@ -57,8 +57,8 @@ github_repos:
   - valeoai/carrada_dataset
   - zelaki/ReDi
   - astra-vision/PODA
-  - vobecant/POP3D
   - valeoai/NAF
+  - vobecant/POP3D
   - valeoai/DADA
   - valeoai/FLOT
   - valeoai/rangevit
@@ -68,8 +68,8 @@ github_repos:
   - valeoai/BEVContrast
   - valeoai/rainbow-iqn-apex
   - valeoai/GaussRender
-  - valeoai/FOUND
   - gkakogeorgiou/spot
+  - valeoai/FOUND
   - valeoai/Alpine
   - valeoai/Awesome-Unsupervised-Object-Localization
   - gkakogeorgiou/attmask
@@ -80,7 +80,6 @@ github_repos:
   - facebookresearch/SSDD
   - valeoai/LightConvPoint
   - Victorletzelter/timeMCL
-  - valeoai/LearningByCheating
   - vobecant/DriveAndSegment
   - astra-vision/DenseMTL
   - nicolas-dufour/CAD
@@ -88,9 +87,10 @@ github_repos:
   - PaulCouairon/DiffCut
   - mshukor/xl-vlms
   - valeoai/FKAConv
+  - valeoai/lord
   - Sta8is/FUTURIST
-  - valeoai/LaRa
   - sirkosophia/DIP
+  - valeoai/LaRa
   - lorenzovaquero/BUSCA
   - raphaelsulzer/dgnn
   - YoungXIAO13/PoseContrast
@@ -102,13 +102,13 @@ github_repos:
   - WalterSimoncini/fungivision
   - raphaelsulzer/dsrv-data
   - valeoai/SALUDA
-  - yasserben/FLOSS
   - valeoai/TOAD
+  - yasserben/FLOSS
   - davidpicard/pom
+  - valeoai/R3DPA
   - abc-125/segad
   - valeoai/obsnet
   - valeoai/3DGenZ
-  - valeoai/R3DPA
   - nasosger/MuToR
   - wysoczanska/clip-diy
   - huyvvo/BiB
@@ -118,50 +118,52 @@ github_repos:
   - valeoai/TTYD
   - valeoai/NeeDrop
   - valeoai/3D-Human-Pose-Shape-Estimation-from-LiDAR
+  - valeoai/Pictura
   - valeoai/VATIX
+  - valeoai/REPA-G
   - valeoai/Occfeat
   - valeoai/MTAF
   - SMSD75/MoSiC
-  - valeoai/REPA-G
   - astra-vision/SSC-Priors
   - valeoai/MF_aWTA
   - mshukor/ima-lmms
-  - valeoai/Pictura
   - valeoai/bravo_challenge
   - valeoai/STEEX
   - huyvvo/LOD
-  - valeoai/ESL
   - sirkosophia/V-GIFT
+  - valeoai/ESL
   - Sta8is/Re2Pix
+  - ryosuke-yamada/lam3c
   - valeoai/OCTET
   - pgodet/star_flow
   - valeoai/ReGentS
-  - ryosuke-yamada/lam3c
   - Victorletzelter/LoRA-MCL
+  - astra-vision/StableMTL
   - valeoai/diffhpe
   - valeoai/PAFUSE
   - valeoai/MFEval
   - palanglois/vasad
   - ctu-vras/let-it-flow
-  - astra-vision/StableMTL
   - valeoai/muddos
   - valeoai/MuHDi
+  - Amaia-CARDIEL/DRIV_EX
+  - valeoai/Reins
   - valeoai/UNIT
   - seamie6/SuperQuadricOcc
-  - Amaia-CARDIEL/DRIV_EX
+  - valeoai/VaViT
   - F-Barto/LiDARTouch
   - SimondeMoreau/LED
-  - valeoai/VaViT
   - zelaki/CoReDi
   - valeoai/LOSC
+  - valeoai/LOGen
   - valeoai/sfrik
   - valeoai/CAB
   - valeoai/MOCA
-  - valeoai/LOGen
   - valeoai/LLM_wrapper
   - valeoai/BEEF
   - huyvvo/OSD
   - 2ailesB/neural-parametric-solver
+  - valeoai/argus
   - Victorletzelter/code-rMCL
   - Victorletzelter/annealed_mcl
   - valeoai/valeo4cast
@@ -187,6 +189,4 @@ github_repos:
   - valeoai/Valeo_Near_Field
   - eiglerl/meta-judge
   - valeoai/HuLiGen
-  - valeoai/argus
-  - valeoai/lord
-  - valeoai/Reins
+  - valeoai/LearningByCheating
