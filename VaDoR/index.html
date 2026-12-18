@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VaDoR studies how off-policy distillation, on-policy distillation and reinforcement learning improve end-to-end planners for closed-loop driving.">
+  <meta property="og:title" content="VaDoR – Post-Training an End-to-End Planner for Closed-Loop Driving">
+  <meta property="og:description" content="A controlled study of three post-training stages and their combinations, with results across four closed-loop driving benchmarks.">
+  <meta property="og:image" content="https://valeoai.github.io/VaDoR/assets/training-overview.webp">
+  <title>VaDoR | Post-Training an End-to-End Planner for Closed-Loop Driving</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Page navigation">
+      <a class="wordmark" href="#top">VaDoR<span>.</span></a>
+      <div class="nav-links">
+        <a href="#study">Post-training</a>
+        <a href="#results">Results</a>
+        <a href="#method">Method</a>
+        <a href="#examples">Driving examples</a>
+        <a href="#citation">Citation</a>
+      </div>
+      <a class="nav-paper" href="assets/paper.pdf">Paper ↗</a>
+    </nav>
+  </header>
+  <main id="top" class="shell">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-name">VaDoR <span>Vamped Driving on Registers</span></div>
+      <h1 id="page-title">Post-Training an End-to-End Planner<br class="desktop-break"> for Closed-Loop Driving</h1>
+      <p class="hero-lede">How should we train a camera planner after imitation learning? We compare three post-training stages, measure their computational cost, and combine them to improve driving in closed loop.</p>
+      <p class="authors">
+        <a href="https://www.linkedin.com/in/yihong-xu-326285109/">Yihong Xu</a><sup>1*</sup>,
+        <a href="https://elias-ramzi.github.io/">Elias Ramzi</a><sup>1*</sup>,
+        <a href="https://clementromac.github.io/">Clément Romac</a><sup>1*</sup>,
+        <a href="https://eloiz.github.io/">&Eacute;loi Zablocki</a><sup>1</sup>,
+        <a href="https://yuan-yin.github.io/">Yuan Yin</a><sup>1</sup>,<br class="desktop-break">
+        <a href="https://ellingtonkirby.github.io/">Ellington Kirby</a><sup>1</sup>,
+        <a href="https://marclafon.github.io/">Marc Lafon</a><sup>1</sup>,
+        <a href="https://www.boulch.eu/">Alexandre Boulch</a><sup>1</sup>,
+        <a href="https://tuanhungvu.github.io/">Tuan-Hung Vu</a><sup>1</sup>,
+        <a href="https://abursuc.github.io/">Andrei Bursuc</a><sup>1</sup>,
+        <a href="https://cord.isir.upmc.fr/">Matthieu Cord</a><sup>1,2</sup>
+      </p>
+      <p class="affiliations"><sup>1</sup><a href="https://valeoai.github.io/">valeo.ai, Paris, France</a> &nbsp;·&nbsp; <sup>2</sup>Sorbonne Université, CNRS, ISIR, Paris, France<br><sup>*</sup>Core contributors</p>
+      <div class="actions">
+        <a class="button primary" href="assets/paper.pdf">Read the paper ↗</a>
+        <a class="button" href="https://github.com/valeoai/VaDoR" target="_blank" rel="noopener noreferrer">Code</a>
+        <a class="button" href="#citation">BibTeX</a>
+      </div>
+      <p class="release-note">Code and trained models will be released.</p>
+      <div class="highlights" aria-label="Key results">
+        <div><strong>77.5</strong><span>AlpaSim PAI scene score</span><small>+21.5 vs. Alpamayo 1</small></div>
+        <div><strong>95.3</strong><span>AlpaSim nuPlan scene score</span><small>+4.3 vs. DrivoR</small></div>
+        <div><strong>9–15 <small>GPU-h</small></strong><span>Off-policy distillation</span><small>Across the two AlpaSim tracks</small></div>
+      </div>
+      <figure class="hero-figure">
+        <a class="figure-link" href="assets/training-overview.svg" aria-label="Enlarge the post-training overview"><img src="assets/training-overview.svg" width="1968" height="1044" alt="Imitation learning followed by three independently evaluated post-training stages: off-policy distillation, on-policy distillation and RL fine-tuning, with score gains and GPU-hours for each AlpaSim track, followed by the flagship model’s benchmark scores compared with published camera planners."></a>
+        <figcaption>Each post-training stage is applied independently to the same imitation planner, VaDoR (IL-only). The bottom row compares the flagship VaDoR with published camera planners across the four closed-loop benchmarks.</figcaption>
+      </figure>
+    </section>
+
+    <section id="abstract" class="section abstract" aria-labelledby="abstract-title">
+      <h2 id="abstract-title">Abstract</h2>
+      <p>End-to-end driving planners trained by imitation score well on open-loop benchmarks such as NAVSIM, but often fail in closed loop, where their own errors lead them into states that the training logs do not contain. Simulators built from real logs allow post-training them on these states, but published methods each post-train a different planner, on different data, with a different teacher, and report different benchmarks. We study post-training in a controlled setting: every run starts from the same planner, draws on the same data, and is evaluated under the same protocol.</p>
+      <p>The study applies three stages (off-policy distillation, on-policy distillation and reinforcement learning (RL) fine-tuning) alone and in every combination, measures the compute of each, and compares a rule-based teacher, two RL teachers and their combination for distillation. The starting planner, VaDoR, is an end-to-end planner designed for closed loop, built on DrivoR, a state-of-the-art open-loop planner. On AlpaSim, each stage helps on its own, off-policy distillation is by far the cheapest, and on-policy distillation followed by RL fine-tuning combines best. Following these recommendations, a flagship VaDoR reaches a scene score of 77.5 on the PhysicalAI-AV track, against 56.0 for the best published planner, and ranks first among camera planners on both tracks of AlpaSim and, zero-shot, on NavSafe-∞, HUGSIM and non-reactive Odyssey. We will release the code and the trained models.</p>
+    </section>
+
+    <section id="study" class="section" aria-labelledby="study-title">
+      <h2 id="study-title">What does each post-training stage bring?</h2>
+      <p class="section-lede">Every run starts from VaDoR trained by imitation learning, uses the same data pool, and follows the same evaluation protocol. Each successive stage changes the training signal or the states used for training.</p>
+      <div class="stage-grid">
+        <article class="stage off">
+          <h3>Off-policy distillation</h3>
+          <p>Relabel logged human-driving states using the best plan from the human and multiple teachers. Train on images rendered once.</p>
+          <dl><div><dt>Training states</dt><dd>Driving logs</dd></div><div><dt>Additional compute</dt><dd>9–15 GPU-h</dd></div></dl>
+        </article>
+        <article class="stage on">
+          <h3>On-policy distillation</h3>
+          <p>Let the student drive in AlpaSim and choose a teacher plan on each visited state, including states reached after its own mistakes.</p>
+          <dl><div><dt>Training states</dt><dd>Student rollouts</dd></div><div><dt>Additional compute</dt><dd>123–315 GPU-h</dd></div></dl>
+        </article>
+        <article class="stage rl">
+          <h3>RL fine-tuning</h3>
+          <p>Train a residual policy with PPO to correct the selected plan, optimizing the simulator reward directly.</p>
+          <dl><div><dt>Training states</dt><dd>Student rollouts</dd></div><div><dt>Additional compute</dt><dd>14–70 GPU-h</dd></div></dl>
+        </article>
+      </div>
+      <div class="panel study-panel">
+        <div class="panel-heading">
+          <div><h3>All eight training recipes</h3><p>AlpaSim scene score and total training compute.</p></div>
+          <div class="segmented" id="study-switch" role="group" aria-label="AlpaSim track" hidden>
+            <button type="button" data-track="pai" aria-pressed="true">PhysicalAI-AV</button>
+            <button type="button" data-track="nuplan" aria-pressed="false">nuPlan</button>
+          </div>
+        </div>
+        <div id="study-tables">
+          <div class="track-panel" data-track-panel="pai">
+            <h4>PhysicalAI-AV · 441 scenes</h4>
+            <div class="table-scroll" tabindex="0" role="region" aria-label="PhysicalAI-AV post-training results">
+              <table class="recipe-table">
+                <thead><tr><th scope="col">Post-training recipe</th><th scope="col">Scene score ↑</th><th scope="col">Gain</th><th scope="col">GPU-h</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">IL only</th><td><div class="bar-cell"><span class="bar baseline" style="--score:64.9%"></span><b>64.9</b></div></td><td>—</td><td>135</td></tr>
+                  <tr><th scope="row">Off-policy</th><td><div class="bar-cell"><span class="bar" style="--score:69.7%"></span><b>69.7</b></div></td><td>+4.8</td><td>144</td></tr>
+                  <tr><th scope="row">On-policy</th><td><div class="bar-cell"><span class="bar" style="--score:74.6%"></span><b>74.6</b></div></td><td>+9.7</td><td>450</td></tr>
+                  <tr><th scope="row">RL</th><td><div class="bar-cell"><span class="bar" style="--score:71.2%"></span><b>71.2</b></div></td><td>+6.3</td><td>205</td></tr>
+                  <tr><th scope="row">Off + on</th><td><div class="bar-cell"><span class="bar" style="--score:74.8%"></span><b>74.8</b></div></td><td>+9.9</td><td>459</td></tr>
+                  <tr><th scope="row">Off + RL</th><td><div class="bar-cell"><span class="bar" style="--score:72.2%"></span><b>72.2</b></div></td><td>+7.3</td><td>214</td></tr>
+                  <tr class="flagship"><th scope="row">On + RL <span>VaDoR</span></th><td><div class="bar-cell"><span class="bar" style="--score:77.5%"></span><b>77.5</b></div></td><td>+12.6</td><td>520</td></tr>
+                  <tr><th scope="row">Off + on + RL</th><td><div class="bar-cell"><span class="bar" style="--score:75.9%"></span><b>75.9</b></div></td><td>+11.0</td><td>529</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="track-panel" data-track-panel="nuplan">
+            <h4>nuPlan · 1,485 scenes</h4>
+            <div class="table-scroll" tabindex="0" role="region" aria-label="nuPlan post-training results">
+              <table class="recipe-table">
+                <thead><tr><th scope="col">Post-training recipe</th><th scope="col">Scene score ↑</th><th scope="col">Gain</th><th scope="col">GPU-h</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">IL only</th><td><div class="bar-cell"><span class="bar baseline" style="--score:90.3%"></span><b>90.3</b></div></td><td>—</td><td>127</td></tr>
+                  <tr><th scope="row">Off-policy</th><td><div class="bar-cell"><span class="bar" style="--score:92.9%"></span><b>92.9</b></div></td><td>+2.6</td><td>142</td></tr>
+                  <tr><th scope="row">On-policy</th><td><div class="bar-cell"><span class="bar" style="--score:94.7%"></span><b>94.7</b></div></td><td>+4.4</td><td>250</td></tr>
+                  <tr><th scope="row">RL</th><td><div class="bar-cell"><span class="bar" style="--score:95.1%"></span><b>95.1</b></div></td><td>+4.8</td><td>141</td></tr>
+                  <tr><th scope="row">Off + on</th><td><div class="bar-cell"><span class="bar" style="--score:94.6%"></span><b>94.6</b></div></td><td>+4.3</td><td>265</td></tr>
+                  <tr><th scope="row">Off + RL</th><td><div class="bar-cell"><span class="bar" style="--score:94.6%"></span><b>94.6</b></div></td><td>+4.3</td><td>156</td></tr>
+                  <tr class="flagship"><th scope="row">On + RL <span>VaDoR</span></th><td><div class="bar-cell"><span class="bar" style="--score:95.3%"></span><b>95.3</b></div></td><td>+5.0</td><td>264</td></tr>
+                  <tr><th scope="row">Off + on + RL</th><td><div class="bar-cell"><span class="bar" style="--score:95.6%"></span><b>95.6</b></div></td><td>+5.3</td><td>279</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <p class="figure-note">Gain is relative to IL only. GPU-hours are measured on H200 GPUs and include imitation training and simulation where applicable. RL results are averaged over three seeds. See Table 1 of the paper.</p>
+      </div>
+      <div class="takeaway"><h3>On-policy distillation → RL fine-tuning</h3><p>Off-policy distillation is a low-cost way to improve an imitation planner. On-policy distillation provides the largest individual gain on PAI, and RL fine-tuning improves progress on top of it. The flagship VaDoR combines these two closed-loop stages.</p></div>
+    </section>
+
+    <section id="results" class="section" aria-labelledby="results-title">
+      <h2 id="results-title">Closed-loop results</h2>
+      <p class="section-lede">VaDoR is post-trained in AlpaSim and evaluated zero-shot on three additional benchmarks. The flagship planner achieves the highest AlpaSim scores among the published camera planners compared in the paper.</p>
+      <div class="results-grid">
+        <article class="result-card"><h3>AlpaSim PAI</h3><p>Scene score</p><div class="result-value">77.5 <span>+21.5</span></div><div class="comparison"><span>Alpamayo 1</span><b>56.0</b></div><div class="benchmark-bar" style="--base:56%;--vador:77.5%"></div></article>
+        <article class="result-card"><h3>AlpaSim nuPlan</h3><p>Scene score</p><div class="result-value">95.3 <span>+4.3</span></div><div class="comparison"><span>DrivoR</span><b>91.0</b></div><div class="benchmark-bar" style="--base:91%;--vador:95.3%"></div></article>
+        <article class="result-card"><h3>NavSafe-∞</h3><p>Driving score</p><div class="result-value">76.8 <span>+3.3</span></div><div class="comparison"><span>GTRS-Dense (SimScale)</span><b>73.5</b></div><div class="benchmark-bar" style="--base:73.5%;--vador:76.8%"></div></article>
+        <article class="result-card"><h3>NavSafe-∞</h3><p>Success rate (%)</p><div class="result-value">66.7 <span>+4.9</span></div><div class="comparison"><span>GTRS-Dense (SimScale)</span><b>61.8</b></div><div class="benchmark-bar" style="--base:61.8%;--vador:66.7%"></div></article>
+        <article class="result-card"><h3>HUGSIM</h3><p>HD-Score</p><div class="result-value">40.6 <span>+2.8</span></div><div class="comparison"><span>DrivoR-Scale</span><b>37.8</b></div><div class="benchmark-bar" style="--base:37.8%;--vador:40.6%"></div></article>
+        <article class="result-card"><h3>HUGSIM</h3><p>Realized HD-Score</p><div class="result-value">45.3 <span>+3.3</span></div><div class="comparison"><span>ZTRS</span><b>42.0</b></div><div class="benchmark-bar" style="--base:42%;--vador:45.3%"></div></article>
+        <article class="result-card"><h3>Odyssey</h3><p>Non-reactive route driving score</p><div class="result-value">47.7 <span>+3.3</span></div><div class="comparison"><span>SafeDrive</span><b>44.4</b></div><div class="benchmark-bar" style="--base:44.4%;--vador:47.7%"></div></article>
+        <article class="result-card"><h3>Odyssey</h3><p>Reactive route driving score</p><div class="result-value">46.7 <span class="negative">−2.2</span></div><div class="comparison"><span>SafeDrive</span><b>48.9</b></div><div class="benchmark-bar" style="--base:48.9%;--vador:46.7%"></div></article>
+      </div>
+      <p class="figure-note"><span class="legend-dot"></span> Flagship VaDoR &nbsp; <span class="legend-marker"></span> Best published camera baseline reported in the paper for the displayed metric. VaDoR (IL-only) scores 40.8 on HUGSIM HD. See Table 2 and Figure 4 for the complete comparisons.</p>
+    </section>
+
+    <section id="method" class="section" aria-labelledby="method-title">
+      <h2 id="method-title">How VaDoR works</h2>
+      <div class="method-row">
+        <div class="method-text"><h3>An imitation planner designed for closed loop</h3><p>VaDoR builds on <a href="https://valeoai.github.io/driving-on-registers/">DrivoR</a>. A DINOv2 ViT-S compresses four camera views into 64 register tokens. The navigation route is embedded as 20 additional tokens. A proposer produces 64 trajectories covering four seconds, and a scorer selects a plan using collision, drivable-area, progress and corridor compliance terms.</p><p>For RL fine-tuning, a small residual policy adjusts the selected plan while the planner stays frozen.</p></div>
+        <figure class="method-figure"><a class="figure-link" href="assets/architecture.svg"><img src="assets/architecture.svg" width="916" height="408" alt="Four camera images and twenty route points become scene tokens. A proposer generates trajectories, a scorer selects a plan, and a residual RL policy corrects it." loading="lazy"></a><figcaption>VaDoR architecture, from Figure 2 of the paper.</figcaption></figure>
+      </div>
+      <div class="method-row reverse">
+        <div class="method-text"><h3>Choosing the best teacher at each state</h3><p>Three teachers bring different ways of seeing and planning. LogPDM is a rule-based expert using the logged drive and privileged state, DriveRL uses a privileged vectorized state, and Alberti learns by self-play on perspective views.</p><p>Distillation selects the best valid plan for each state. Combining teachers yields the strongest student on both AlpaSim tracks in the distillation study.</p></div>
+        <figure class="method-figure"><a class="figure-link" href="assets/teacher-selection.svg"><img src="assets/teacher-selection.svg" width="952" height="484" alt="Three teacher trajectories are evaluated on a logged state and a state visited by the student; unsafe plans are rejected and a valid target is chosen." loading="lazy"></a><figcaption>Per-state teacher target selection, from Figure 3.</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="examples" class="section" aria-labelledby="examples-title">
+      <h2 id="examples-title">From imitation to post-training</h2>
+      <p class="section-lede">Examples from real-log reconstructions in AlpaSim. Each shows a failure of VaDoR (IL-only) and how the post-trained planner drives the same scene.</p>
+      <div class="examples-legend"><span><i class="swatch orange"></i> VaDoR (IL-only)</span><span><i class="swatch blue"></i> VaDoR</span><span>× marks the failure</span></div>
+      <div class="example-grid">
+        <article><h3>Collision <span>nuPlan</span></h3><a class="figure-link" href="assets/nuplan-collision.png"><img src="assets/nuplan-collision.png" width="1190" height="628" alt="Bird's-eye view and front cameras in nuPlan showing the imitation planner colliding with a red-highlighted road user while post-trained VaDoR passes safely." loading="lazy"></a></article>
+        <article><h3>Collision <span>PhysicalAI-AV</span></h3><a class="figure-link" href="assets/pai-collision.png"><img src="assets/pai-collision.png" width="1190" height="628" alt="PhysicalAI-AV collision example comparing the imitation and post-trained planner paths and front camera views." loading="lazy"></a></article>
+        <article><h3>Corridor exit <span>nuPlan</span></h3><a class="figure-link" href="assets/nuplan-corridor.png"><img src="assets/nuplan-corridor.png" width="1190" height="628" alt="nuPlan corridor exit example with the post-trained trajectory staying within the green corridor." loading="lazy"></a></article>
+        <article><h3>Corridor exit <span>PhysicalAI-AV</span></h3><a class="figure-link" href="assets/pai-corridor.png"><img src="assets/pai-corridor.png" width="1206" height="628" alt="PhysicalAI-AV corridor exit example showing the post-trained planner following the curve inside the corridor." loading="lazy"></a></article>
+        <article><h3>Off-road <span>nuPlan</span></h3><a class="figure-link" href="assets/nuplan-offroad.png"><img src="assets/nuplan-offroad.png" width="1190" height="628" alt="nuPlan off-road example showing the imitation planner near the intersection curb and the post-trained planner following the road." loading="lazy"></a></article>
+        <article><h3>Off-road <span>PhysicalAI-AV</span></h3><a class="figure-link" href="assets/pai-offroad.png"><img src="assets/pai-offroad.png" width="1190" height="628" alt="PhysicalAI-AV night driving example showing post-trained VaDoR following the curved road rather than driving off-road." loading="lazy"></a></article>
+      </div>
+      <p class="figure-note">Each panel shows a bird’s-eye view of the two driven paths on the left. The front cameras on the right show the imitation planner at failure (top) and post-trained VaDoR with its planned trajectory (bottom). From Figure 9 of the paper.</p>
+    </section>
+
+    <section id="citation" class="section" aria-labelledby="citation-title">
+      <div class="citation-heading"><h2 id="citation-title">Citation</h2><button class="button copy-button" type="button" id="copy-citation" hidden>Copy BibTeX</button></div>
+      <pre class="citation"><code id="bibtex">@unpublished{xu_vador,
+  title  = {Post-Training an End-to-End Planner for Closed-Loop Driving},
+  author = {Xu, Yihong and Ramzi, Elias and Romac, Clément and Zablocki, &Eacute;loi
+            and Yin, Yuan and Kirby, Ellington and Lafon, Marc and Boulch, Alexandre
+            and Vu, Tuan-Hung and Bursuc, Andrei and Cord, Matthieu},
+  note   = {Manuscript},
+  url    = {https://valeoai.github.io/VaDoR/}
+}</code></pre>
+      <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+    </section>
+    <section class="section acknowledgments" aria-labelledby="acknowledgments-title">
+      <h2 id="acknowledgments-title">Acknowledgments</h2>
+      <p>We thank Renaud Marlet (valeo.ai, ENPC) for helpful discussions. We acknowledge the EuroHPC Joint Undertaking for awarding access to LEONARDO, hosted by CINECA and the LEONARDO consortium, JUPITER, hosted by the Jülich Supercomputing Centre (EHPC-REG-2026R01-243), and Karolina, hosted by IT4Innovations (EU2026D03-020). This work was granted access to the HPC resources of IDRIS under allocations A0201016203, A0211018323 and AD011018323R1 made by GENCI. This work was supported by the VISA DEEP AI chair (ANR-20-CHIA-0022) funded by the ANR, and by the PostGenAI@Paris cluster, which benefited from government funding managed by the ANR under the France 2030 program (ANR-23-IACL-0007).</p>
+    </section>
+  </main>
+  <dialog class="figure-lightbox" id="figure-lightbox" aria-label="Enlarged figure">
+    <button class="lightbox-close" type="button" aria-label="Close enlarged figure" autofocus>×</button>
+    <img id="lightbox-image" alt="">
+  </dialog>
+  <footer><div class="shell footer-content"><a class="wordmark" href="#top">VaDoR<span>.</span></a><a href="https://valeoai.github.io/">valeo.ai ↗</a></div></footer>
+</body>
+</html>
