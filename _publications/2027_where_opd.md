@@ -1,7 +1,7 @@
 ---
 layout: publication
 title: "Where-OPD: Spatially Guided On-Policy Self-Distillation of MLLMs with Synthetic Scenes"
-image:
+image: assets/img/publications/2027_where_opd/teaser.png
 hide: false
 category: [foundation, multimodal, post-training]
 authors: Sophia Sirko-Galouchenko, Monika Wysoczańska, Andrei Bursuc, Nicolas Thome, Spyros Gidaris
