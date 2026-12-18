@@ -1,7 +1,7 @@
 ---
 layout: publication
 title: "NewtPhys: Do Foundation Models Understand Newtonian Physics?"
-image:
+image: assets/img/publications/2027_newtphys/teaser.jpg
 hide: false
 category: [foundation, multimodal, vision-language]
 authors: Sebastian Cavada, Soumava Paul, Tuan-Hung Vu, Andrei Bursuc, Raoul de Charette
