@@ -10,13 +10,13 @@ venue_long: preprint
 year: 2026
 month: 12
 code_url: https://github.com/valeoai/tail2drive
-paper_url:
+paper_url: https://arxiv.org/abs/2612.29206
 blog_url: https://valeoai.github.io/tail2drive/
 slides_url:
 bib_url:
 permalink: /publications/tail2drive/
 award:
-abstract:
+abstract: "Driving policies now score close to a privileged expert on closed-loop benchmarks, yet these scores say little about how they handle rare situations. Such situations are countless, often safety-critical, and together form the long tail of driving, which no fixed set of scenarios built by one team can cover. We introduce Tail2Drive, a collaborative closed-loop benchmark of the long tail, designed to grow generation after generation. Its first generation spans 75 distinct rare situations in CARLA with no counterpart in Bench2Drive. Many of them need new assets and motions, such as a hot-air balloon whose basket is dragged across the road, a wheel that comes off a truck and rolls into the lane, or a crane that lifts a slab across the street. To grow Tail2Drive together, we release tools to write new scenarios with coding agents and check them automatically. Despite their high scores on existing benchmarks, six state-of-the-art policies succeed in at most 9.3% of the scenarios of Tail2Drive, far from handling rare situations safely. The code is available at https://valeoai.github.io/tail2drive."
 ---
 <h1 align="center"> {{page.title}} </h1>
 <!-- Simple call of authors -->
@@ -78,8 +78,11 @@ abstract:
   title   = {Tail2Drive: A Collaborative Benchmark for Long-Tail Driving},
   author  = {Zablocki, {\'E}loi and Ramzi, Elias and Kirby, Ellington and Cardiel, Amaia and Wysocza{\'n}ska, Monika
              and Boulch, Alexandre and Bursuc, Andrei and Cord, Matthieu},
-  journal = {arXiv preprint},
-  year    = {2026}
+  journal = {arXiv preprint arXiv:2612.29206},
+  year    = {2026},
+  eprint  = {2612.29206},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV}
 }
 </pre>
 </left>
