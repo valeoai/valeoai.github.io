@@ -6,7 +6,7 @@ hide: false
 category:  [reliability]
 authors: Kevin Osanlou, Andrei Bursuc, Christophe Guettier, Tristan Cazenave and Eric Jacopin
 venue: IROS
-venue_long: International Conference on Intelligent Robots and Systems (IROS)
+venue_long: IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
 year: 2019
 month: 10
 code_url:

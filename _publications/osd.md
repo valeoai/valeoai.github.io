@@ -6,7 +6,7 @@ hide: false
 category: [limited-supervision, unsupervised]
 authors: Huy V. Vo, Francis Bach, Minsu Cho, Kai Han, Yann Lecun, Patrick Pérez and Jean Ponce
 venue: CVPR
-venue_long: Computer Vision and Pattern Recognition
+venue_long: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
 year: 2019
 month: 6
 code_url: https://github.com/huyvvo/OSD
@@ -22,7 +22,7 @@ abstract: "Learning with complete or partial supervision is power- ful but relie
 <!-- Simple call of authors -->
 <!-- <h3 align="center"> {{page.authors}} </h3> -->
 <!-- Alternatively you can add links to author pages -->
-<p class="pub-authors"> <a href="https://scholar.google.com/citations?user=gIf5VqUAAAAJ&hl=en">Huy V. Vo</a>&nbsp;&nbsp; <a href="https://www.di.ens.fr/~fbach/">Francis Bach</a>&nbsp;&nbsp; <a href="http://cvlab.postech.ac.kr/~mcho/">Minsu Cho</a>&nbsp;&nbsp; <a href="http://www.hankai.org/">Kai Han</a>&nbsp;&nbsp; <a href="http://yann.lecun.com/">Yann LeCun</a>&nbsp;&nbsp; <a href="https://ptrckprz.github.io/">Patrick Pérez</a>&nbsp;&nbsp; <a href="https://www.di.ens.fr/~ponce/">Jean Ponce</a> </p>
+<p class="pub-authors"> <a href="https://scholar.google.com/citations?user=gIf5VqUAAAAJ&hl=en">Huy V. Vo</a>&nbsp;&nbsp; <a href="https://www.di.ens.fr/~fbach/">Francis Bach</a>&nbsp;&nbsp; <a href="http://cvlab.postech.ac.kr/~mcho/">Minsu Cho</a>&nbsp;&nbsp; <a href="http://www.hankai.org/">Kai Han</a>&nbsp;&nbsp; <a href="https://yann.lecun.com/">Yann LeCun</a>&nbsp;&nbsp; <a href="https://ptrckprz.github.io/">Patrick Pérez</a>&nbsp;&nbsp; <a href="https://www.di.ens.fr/~ponce/">Jean Ponce</a> </p>
 
 
 <p class="pub-venue">{{page.venue}} {{page.year}}</p>

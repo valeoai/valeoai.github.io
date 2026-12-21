@@ -1,7 +1,8 @@
 ---
 layout: publication
 title: "PLOP: Probabilistic poLynomial Objects trajectory Prediction for autonomous driving"
-image: assets/img/publications/plop/plop.png
+image: assets/img/publications/plop/plop.webp
+og_image: assets/img/publications/plop/plop.png
 hide: false
 category: [driving, multi-sensor]
 authors: Thibault Buhet, Emilie Wirbel, Andrei Bursuc and Xavier Perrotton

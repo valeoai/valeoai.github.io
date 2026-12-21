@@ -69,10 +69,10 @@ In our work, [Multi-Target Adversarial Frameworks for Domain Adaptation in Seman
 <hr>
 
 ## PCAM: Product of Cross-Attention Matrices for Rigid Registration of Point Clouds
-#### Authors: <a href="https://anhquancao.github.io">Anh-Quan Cao</a>, <a href="https://sites.google.com/site/puygilles/home">Gilles Puy</a>, <a href="https://www.boulch.eu/">Alexandre Boulch</a>, <a href="http://imagine.enpc.fr/~marletr/">Renaud Marlet</a>
+#### Authors: <a href="https://anhquancao.github.io">Anh-Quan Cao</a>, <a href="https://sites.google.com/site/puygilles/home">Gilles Puy</a>, <a href="https://www.boulch.eu/">Alexandre Boulch</a>, <a href="https://imagine.enpc.fr/~marletr/">Renaud Marlet</a>
 
 
-<h4 align="center"> [<a href="http://arxiv.org/abs/2110.01269">Paper</a>] &nbsp;&nbsp; [<a href="https://github.com/valeoai/PCAM">Code</a>] &nbsp;&nbsp; [<a href="../publications/pcam/">Project page</a>]</h4>
+<h4 align="center"> [<a href="https://arxiv.org/abs/2110.01269">Paper</a>] &nbsp;&nbsp; [<a href="https://github.com/valeoai/PCAM">Code</a>] &nbsp;&nbsp; [<a href="../publications/pcam/">Project page</a>]</h4>
 
 ![]({{ site.baseurl }}/assets/img/posts/2021_iccv/pcam_overview.png){:height="100%" width="100%"}
 

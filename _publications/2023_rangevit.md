@@ -7,7 +7,7 @@ category: [3d-perception, limited-supervision]
 authors: Angelika Ando, Spyros Gidaris, Andrei Bursuc, Gilles Puy, Alexandre Boulch, and Renaud Marlet
 authors_internship: <u>Angelika Ando</u>, Spyros Gidaris, Andrei Bursuc, Gilles Puy, Alexandre Boulch, and Renaud Marlet
 venue: CVPR
-venue_long: Computer Vision and Pattern Recognition
+venue_long: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
 year: 2023
 month: 6
 code_url: https://github.com/valeoai/rangevit
@@ -24,7 +24,7 @@ abstract: "Casting semantic segmentation of outdoor LiDAR point clouds as a 2D p
 <!-- Simple call of authors -->
 <!-- <h3 align="center"> {{page.authors}} </h3> -->
 <!-- Alternatively you can add links to author pages -->
-<p class="pub-authors"> <a href="">Angelika Ando</a>  &nbsp;&nbsp; <a href="https://gidariss.github.io/&hl=en">Spyros Gidaris</a>  &nbsp;&nbsp; <a href="https://abursuc.github.io/">Andrei Bursuc</a> &nbsp;&nbsp; <a href="https://sites.google.com/site/puygilles/home">Gilles Puy</a> &nbsp;&nbsp; <a href="https://www.boulch.eu/">Alexandre Boulch</a>&nbsp;&nbsp; <a href="http://imagine.enpc.fr/~marletr/">Renaud Marlet</a></p>
+<p class="pub-authors"> <a href="">Angelika Ando</a>  &nbsp;&nbsp; <a href="https://gidariss.github.io/">Spyros Gidaris</a>  &nbsp;&nbsp; <a href="https://abursuc.github.io/">Andrei Bursuc</a> &nbsp;&nbsp; <a href="https://sites.google.com/site/puygilles/home">Gilles Puy</a> &nbsp;&nbsp; <a href="https://www.boulch.eu/">Alexandre Boulch</a>&nbsp;&nbsp; <a href="https://imagine.enpc.fr/~marletr/">Renaud Marlet</a></p>
 
 
 <p class="pub-venue">{{page.venue}} {{page.year}}</p>

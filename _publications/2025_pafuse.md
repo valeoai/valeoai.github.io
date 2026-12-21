@@ -1,7 +1,7 @@
 ---
 layout: publication
 title: "PAFUSE: Part-based Diffusion for 3D Whole-Body Pose Estimation"
-image: assets/img/publications/2024_pafuse/ballet_001.gif
+image: assets/img/publications/2024_pafuse/ballet_001.webp
 hide: false
 category: [pose, deep-learning, 3d-perception]
 authors: Nermin Samet, Cédric Rommel, David Picard, Eduardo Valle

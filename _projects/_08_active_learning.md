@@ -1,5 +1,7 @@
 ---
-layout: project
+layout: redirect
+redirect_to: /research/#foundation
+sitemap: false
 title: Active learning
 permalink: /projects/active-learning
 description: This learning approach aims to optimize the labeling process by intelligently selecting the most informative data samples for manual annotation. Our research in active learning focuses on developing strategies to learn more efficiently.

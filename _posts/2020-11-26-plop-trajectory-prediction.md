@@ -6,7 +6,7 @@ categories: [driving,multi-sensor]
 title: "PLOP: Probabilistic poLynomial Objects trajectory Prediction for autonomous driving"
 permalink: /posts/plop
 hide: false
-image: assets/img/publications/plop/plop.png
+image: assets/img/publications/plop/plop.webp
 ---
 
 

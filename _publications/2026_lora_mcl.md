@@ -6,7 +6,7 @@ hide: false
 category: [foundation, reliability, deep-learning]
 authors: Victor Letzelter, Hugo Malard, Mathieu Fontaine, Gaël Richard, Slim Essid, Andrei Bursuc, Patrick Pérez
 venue: ICML
-venue_long: International Conference on Machine Learning
+venue_long: International Conference on Machine Learning (ICML)
 year: 2026
 month: 7
 code_url: https://github.com/Victorletzelter/LoRA-MCL

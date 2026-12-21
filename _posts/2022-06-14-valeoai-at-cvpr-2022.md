@@ -13,7 +13,7 @@ The [IEEE / CVF Computer Vision and Pattern Recognition Conference (CVPR)](https
 
 
 ## Image-to-Lidar Self-Supervised Distillation for Autonomous Driving Data 
-#### Authors: Corentin Sautier, <a href="https://sites.google.com/site/puygilles/home">Gilles Puy</a>,  <a href="https://gidariss.github.io/&hl=en">Spyros Gidaris</a>,  <a href="https://www.boulch.eu/">Alexandre Boulch</a>, <a href="https://abursuc.github.io/">Andrei Bursuc</a>, <a href="http://imagine.enpc.fr/~marletr/">Renaud Marlet</a>
+#### Authors: Corentin Sautier, <a href="https://sites.google.com/site/puygilles/home">Gilles Puy</a>,  <a href="https://gidariss.github.io/">Spyros Gidaris</a>,  <a href="https://www.boulch.eu/">Alexandre Boulch</a>, <a href="https://abursuc.github.io/">Andrei Bursuc</a>, <a href="https://imagine.enpc.fr/~marletr/">Renaud Marlet</a>
 
 
 <h4 align="center"> [<a href="https://arxiv.org/abs/2203.16258">Paper</a>] &nbsp;&nbsp; [<a href="https://github.com/valeoai/SLidR">Code</a>] &nbsp;&nbsp; [<a href="../publications/slidr/">Project page</a>]</h4>
@@ -55,7 +55,7 @@ Also, and importantly, we collected and annotated 2-hour worth of raw data from 
 <hr>
 
 ## POCO: Point convolution for surface reconstruction
-#### Authors: <a href="https://boulch.eu/">Alexandre Boulch</a>, <a href="http://imagine.enpc.fr/~marletr/">Renaud Marlet</a>
+#### Authors: <a href="https://boulch.eu/">Alexandre Boulch</a>, <a href="https://imagine.enpc.fr/~marletr/">Renaud Marlet</a>
 
 <h4 align="center"> [<a href="https://arxiv.org/abs/2201.01831">Paper</a>] &nbsp;&nbsp; [<a href="https://github.com/valeoai/POCO">Code</a>] &nbsp;&nbsp; [<a href="../publications/poco/">Project page</a>]</h4>
 

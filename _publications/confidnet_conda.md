@@ -22,7 +22,7 @@ abstract: "Reliably quantifying the confidence of deep neural classifiers is a c
 <!-- Simple call of authors -->
 <!-- <h3 align="center"> {{page.authors}} </h3> -->
 <!-- Alternatively you can add links to author pages -->
-<p class="pub-authors"> <a href="https://chcorbi.github.io/">Charles Corbière</a>&nbsp;&nbsp; <a href="https://https://thome.isir.upmc.fr/">Nicolas Thome</a>&nbsp;&nbsp; <a href="https://www.lip6.fr/actualite/personnes-fiche.php?ident=D2317">Antoine Saporta</a>&nbsp;&nbsp; <a href="https://tuanhungvu.github.io/">Tuan-Hung Vu</a>&nbsp;&nbsp; <a href="https://cord.isir.upmc.fr/">Matthieu Cord</a>&nbsp;&nbsp; <a href="https://ptrckprz.github.io/">Patrick Pérez</a> </p>
+<p class="pub-authors"> <a href="https://chcorbi.github.io/">Charles Corbière</a>&nbsp;&nbsp; <a href="https://thome.isir.upmc.fr/">Nicolas Thome</a>&nbsp;&nbsp; <a href="https://www.lip6.fr/actualite/personnes-fiche.php?ident=D2317">Antoine Saporta</a>&nbsp;&nbsp; <a href="https://tuanhungvu.github.io/">Tuan-Hung Vu</a>&nbsp;&nbsp; <a href="https://cord.isir.upmc.fr/">Matthieu Cord</a>&nbsp;&nbsp; <a href="https://ptrckprz.github.io/">Patrick Pérez</a> </p>
 
 
 <p class="pub-venue">{{page.venue}} {{page.year}}</p>

@@ -1,5 +1,7 @@
 ---
-layout: project
+layout: redirect
+redirect_to: /research/#3d-perception
+sitemap: false
 title: Pose estimation
 permalink: /projects/pose-estimation
 description: Precise determination of an object's position, orientation, and dimensions in 3D space is vital for autonomous driving.

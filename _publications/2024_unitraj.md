@@ -6,7 +6,7 @@ hide: false
 category: [motion forecasting, foundation]
 authors: Lan Feng, Mohammadhossein Bahari, Kaouther Messaoud Ben Amor, Éloi Zablocki, Matthieu Cord, Alexandre Alahi
 venue: ECCV
-venue_long: European Conference on Computer Vision
+venue_long: European Conference on Computer Vision (ECCV)
 year: 2024
 month: 10
 code_url: https://github.com/vita-epfl/unitraj

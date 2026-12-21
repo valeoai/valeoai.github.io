@@ -1,12 +1,13 @@
 ---
 layout: publication
 title: "Franca: Nested Matryoshka Clustering for Scalable Visual Representation Learning"
-image: assets/img/publications/2026_franca/franca.png
+image: assets/img/publications/2026_franca/franca.webp
+og_image: assets/img/publications/2026_franca/franca.png
 hide: false
 category: [foundation, representation learning, self-supervised]
 authors: Shashanka Venkataramanan, Valentinos Pariza, Mohammadreza Salehi, Lukas Knobel, Spyros Gidaris, Elias Ramzi, Andrei Bursuc, Yuki M. Asano
 venue: CVPR
-venue_long: IEEE/CVF Conference on Computer Vision and Pattern Recognition
+venue_long: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
 year: 2026
 month: 6
 code_url: https://github.com/valeoai/Franca

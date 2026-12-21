@@ -6,7 +6,7 @@ hide: false
 category: [3d-perception, 3d-reconstruction, occupancy, driving, quadric]
 authors: Seamie Hayes, Alexandre Boulch, Andrei Bursuc, Reenu Mohandas, Ganesh Sistu, Tim Brophy, Ciaran Eising
 venue: WACV
-venue_long: Winter Conference on Applications of Computer Vision (WACV)
+venue_long: IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
 year: 2027
 month: 1
 code_url: https://github.com/seamie6/SuperQuadricOcc

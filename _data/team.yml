@@ -14,7 +14,7 @@
     position: Senior Scientist
     profilepic: alexandre_boulch.jpg
     bib_firstname: ["Alexandre", "A."]
-    url: http://www.boulch.eu/
+    url: https://www.boulch.eu/
     scholar: https://scholar.google.com/citations?user=iJ3qFGAAAAAJ&hl=en
     github: https://github.com/aboulch
     twitter: https://twitter.com/AlexandreBoulch
@@ -76,7 +76,7 @@
     position: Senior Scientist
     profilepic: spyros_gidaris.jpg
     bib_firstname: ["Spyros", "S."]
-    scholar: https://gidariss.github.io/&hl=en
+    scholar: https://gidariss.github.io/
     url: https://gidariss.github.io/
     github: https://github.com/gidariss
 
@@ -133,7 +133,7 @@
     position: Principal Scientist (And Researcher At Enpc)
     profilepic: renaud_marlet.jpg
     bib_firstname: ["Renaud", "R."]
-    url: http://imagine.enpc.fr/~marletr/
+    url: https://imagine.enpc.fr/~marletr/
     scholar: https://scholar.google.fr/citations?user=2rclwh4AAAAJ&hl=en
 
 "Martyniuk":

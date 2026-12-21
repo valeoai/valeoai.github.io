@@ -6,7 +6,7 @@ hide: false
 category: [Image Synthesis, deep-learning]
 authors: Nicolas Dufour, Victor Besnier, Vicky Kalogeiton, David Picard
 venue: CVPR
-venue_long: Computer Vision and Pattern Recognition
+venue_long: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
 year: 2024
 month: 06
 code_url: https://github.com/nicolas-dufour/CAD
@@ -49,7 +49,7 @@ abstract: "Conditional diffusion models are powerful generative models that can 
 </div>
 
 
-![](../../images/publications/2024_dont_drop/teaser.png){:width="100%"}
+![](../../assets/img/publications/2024_dont_drop/teaser.png){:width="100%"}
 
 <hr>
 

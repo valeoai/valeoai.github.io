@@ -6,7 +6,7 @@ hide: false
 category: [reliability, deep-learning]
 authors: Victor Letzelter, David Perera, Cédric Rommel, Mathieu Fontaine, Slim Essid, Gaël Richard, Patrick Pérez
 venue: ICML
-venue_long: International Conference On Machine Learning (ICML)
+venue_long: International Conference on Machine Learning (ICML)
 year: 2024
 month: 7
 code_url: https://github.com/Victorletzelter/VoronoiWTA

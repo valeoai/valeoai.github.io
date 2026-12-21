@@ -1,7 +1,8 @@
 ---
 layout: publication
 title: "World Engine: Towards the Era of Post-Training for Autonomous Driving"
-image: assets/img/publications/2026_worldengine/world_engine.png
+image: assets/img/publications/2026_worldengine/world_engine.webp
+og_image: assets/img/publications/2026_worldengine/world_engine.png
 hide: false
 category: [driving, end-to-end, world-model, corner-case-generation]
 authors: Tianyu Li, Li Chen, Caojun Wang, Haochen Liu, Kashyap Chitta, Zhenjie Yang, Yuhang Lu, Naisheng Ye, Yihang Qiu, Yufei Wang, Luoxi Zou, Jiaxin Peng, Jin Pan, Zhaoyu Su, Andrei Bursuc, Shengbo Eben Li, Andreas Geiger, Peng Su, Hongyang Li

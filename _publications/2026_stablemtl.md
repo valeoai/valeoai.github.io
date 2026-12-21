@@ -1,12 +1,13 @@
 ---
 layout: publication
 title: "StableMTL: Repurposing Latent Diffusion Models for Multi-Task Learning from Partially Annotated Synthetic Datasets" 
-image: assets/img/publications/stablemtl.png
+image: assets/img/publications/stablemtl.webp
+og_image: assets/img/publications/stablemtl.png
 hide: false
 category: [foundation, multi-task]
 authors: Anh-Quan Cao, Ivan Lopes, Raoul de Charette
 venue: CVPR
-venue_long: CVPR
+venue_long: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
 year: 2026
 month: 6
 code_url: https://github.com/astra-vision/StableMTL

@@ -8,7 +8,7 @@ category:  [foundation, generalization]
 authors: Amaia Cardiel, Éloi Zablocki, Elias Ramzi, Oriane Siméoni, Matthieu Cord
 authors_internship: <u>Amaia Cardiel</u>, Éloi Zablocki, Elias Ramzi, Oriane Siméoni, Matthieu Cord
 venue: ICLR
-venue_long: Internation Conference on Representation Learning (ICLR)
+venue_long: International Conference on Learning Representations (ICLR)
 year: 2025
 month: 04
 code_url: https://github.com/valeoai/LLM_wrapper

@@ -8,7 +8,7 @@ authors: Walter Simoncini, Spyros Gidaris, Andrei Bursuc, Yuki M. Asano
 authors_internship: <u>Walter Simoncini</u>, Spyros Gidaris, Andrei Bursuc, Yuki M. Asano
 intern_work: true
 venue: NeurIPS
-venue_long: Advances in Neural Information Processing Systems
+venue_long: Advances in Neural Information Processing Systems (NeurIPS)
 year: 2024
 month: 12
 code_url: https://github.com/WalterSimoncini/fungivision
@@ -24,7 +24,7 @@ abstract: "This paper introduces FUNGI: Features from UNsupervised GradIents, a 
 <!-- Simple call of authors -->
 <!-- <h3 align="center"> {{page.authors}} </h3> -->
 <!-- Alternatively you can add links to author pages -->
-<p class="pub-authors"> <a href="https://walter.ashita.nl/">Walter Simoncini</a>  &nbsp;&nbsp; <a href="https://gidariss.github.io/&hl=en">Spyros Gidaris</a>  &nbsp;&nbsp;  <a href="https://abursuc.github.io/">Andrei Bursuc</a> &nbsp;&nbsp; <a href="https://yukimasano.github.io/">Yuki M. Asano</a></p>
+<p class="pub-authors"> <a href="https://walter.ashita.nl/">Walter Simoncini</a>  &nbsp;&nbsp; <a href="https://gidariss.github.io/">Spyros Gidaris</a>  &nbsp;&nbsp;  <a href="https://abursuc.github.io/">Andrei Bursuc</a> &nbsp;&nbsp; <a href="https://yukimasano.github.io/">Yuki M. Asano</a></p>
 
 
 <p class="pub-venue">{{page.venue}} {{page.year}}</p>

@@ -1,5 +1,7 @@
 ---
-layout: project
+layout: redirect
+redirect_to: /research/#foundation
+sitemap: false
 title: Core Deep Learning
 permalink: /projects/deep-learning
 description: Deep learning being now a key component of AD systems, it is important to get a better understanding of its inner workings, in particular the link between the specifics of the learning optimization and the key properties (performance, regularity, robustness, generalization) of the trained models.

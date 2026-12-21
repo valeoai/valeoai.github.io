@@ -1,13 +1,14 @@
 ---
 layout: publication
 title: "OCTET: Object-aware Counterfactual Explanations" 
-image: assets/img/publications/2023_octet/octet.png
+image: assets/img/publications/2023_octet/octet.webp
+og_image: assets/img/publications/2023_octet/octet.png
 hide: false
 category: [explainability, driving]
 authors: Mehdi Zemni, Mickaël Chen, Éloi Zablocki, Hédi Ben-Younes, Patrick Pérez, Matthieu Cord
 authors_internship: <u>Mehdi Zemni</u>, Mickaël Chen, Éloi Zablocki, Hédi Ben-Younes, Patrick Pérez, Matthieu Cord
 venue: CVPR
-venue_long: Computer Vision and Pattern Recognition
+venue_long: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
 year: 2023
 month: 6
 code_url: https://github.com/valeoai/OCTET 

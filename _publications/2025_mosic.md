@@ -6,7 +6,7 @@ hide: false
 category: [limited-supervision, foundation, optimal-transport, self-supervised learning, learning from video, long-range tracking]
 authors: Mohammadreza Salehi*, Shashanka Venkataramanan*, Ioana Simion, Efstratios Gavves, Cees G. M. Snoek, Yuki M Asano (* equal contribution)
 venue: ICCV
-venue_long: ICCV
+venue_long: IEEE/CVF International Conference on Computer Vision (ICCV)
 year: 2025
 month: 10
 code_url: https://github.com/SMSD75/MoSiC/tree/main

@@ -6,7 +6,7 @@ hide: false
 category: [3d-perception, 3d-reconstruction, multi-sensor, driving, gaussian-splatting]
 authors: Loick Chambon, Éloi Zablocki, Alexandre Boulch, Mickael Chen, Matthieu Cord
 venue: ICCV
-venue_long: ICCV
+venue_long: IEEE/CVF International Conference on Computer Vision (ICCV)
 year: 2025
 month: 10
 code_url: https://github.com/valeoai/GaussRender

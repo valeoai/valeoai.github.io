@@ -6,7 +6,7 @@ hide: false
 category: [differential equation, solver, physics-informed neural networks]
 authors: Lise Le Boudec, Emmanuel de Bezenac, Louis Serrano, Ramon Daniel Regueiro-Espino, Yuan Yin, Patrick Gallinari
 venue: ICLR
-venue_long: International Conference on Learning Representations
+venue_long: International Conference on Learning Representations (ICLR)
 year: 2025
 month: 05
 code_url: https://github.com/2ailesB/neural-parametric-solver

@@ -6,7 +6,7 @@ hide: false
 category: [multi-sensor]
 authors: Arthur Ouaknine, Alasdair Newson, Patrick Pérez, Florence Tupin and Julien Rebut
 venue: ICCV
-venue_long: International Conference on Computer Vision (ICCV)
+venue_long: IEEE/CVF International Conference on Computer Vision (ICCV)
 year: 2021
 month: 10
 code_url: https://github.com/valeoai/MVRSS

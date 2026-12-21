@@ -6,7 +6,7 @@ hide: false
 category: [multimodal, deep-learning, explainability]
 authors: Pegah Khayatan*, Mustafa Shukor*, Jayneel Parekh*, Matthieu Cord
 venue: ICCV
-venue_long: ICCV
+venue_long: IEEE/CVF International Conference on Computer Vision (ICCV)
 year: 2025
 month: 10
 code_url: https://github.com/mshukor/xl-vlms/

@@ -1,12 +1,12 @@
 ---
 layout: publication
 title: "OccAny: Generalized Unconstrained Urban 3D Occupancy" 
-image: assets/img/publications/teaser_occany.gif
+image: assets/img/publications/teaser_occany.webp
 hide: false
 category: [3d-perception, foundation]
 authors: Anh-Quan Cao, Tuan-Hung Vu
 venue: CVPR
-venue_long: CVPR
+venue_long: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
 year: 2026
 month: 6
 code_url: https://github.com/valeoai/OccAny

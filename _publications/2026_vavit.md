@@ -6,7 +6,7 @@ hide: false
 category: [3d-perception, lidar, point-cloud, segmentation]
 authors: Gilles Puy, Nermin Samet, Alexandre Boulch, Spyros Gidaris, Tuan-Hung Vu, Renaud Marlet
 venue: WACV
-venue_long: Winter Conference on Applications of Computer Vision (WACV)
+venue_long: IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
 year: 2027
 month: 1
 code_url: https://github.com/valeoai/VaViT

@@ -15,7 +15,7 @@ We will be happy to discuss more about these projects and ideas, and share our e
 <hr>
 
 ## No Train, all Gain: Self-Supervised Gradients Improve Deep Frozen Representations
-### Authors: <a href="https://walter.ashita.nl/">Walter Simoncini</a>  &nbsp;&nbsp; <a href="https://gidariss.github.io/&hl=en">Spyros Gidaris</a>  &nbsp;&nbsp;  <a href="https://abursuc.github.io/">Andrei Bursuc</a> &nbsp;&nbsp; <a href="https://yukimasano.github.io/">Yuki M. Asano</a>
+### Authors: <a href="https://walter.ashita.nl/">Walter Simoncini</a>  &nbsp;&nbsp; <a href="https://gidariss.github.io/">Spyros Gidaris</a>  &nbsp;&nbsp;  <a href="https://abursuc.github.io/">Andrei Bursuc</a> &nbsp;&nbsp; <a href="https://yukimasano.github.io/">Yuki M. Asano</a>
 
 <h4 align="center"> [<a href="https://arxiv.org/abs/2407.10964">Paper</a>] &nbsp;&nbsp; [<a href="https://github.com/WalterSimoncini/fungivision">Code</a>] &nbsp;&nbsp; [<a href="https://valeoai.github.io/publications/fungi">Project page</a>]</h4>
 
@@ -26,7 +26,7 @@ This paper introduces FUNGI: Features from UNsupervised GradIents, a method to e
 <hr>
 
 ## ManiPose: Manifold-Constrained Multi-Hypothesis 3D Human Pose Estimation
-### Authors: <a href="https://cedricrommel.github.io/">Cédric Rommel</a> &nbsp;&nbsp; <a href="https://scholar.google.com/citations?user=YhTdZh8AAAAJ&hl=en&oi=ao">Victor Letzelter</a> &nbsp;&nbsp; <a href="https://nerminsamet.github.io/">Nermin Samet</a> &nbsp;&nbsp; <a href="http://imagine.enpc.fr/~marletr/">Renaud Marlet</a>  &nbsp;&nbsp; <a href="https://cord.isir.upmc.fr/">Matthieu Cord</a> &nbsp;&nbsp; <a href="https://ptrckprz.github.io/">Patrick Pérez</a> &nbsp;&nbsp; <a href="https://eduardovalle.com/">Eduardo Valle</a>
+### Authors: <a href="https://cedricrommel.github.io/">Cédric Rommel</a> &nbsp;&nbsp; <a href="https://scholar.google.com/citations?user=YhTdZh8AAAAJ&hl=en&oi=ao">Victor Letzelter</a> &nbsp;&nbsp; <a href="https://nerminsamet.github.io/">Nermin Samet</a> &nbsp;&nbsp; <a href="https://imagine.enpc.fr/~marletr/">Renaud Marlet</a>  &nbsp;&nbsp; <a href="https://cord.isir.upmc.fr/">Matthieu Cord</a> &nbsp;&nbsp; <a href="https://ptrckprz.github.io/">Patrick Pérez</a> &nbsp;&nbsp; <a href="https://eduardovalle.com/">Eduardo Valle</a>
 
 <h4 align="center"> [<a href="https://arxiv.org/abs/2312.06386">Paper</a>] &nbsp;&nbsp; [<a href="https://github.com/cedricrommel/manipose">Code</a>] &nbsp;&nbsp; [<a href="https://valeoai.github.io/publications/manipose/">Project page</a>]</h4>
 
@@ -54,7 +54,7 @@ We introduce Annealed Multiple Choice Learning (aMCL) which combines simulated a
 
 Solving parametric partial differential equations (PDEs) presents significant challenges for data-driven methods due to the sensitivity of spatio-temporal dynamics to variations in PDE parameters. Machine learning approaches often struggle to capture this variability. To address this, data-driven approaches learn parametric PDEs by sampling a very large variety of trajectories with varying PDE parameters. We first show that incorporating conditioning mechanisms for learning parametric PDEs is essential and that among them, \textit{adaptive conditioning}, allows stronger generalization. As existing adaptive conditioning methods do not scale well with respect to the number of PDE parameters, we propose GEPS, a simple adaptation mechanism to boost GEneralization in Pde Solvers via a first-order optimization and low-rank rapid adaptation of a small set of context parameters. We demonstrate the versatility of our approach for both fully data-driven and for physics-aware neural solvers. Validation performed on a whole range of spatio-temporal forecasting problems demonstrates excellent performance for generalizing to unseen conditions including initial conditions, PDE coefficients, forcing terms and solution domain.
 
-![geps_example]({{ site.baseurl }}/assets/img/publications/2024_geps/geps.png){:height="100%" width="100%"}
+![geps_example]({{ site.baseurl }}/assets/img/publications/2024_geps/geps.webp){:height="100%" width="100%"}
 
 <hr>
 

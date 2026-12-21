@@ -1,5 +1,7 @@
 ---
-layout: project
+layout: redirect
+redirect_to: /research/#robust
+sitemap: false
 title: Model and domain generalization
 permalink: /projects/generalization
 description: Autonomous vehicles must perform well in diverse and unseen environments. Our research in generalization and domain adaptation focuses on developing models that can effectively transfer their knowledge from familiar to unfamiliar environments, ensuring reliable performance in various real-world conditions.

@@ -6,7 +6,7 @@ hide: false
 category: [3d-reconstruction, 3d-perception]
 authors: Pierre-Alain Langlois, Matthew Fisher, Oliver Wang, Vladimir Kim, Alexandre Boulch, Renaud Marlet, Bryan Russell
 venue: ICIP
-venue_long: International Conference on Image Processing
+venue_long: IEEE International Conference on Image Processing (ICIP)
 year: 2021
 month: 8
 code_url: 
@@ -19,7 +19,7 @@ abstract: "We introduce an approach for computing a 3D mesh from one or more vie
 ---
 
 <h1 align="center"> {{page.title}} </h1>
-<p class="pub-authors">  <a href="https://palanglois.github.io/">Pierre-Alain Langlois</a>&nbsp;&nbsp;<a href="https://techmatt.github.io/">Matthew Fisher</a>&nbsp;&nbsp;<a href="https://www.oliverwang.info/">Oliver Wang</a>&nbsp;&nbsp;<a href="http://www.vovakim.com/">Vladimir Kim</a>&nbsp;&nbsp;<a href="https://boulch.eu/">Alexandre Boulch</a>&nbsp;&nbsp;<a href="http://imagine.enpc.fr/~marletr/">Renaud Marlet</a>&nbsp;&nbsp;<a href="https://bryanrussell.org/">Bryan Russell</a></p>
+<p class="pub-authors">  <a href="https://palanglois.github.io/">Pierre-Alain Langlois</a>&nbsp;&nbsp;<a href="https://techmatt.github.io/">Matthew Fisher</a>&nbsp;&nbsp;<a href="https://www.oliverwang.info/">Oliver Wang</a>&nbsp;&nbsp;<a href="http://www.vovakim.com/">Vladimir Kim</a>&nbsp;&nbsp;<a href="https://boulch.eu/">Alexandre Boulch</a>&nbsp;&nbsp;<a href="https://imagine.enpc.fr/~marletr/">Renaud Marlet</a>&nbsp;&nbsp;<a href="https://bryanrussell.org/">Bryan Russell</a></p>
 
 
 <p class="pub-venue">{{page.venue}} {{page.year}}</p>

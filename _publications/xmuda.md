@@ -6,7 +6,7 @@ hide: false
 category: [domain-adaptation, multi-sensor, generalization]
 authors: Maximilian Jaritz, Tuan-Hung Vu, Raoul de Charette, Émilie Wirbel, and Patrick Pérez
 venue: CVPR
-venue_long: Computer Vision and Pattern Recognition
+venue_long: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
 year: 2020
 month: 6
 code_url: https://github.com/valeoai/xmuda

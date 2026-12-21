@@ -27,7 +27,7 @@ abstract: "There has been recently a growing interest for implicit shape represe
 <a href="https://www.boulch.eu/">Alexandre Boulch</a>&nbsp;&nbsp;
 <a href="https://imagine.enpc.fr/~langloip/">Pierre-Alain Langlois</a> &nbsp;&nbsp;
 <a href="https://sites.google.com/site/puygilles/home">Gilles Puy</a> &nbsp;&nbsp;
-<a href="http://imagine.enpc.fr/~marletr/">Renaud Marlet</a>
+<a href="https://imagine.enpc.fr/~marletr/">Renaud Marlet</a>
 </p>
 
 

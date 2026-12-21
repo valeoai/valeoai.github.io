@@ -6,7 +6,7 @@ hide: false
 category: [foundation, representation-learning, diffusion]
 authors: Theodoros Kouzelis, Spyros Gidaris, Nikos Komodakis
 venue: ECCV
-venue_long: European Conference on Computer Vision
+venue_long: European Conference on Computer Vision (ECCV)
 year: 2026
 month: 9
 code_url: https://github.com/zelaki/CoReDi

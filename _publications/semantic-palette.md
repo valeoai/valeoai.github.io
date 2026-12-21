@@ -8,7 +8,7 @@ category: [limited-supervision, domain-adaptation, unsupervised, generalization]
 authors: Guillaume Le Moing, Tuan-Hung Vu, Himalaya Jain, Patrick Pérez and Matthieu Cord
 authors_internship: <u>Guillaume Le Moing</u>, Tuan-Hung Vu, Himalaya Jain, Patrick Pérez and Matthieu Cord
 venue: CVPR
-venue_long: Computer Vision and Pattern Recognition
+venue_long: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
 year: 2021
 month: 6
 code_url: https://github.com/valeoai/SemanticPalette

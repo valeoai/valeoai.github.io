@@ -7,7 +7,7 @@ hide: false
 category: [reliability]
 authors: Charles Corbière, Nicolas Thome, Avner Bar-Hen, Matthieu Cord, and Patrick Pérez
 venue: NeurIPS
-venue_long: Neural Information Processing Systems (NeurIPS)
+venue_long: Advances in Neural Information Processing Systems (NeurIPS)
 year: 2019
 month: 12
 code_url: https://github.com/valeoai/ConfidNet
@@ -23,7 +23,7 @@ abstract: "Assessing reliably the confidence of a deep neural net and predicting
 <!-- Simple call of authors -->
 <!-- <h3 align="center"> {{page.authors}} </h3> -->
 <!-- Alternatively you can add links to author pages -->
-<p class="pub-authors"> <a href="https://chcorbi.github.io/">Charles Corbière</a>&nbsp;&nbsp; <a href="https://https://thome.isir.upmc.fr/">Nicolas Thome</a>&nbsp;&nbsp; <a href="https://ab-h.github.io/">Avner Bar-Hen</a>&nbsp;&nbsp; <a href="https://cord.isir.upmc.fr/">Matthieu Cord</a>&nbsp;&nbsp; <a href="https://ptrckprz.github.io/">Patrick Pérez</a> </p>
+<p class="pub-authors"> <a href="https://chcorbi.github.io/">Charles Corbière</a>&nbsp;&nbsp; <a href="https://thome.isir.upmc.fr/">Nicolas Thome</a>&nbsp;&nbsp; <a href="https://ab-h.github.io/">Avner Bar-Hen</a>&nbsp;&nbsp; <a href="https://cord.isir.upmc.fr/">Matthieu Cord</a>&nbsp;&nbsp; <a href="https://ptrckprz.github.io/">Patrick Pérez</a> </p>
 
 
 <p class="pub-venue">{{page.venue}} {{page.year}}</p>

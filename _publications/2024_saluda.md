@@ -22,7 +22,7 @@ abstract: "Learning models on one labeled dataset that generalize well on anothe
 <!-- Simple call of authors -->
 <!-- <h3 align="center"> {{page.authors}} </h3> -->
 <!-- Alternatively you can add links to author pages -->
-<p class="pub-authors">  <a href="https://www.bjoernmichele.com/">Björn Michele</a>&nbsp;&nbsp; <a href="https://www.boulch.eu/">Alexandre Boulch</a>&nbsp;&nbsp; <a href="https://sites.google.com/site/puygilles/home">Gilles Puy</a> &nbsp;&nbsp;  <a href="https://tuanhungvu.github.io/">Tuan-Hung Vu</a> &nbsp;&nbsp; <a href="http://imagine.enpc.fr/~marletr/">Renaud Marlet</a>&nbsp;&nbsp; <a href="https://people.irisa.fr/Nicolas.Courty">Nicolas Courty</a></p>
+<p class="pub-authors">  <a href="https://www.bjoernmichele.com/">Björn Michele</a>&nbsp;&nbsp; <a href="https://www.boulch.eu/">Alexandre Boulch</a>&nbsp;&nbsp; <a href="https://sites.google.com/site/puygilles/home">Gilles Puy</a> &nbsp;&nbsp;  <a href="https://tuanhungvu.github.io/">Tuan-Hung Vu</a> &nbsp;&nbsp; <a href="https://imagine.enpc.fr/~marletr/">Renaud Marlet</a>&nbsp;&nbsp; <a href="https://people.irisa.fr/Nicolas.Courty">Nicolas Courty</a></p>
 
 
 <p class="pub-venue">{{page.venue}} {{page.year}}</p>

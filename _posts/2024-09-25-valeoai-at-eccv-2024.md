@@ -15,7 +15,7 @@ The team will be at ECCV to present these works and will be happy to discuss mor
 ![valeo.ai team at ECCV 2024]({{ site.baseurl }}/assets/img/posts/2024_eccv/valeoai_eccv.jfif){:height="100%" width="100%"}
 
 ## Train Till You Drop: Towards Stable and Robust Source-free Unsupervised 3D Domain Adaptation
-### Authors: <a href="https://bjoernmichele.com">Bjoern Michele</a> &nbsp;&nbsp; <a href="https://boulch.eu/">Alexandre Boulch</a> &nbsp;&nbsp; <a href="https://tuanhungvu.github.io/">Tuan-Hung Vu</a> &nbsp;&nbsp; <a href="https://sites.google.com/site/puygilles/">Gilles Puy</a> &nbsp;&nbsp; <a href="http://imagine.enpc.fr/~marletr/">Renaud Marlet</a> &nbsp;&nbsp; <a href="https://people.irisa.fr/Nicolas.Courty/">Nicolas Courty</a>
+### Authors: <a href="https://bjoernmichele.com">Bjoern Michele</a> &nbsp;&nbsp; <a href="https://boulch.eu/">Alexandre Boulch</a> &nbsp;&nbsp; <a href="https://tuanhungvu.github.io/">Tuan-Hung Vu</a> &nbsp;&nbsp; <a href="https://sites.google.com/site/puygilles/">Gilles Puy</a> &nbsp;&nbsp; <a href="https://imagine.enpc.fr/~marletr/">Renaud Marlet</a> &nbsp;&nbsp; <a href="https://people.irisa.fr/Nicolas.Courty/">Nicolas Courty</a>
 
 
 <h4 align="center"> [<a href="https://arxiv.org/abs/2409.04409">Paper</a>] &nbsp;&nbsp; [<a href="https://github.com/valeoai/TTYD">Code</a>] &nbsp;&nbsp; [<a href="https://valeoai.github.io/publications/ttyd/">Project page</a>]</h4>
@@ -68,7 +68,7 @@ Multi-object tracking (MOT) endeavors to precisely estimate the positions and id
 
 The popular CLIP model displays impressive zero-shot capabilities thanks to its seamless interaction with arbitrary text prompts. However, its lack of spatial awareness makes it unsuitable for dense computer vision tasks, e.g., semantic segmentation, without an additional fine-tuning step that often uses annotations and can potentially suppress its original open-vocabulary properties. Meanwhile, self-supervised representation methods have demonstrated good localization properties without human-made annotations nor explicit supervision. In this work, we take the best of both worlds and propose an open-vocabulary semantic segmentation method, which does not require any annotations.
 
-![dinoiser_example]({{ site.baseurl }}/assets/img/publications/2024_dinoiser/dinoiser-examples.png){:height="100%" width="100%"}
+![dinoiser_example]({{ site.baseurl }}/assets/img/publications/2024_dinoiser/dinoiser-examples.webp){:height="100%" width="100%"}
 <div class="caption"><b>Examples of open-vocabulary semantic segmentation results obtained with our method CLIP-DINOiser on ‘in-the-wild’ images vs. those of MaskCLIP.</b>
 </div>
 
@@ -100,7 +100,7 @@ Segmentation models under scrutiny were trained on Cityscapes train set only (in
 <p class="page-description"><a href="https://sites.google.com/view/road-eccv2024/home">ECCV 2024 ROAD++ Workshop</a></p>
 <p class="page-description"><a href="https://www.argoverse.org/E2EForecasting.html">Winning solution in Argoverse 2 Unified Detection, Tracking and Forecasting Challenge</a></p>
 
-#### Authors: <a href="https://scholar.google.fr/citations?user=vMLRRVkAAAAJ">Yihong Xu</a>, <a href="https://scholar.google.fr/citations?user=dOkbUmEAAAAJ">Éloi Zablocki</a>,  <a href="https://www.boulch.eu/">Alexandre Boulch</a>, <a href="https://sites.google.com/site/puygilles/home">Gilles Puy</a>,   <a href="https://scholar.google.com/citations?user=QnRpMJAAAAAJ">Mickaël Chen</a>, <a href="https://f-barto.github.io/">Florent Bartoccioni</a>,  <a href="https://nerminsamet.github.io/">Nermin Samet</a>,   <a href="https://osimeoni.github.io/">Oriane Siméoni</a>,   <a href="https://gidariss.github.io/">Spyros Gidaris</a>,   <a href="https://tuanhungvu.github.io/">Tuan-Hung Vu</a>, <a href="https://abursuc.github.io/">Andrei Bursuc</a>,  <a href="https://scholar.google.com/citations?user=lxWPqWAAAAAJ">Eduardo Valle</a>, <a href="http://imagine.enpc.fr/~marletr/">Renaud Marlet</a>,  <a href="https://cord.isir.upmc.fr/">Matthieu Cord</a>
+#### Authors: <a href="https://scholar.google.fr/citations?user=vMLRRVkAAAAJ">Yihong Xu</a>, <a href="https://scholar.google.fr/citations?user=dOkbUmEAAAAJ">Éloi Zablocki</a>,  <a href="https://www.boulch.eu/">Alexandre Boulch</a>, <a href="https://sites.google.com/site/puygilles/home">Gilles Puy</a>,   <a href="https://scholar.google.com/citations?user=QnRpMJAAAAAJ">Mickaël Chen</a>, <a href="https://f-barto.github.io/">Florent Bartoccioni</a>,  <a href="https://nerminsamet.github.io/">Nermin Samet</a>,   <a href="https://osimeoni.github.io/">Oriane Siméoni</a>,   <a href="https://gidariss.github.io/">Spyros Gidaris</a>,   <a href="https://tuanhungvu.github.io/">Tuan-Hung Vu</a>, <a href="https://abursuc.github.io/">Andrei Bursuc</a>,  <a href="https://scholar.google.com/citations?user=lxWPqWAAAAAJ">Eduardo Valle</a>, <a href="https://imagine.enpc.fr/~marletr/">Renaud Marlet</a>,  <a href="https://cord.isir.upmc.fr/">Matthieu Cord</a>
 
 <h4 align="center"> [<a href="https://arxiv.org/abs/2406.08113">Paper</a>] &nbsp;&nbsp; [<a href="https://eval.ai/web/challenges/challenge-page/2006/leaderboard/4752">leaderboard</a>] &nbsp;&nbsp; [<a href="https://valeoai.github.io/publications/valeo4cast/">page</a>]</h4>
 
@@ -138,7 +138,7 @@ We introduce a novel approach for 3D whole-body pose estimation, addressing the 
 
 Vision Language Models (VLMs) have shown impressive performances on numerous tasks but their zero-shot capabilities can be limited compared to dedicated or fine-tuned models. Yet, fine-tuning VLMs comes with strong limitations as it requires a ‘white-box’ access to the model’s architecture and weights while some recent models are proprietary (e.g., Grounding DINO 1.5). It also requires expertise to design the fine-tuning objectives and optimize the hyper-parameters, which are specific to each VLM and downstream task. In this work, we propose LLM-wrapper, a novel approach to adapt VLMs in a ‘black-box’ and semantic-aware manner by leveraging large language models (LLMs) so as to reason on their outputs. 
 
-![llm-wrapper_overview]({{ site.baseurl }}/assets/img/publications/2024_llm_wrapper/llm_wrapper.PNG){:height="80%" width="80%"}
+![llm-wrapper_overview]({{ site.baseurl }}/assets/img/publications/2024_llm_wrapper/llm_wrapper.png){:height="80%" width="80%"}
 <div class="caption"><b>Overview of LLM-Wrapper.</b>
 </div>
 

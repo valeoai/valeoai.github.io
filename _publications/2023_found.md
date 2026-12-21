@@ -7,7 +7,7 @@ category: [limited-supervision, unsupervised]
 authors: Oriane Siméoni, Chloé Sekkat, Gilles Puy, Antonin Vobecky, Éloi Zablocki, Patrick Pérez
 authors_internship: Oriane Siméoni, <u>Chloé Sekkat</u>, Gilles Puy, Antonin Vobecky, Éloi Zablocki, Patrick Pérez
 venue: CVPR
-venue_long: Computer Vision and Pattern Recognition
+venue_long: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
 year: 2023
 month: 6
 code_url: https://github.com/valeoai/FOUND

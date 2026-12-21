@@ -1,7 +1,7 @@
 ---
 layout: publication
 title: "Argus: From Rasterized-Camera Self-Play to Real-Camera Driving"
-image: assets/img/publications/2026_argus/argus_teaser.gif
+image: assets/img/publications/2026_argus/argus_teaser.webp
 hide: false
 category: [driving, foundation]
 authors: Yuan Yin, Elias Ramzi, Tuan-Hung Vu, Marc Lafon, Yihong Xu, Éloi Zablocki, Alexandre Boulch, Andrei Bursuc, Matthieu Cord

@@ -1,7 +1,7 @@
 ---
 layout: publication
 title: "DiffHPE: Robust, Coherent 3D Human Pose Lifting with Diffusion"
-image: assets/img/publications/2023_diffhpe/S11_greeting_0.gif
+image: assets/img/publications/2023_diffhpe/S11_greeting_0.webp
 image2: assets/img/publications/2023_diffhpe/S11_greeting_0_diff.gif
 hide: false
 category: [3d-perception, pose]
@@ -23,7 +23,7 @@ abstract: "We present an innovative approach to 3D Human Pose Estimation (3D-HPE
 <!-- Simple call of authors -->
 <!-- <h3 align="center"> {{page.authors}} </h3> -->
 <!-- Alternatively you can add links to author pages -->
-<p class="pub-authors"> <a href="https://cedricrommel.github.io/">Cédric Rommel</a> &nbsp;&nbsp; <a href="https://eduardovalle.com/">Eduardo Valle</a> &nbsp;&nbsp; <a href="https://sites.google.com/view/mickaelchen/">Mickaël Chen</a> &nbsp;&nbsp; <a href="https://www.linkedin.com/in/souhaiel-khalfaoui-a7495710/?locale=en_US">Souhaiel Khalfaoui</a> &nbsp;&nbsp; <a href="http://imagine.enpc.fr/~marletr/">Renaud Marlet</a>  &nbsp;&nbsp; <a href="https://cord.isir.upmc.fr/">Matthieu Cord</a> &nbsp;&nbsp; <a href="https://ptrckprz.github.io/">Patrick Pérez</a></p>
+<p class="pub-authors"> <a href="https://cedricrommel.github.io/">Cédric Rommel</a> &nbsp;&nbsp; <a href="https://eduardovalle.com/">Eduardo Valle</a> &nbsp;&nbsp; <a href="https://sites.google.com/view/mickaelchen/">Mickaël Chen</a> &nbsp;&nbsp; <a href="https://www.linkedin.com/in/souhaiel-khalfaoui-a7495710/?locale=en_US">Souhaiel Khalfaoui</a> &nbsp;&nbsp; <a href="https://imagine.enpc.fr/~marletr/">Renaud Marlet</a>  &nbsp;&nbsp; <a href="https://cord.isir.upmc.fr/">Matthieu Cord</a> &nbsp;&nbsp; <a href="https://ptrckprz.github.io/">Patrick Pérez</a></p>
 
 
 <p class="pub-venue">{{page.venue}} {{page.year}}</p>

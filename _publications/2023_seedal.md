@@ -6,7 +6,7 @@ hide: false
 category: [limited-supervision, 3d-perception, active learning]
 authors: Nermin Samet, Oriane Siméoni, Gilles Puy, Georgy Ponimatkin, Renaud Marlet, and Vincent Lepetit
 venue: ICCV
-venue_long: International Conference on Computer Vision (ICCV)
+venue_long: IEEE/CVF International Conference on Computer Vision (ICCV)
 year: 2023
 month: 10
 code_url: https://github.com/nerminsamet/seedal
@@ -23,7 +23,7 @@ abstract: "We propose SeedAL, a method to seed active learning for efficient ann
 <!-- Simple call of authors -->
 <!-- <h3 align="center"> {{page.authors}} </h3> -->
 <!-- Alternatively you can add links to author pages -->
-<p class="pub-authors"> <a href="https://nerminsamet.github.io/">Nermin Samet</a> &nbsp;&nbsp; <a href="https://osimeoni.github.io/">Oriane Siméoni</a>&nbsp;&nbsp; <a href="https://sites.google.com/site/puygilles/">Gilles Puy</a>&nbsp;&nbsp; <a href="https://ponimatkin.github.io/">Georgy Ponimatkin</a>&nbsp;&nbsp; <a href="http://imagine.enpc.fr/~marletr/">Renaud Marlet</a>&nbsp;&nbsp; <a href="https://vincentlepetit.github.io/">Vincent Lepetit</a></p>
+<p class="pub-authors"> <a href="https://nerminsamet.github.io/">Nermin Samet</a> &nbsp;&nbsp; <a href="https://osimeoni.github.io/">Oriane Siméoni</a>&nbsp;&nbsp; <a href="https://sites.google.com/site/puygilles/">Gilles Puy</a>&nbsp;&nbsp; <a href="https://ponimatkin.github.io/">Georgy Ponimatkin</a>&nbsp;&nbsp; <a href="https://imagine.enpc.fr/~marletr/">Renaud Marlet</a>&nbsp;&nbsp; <a href="https://vincentlepetit.github.io/">Vincent Lepetit</a></p>
 
 
 

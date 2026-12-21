@@ -1,5 +1,7 @@
 ---
-layout: project
+layout: redirect
+redirect_to: /research/#foundation
+sitemap: false
 title: Self-supervised and unsupervised learning
 permalink: /projects/unsupervised-learning
 description: Collecting and annotating diverse data is complex, costly, and time-consuming. We explore alternatives to fully-supervised learning, such as unsupervised, self-supervised and active learning, enabling AI models to generate labels automatically and reduce reliance on manually labeled datasets.

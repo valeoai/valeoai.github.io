@@ -1,5 +1,7 @@
 ---
-layout: project
+layout: redirect
+redirect_to: /research/#foundation
+sitemap: false
 title: Self-supervised learning
 permalink: /projects/self-supervised-learning
 description: This learning paradigm enables AI models to automatically generate labels from unlabeled data, reducing the dependence on manually labeled datasets.  

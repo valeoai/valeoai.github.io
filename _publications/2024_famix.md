@@ -6,7 +6,7 @@ hide: false
 category: [domain-adaptation, limited-supervision, generalization, reliability, foundation]
 authors: Mohammad Fahes, Tuan-Hung Vu, Andrei Bursuc, Patrick Pérez, Raoul de Charette
 venue: CVPR
-venue_long: Computer Vision and Pattern Recognition
+venue_long: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
 year: 2024
 month: 6
 code_url: https://github.com/astra-vision/FAMix

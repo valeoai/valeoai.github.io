@@ -6,7 +6,7 @@ hide: false
 category: [domain-adaptation, generalization]
 authors: Tuan-Hung Vu, Himalaya Jain, Maxime Bucher, Matthieu Cord, and Patrick Pérez
 venue: ICCV
-venue_long: International Conference on Computer Vision (ICCV)
+venue_long: IEEE/CVF International Conference on Computer Vision (ICCV)
 year: 2019
 month: 10
 code_url: https://github.com/valeoai/dada

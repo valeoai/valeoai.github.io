@@ -1,0 +1,15 @@
+<!doctype html>
+{%- assign target = page.redirect_to | default: '/research/' | absolute_url -%}
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Redirecting to {{ target }}</title>
+  <link rel="canonical" href="{{ target }}">
+  <meta http-equiv="refresh" content="0; url={{ target }}">
+  <meta name="robots" content="noindex">
+  <script>window.location.replace({{ target | jsonify }});</script>
+</head>
+<body>
+  <p>This page has moved to <a href="{{ target }}">{{ target }}</a>.</p>
+</body>
+</html>

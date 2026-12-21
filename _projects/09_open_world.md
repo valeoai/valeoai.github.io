@@ -1,5 +1,7 @@
 ---
-layout: project
+layout: redirect
+redirect_to: /research/#robust
+sitemap: false
 title: Zero-shot and open-world learning
 permalink: /projects/open-world
 description: Our research in open-world perception focuses on developing models capable of recognizing and adapting to novel objects and scenarios, ensuring safe and reliable performance in the ever-changing real world.

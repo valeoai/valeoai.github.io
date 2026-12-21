@@ -6,7 +6,7 @@ hide: false
 category: [3d-reconstruction, 3d-perception]
 authors: Pierre-Alain Langlois, Yang Xiao, Alexandre Boulch, Renaud Marlet
 venue: ICPR
-venue_long: International Conference on Pattern Recognition
+venue_long: International Conference on Pattern Recognition (ICPR)
 year: 2022
 month: 8
 code_url: https://github.com/palanglois/vasad
@@ -19,7 +19,7 @@ abstract: "3D scene reconstruction has important applications to help to produce
 ---
 
 <h1 align="center"> {{page.title}} </h1>
-<p class="pub-authors">  <a href="https://palanglois.github.io/">Pierre-Alain Langlois</a>&nbsp;&nbsp;<a href="https://youngxiao13.github.io/">Yang Xiao</a>&nbsp;&nbsp;<a href="https://boulch.eu/">Alexandre Boulch</a>&nbsp;&nbsp;<a href="http://imagine.enpc.fr/~marletr/">Renaud Marlet</a></p>
+<p class="pub-authors">  <a href="https://palanglois.github.io/">Pierre-Alain Langlois</a>&nbsp;&nbsp;<a href="https://youngxiao13.github.io/">Yang Xiao</a>&nbsp;&nbsp;<a href="https://boulch.eu/">Alexandre Boulch</a>&nbsp;&nbsp;<a href="https://imagine.enpc.fr/~marletr/">Renaud Marlet</a></p>
 
 
 <p class="pub-venue">{{page.venue}} {{page.year}}</p>

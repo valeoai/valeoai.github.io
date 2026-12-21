@@ -6,7 +6,7 @@ hide: false
 category:  [reliability]
 authors: Marwane Hariat, Olivier Laurent, Rémi Kazmierczak, Shihao Zhang, Andrei Bursuc, Angela Yao, Gianni Franchi
 venue: WACV
-venue_long: Winter Conference on Applications of Computer Vision (WACV)
+venue_long: IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
 year: 2024
 month: 1
 code_url: 

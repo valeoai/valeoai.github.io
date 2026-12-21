@@ -6,7 +6,7 @@ hide: false
 category: [reliability, generalization, robustness, domain-adaptation, foundation, limited-supervision]
 authors: Tuan-Hung Vu, Eduardo Valle, Andrei Bursuc, Tommie Kerssies, Daan de Geus, Gijs Dubbelman, Long Qian, Bingke Zhu, Yingying Chen, Ming Tang, Jinqiao Wang, Tomáš Vojíř, Jan Šochman, Jiří Matas, Michael Smith, Frank Ferrie, Shamik Basu, Christos Sakaridis, Luc Van Gool
 venue: ECCV
-venue_long: European Conference on Computer Vision
+venue_long: European Conference on Computer Vision (ECCV)
 year: 2024
 month: 10
 code_url: https://github.com/valeoai/bravo_challenge

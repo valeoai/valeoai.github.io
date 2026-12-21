@@ -1,12 +1,13 @@
 ---
 layout: publication
 title: "Multi-Target Adversarial Frameworks for Domain Adaptation in Semantic Segmentation"
-image: assets/img/publications/mtaf/teaser.png
+image: assets/img/publications/mtaf/teaser.webp
+og_image: assets/img/publications/mtaf/teaser.png
 hide: false
 category: [domain-adaptation, generalization]
 authors: Antoine Saporta, Tuan-Hung Vu, Matthieu Cord and Patrick Pérez
 venue: ICCV
-venue_long: International Conference on Computer Vision (ICCV)
+venue_long: IEEE/CVF International Conference on Computer Vision (ICCV)
 year: 2021
 month: 10
 code_url: https://github.com/valeoai/MTAF

@@ -6,7 +6,7 @@ hide: false
 category: [Image Synthesis]
 authors: Theodoros Kouzelis, Ioannis Kakogeorgiou, Spyros Gidaris, and Nikos Komodakis
 venue: ICML
-venue_long: International Conference on Machine Learning
+venue_long: International Conference on Machine Learning (ICML)
 year: 2025
 month: 07
 code_url: https://github.com/zelaki/eqvae 

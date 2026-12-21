@@ -6,7 +6,7 @@ hide: false
 category: [deep-learning, explainability]
 authors: Eslam Abdelrahman, Liangbing Zhao, Vincent Tao Hu, Matthieu Cord, Patrick Perez, Mohamed Elhoseiny
 venue: ICLR
-venue_long: ICLR
+venue_long: International Conference on Learning Representations (ICLR)
 year: 2025
 month: 4
 code_url: https://github.com/toddlerdiffusion/code

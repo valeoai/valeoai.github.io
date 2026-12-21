@@ -1,5 +1,7 @@
 ---
-layout: project
+layout: redirect
+redirect_to: /research/#physical-ai
+sitemap: false
 title: Motion forecasting
 permalink: /projects/motion-forecasting
 description: Accurately predicting the future motion of road users and objects is crucial for safe and efficient autonomous driving.

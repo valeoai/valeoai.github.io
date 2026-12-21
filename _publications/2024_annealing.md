@@ -7,7 +7,7 @@ hide: false
 category: [reliability, deep-learning]
 authors: David Perera*, Victor Letzelter*, Théo Mariotte, Adrien Cortés, Mickael Chen, Slim Essid, Gaël Richard
 venue: NeurIPS
-venue_long: Advances in Neural Information Processing Systems
+venue_long: Advances in Neural Information Processing Systems (NeurIPS)
 year: 2024
 month: 12
 code_url: https://github.com/Victorletzelter/annealed_mcl

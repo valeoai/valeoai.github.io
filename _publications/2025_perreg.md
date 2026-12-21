@@ -6,7 +6,7 @@ hide: false
 category: [motion forecasting, foundation]
 authors: Kaouther Messaoud, Matthieu Cord, Alexandre Alahi
 venue: CVPR
-venue_long: CVPR
+venue_long: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
 year: 2025
 month: 06
 code_url: 

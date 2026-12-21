@@ -1,13 +1,14 @@
 ---
 layout: publication
 title: "CLIP-DINOiser: Teaching CLIP a few DINO tricks for open-vocabulary semantic segmentation" 
-image: assets/img/publications/2024_dinoiser/dinoiser-examples.png
+image: assets/img/publications/2024_dinoiser/dinoiser-examples.webp
+og_image: assets/img/publications/2024_dinoiser/dinoiser-examples.png
 hide: false
 category: [limited-supervision, zero shot]
 authors: Monika Wysoczańska, Oriane Siméoni, Michaël Ramamonjisoa, Andrei Bursuc, Tomasz Trzciński, Patrick Pérez
 authors_internship: <u>Monika Wysoczańska</u>, Oriane Siméoni, Michaël Ramamonjisoa, Andrei Bursuc, Tomasz Trzciński, Patrick Pérez
 venue: ECCV
-venue_long: European Conference on Computer Vision
+venue_long: European Conference on Computer Vision (ECCV)
 year: 2024
 month: 10
 code_url: https://github.com/wysoczanska/clip_dinoiser

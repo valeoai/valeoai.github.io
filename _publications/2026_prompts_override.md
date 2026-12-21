@@ -1,7 +1,8 @@
 ---
 layout: publication
 title: "When Prompts Override Vision: Prompt-Induced Hallucinations in LVLMs"
-image: assets/img/publications/2026_prompts_override/teaser.png
+image: assets/img/publications/2026_prompts_override/teaser.webp
+og_image: assets/img/publications/2026_prompts_override/teaser.png
 hide: false
 category: [foundation, large language models, vision-language, multimodal]
 authors: Pegah Khayatan, Jayneel Parekh, Mustafa Shukor, Arnaud Dapogny, Alasdair Newson, Matthieu Cord

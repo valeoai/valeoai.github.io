@@ -6,7 +6,7 @@ hide: false
 category: [foundation]
 authors: Mohammad Fahes, Tuan-Hung Vu, Andrei Bursuc, Patrick Pérez, Raoul de Charette
 venue: WACV
-venue_long: WACV
+venue_long: IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
 year: 2026
 month: 3
 code_url: https://github.com/astra-vision/ProLIP

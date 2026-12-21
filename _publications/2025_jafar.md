@@ -7,7 +7,7 @@ category: [foundation, deep-learning]
 authors: Paul Couairon*, Loick Chambon*, Louis Serrano, Jean-Emmanuel Haugeard, Matthieu Cord, Nicolas Thome
 authors_internship: <u>Paul Couairon*</u>, <u>Loick Chambon*</u>, Louis Serrano, Jean-Emmanuel Haugeard, Matthieu Cord, Nicolas Thome
 venue: NeurIPS
-venue_long: NeurIPS
+venue_long: Advances in Neural Information Processing Systems (NeurIPS)
 year: 2025
 month: 12
 code_url: https://github.com/PaulCouairon/JAFAR

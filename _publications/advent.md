@@ -6,7 +6,7 @@ hide: false
 category: [domain-adaptation, generalization]
 authors: Tuan-Hung Vu, Himalaya Jain, Maxime Bucher, Matthieu Cord, and Patrick Pérez
 venue: CVPR
-venue_long: Computer Vision and Pattern Recognition
+venue_long: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
 year: 2019
 month: 6
 code_url: https://github.com/valeoai/ADVENT

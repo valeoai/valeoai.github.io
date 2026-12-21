@@ -7,7 +7,7 @@ category: [3d-perception]
 authors: Anh-Quan Cao, Gilles Puy, Alexandre Boulch, and Renaud Marlet
 authors_internship: <u>Anh-Quan Cao</u>, Gilles Puy, Alexandre Boulch, and Renaud Marlet
 venue: ICCV
-venue_long: International Conference on Computer Vision (ICCV)
+venue_long: IEEE/CVF International Conference on Computer Vision (ICCV)
 year: 2021
 month: 10
 code_url: https://github.com/valeoai/PCAM
@@ -24,7 +24,7 @@ abstract: "Rigid registration of point clouds with partial overlaps is a longsta
 <!-- Simple call of authors -->
 <!-- <h3 align="center"> {{page.authors}} </h3> -->
 <!-- Alternatively you can add links to author pages -->
-<p class="pub-authors"> <a href="https://anhquancao.github.io">Anh-Quan Cao</a> &nbsp;&nbsp; <a href="https://sites.google.com/site/puygilles/home">Gilles Puy</a> &nbsp;&nbsp; <a href="https://www.boulch.eu/">Alexandre Boulch</a> &nbsp;&nbsp; <a href="http://imagine.enpc.fr/~marletr/">Renaud Marlet</a></p>
+<p class="pub-authors"> <a href="https://anhquancao.github.io">Anh-Quan Cao</a> &nbsp;&nbsp; <a href="https://sites.google.com/site/puygilles/home">Gilles Puy</a> &nbsp;&nbsp; <a href="https://www.boulch.eu/">Alexandre Boulch</a> &nbsp;&nbsp; <a href="https://imagine.enpc.fr/~marletr/">Renaud Marlet</a></p>
 
 
 <p class="pub-venue">{{page.venue}} {{page.year}}</p>

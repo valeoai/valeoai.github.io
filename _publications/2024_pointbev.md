@@ -6,7 +6,7 @@ hide: false
 category: [multi-sensor, 3d-reconstruction, 3d-perception, driving]
 authors: Loïck Chambon, Éloi Zablocki, Mickaël Chen, Florent Bartoccioni, Patrick Pérez, Matthieu Cord
 venue: CVPR
-venue_long: Computer Vision and Pattern Recognition
+venue_long: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
 year: 2024
 month: 6
 code_url: https://github.com/valeoai/pointbev

@@ -1,12 +1,12 @@
 ---
 layout: publication
 title: "Driving on Registers" 
-image: assets/img/publications/drivor.gif
+image: assets/img/publications/drivor.webp
 hide: false
 category: [driving, foundation]
 authors: Ellington Kirby, Alexandre Boulch, Yihong Xu, Yuan Yin, Gilles Puy, Éloi Zablocki, Andrei Bursuc, Spyros Gidaris, Renaud Marlet, Florent Bartoccioni, Anh-Quan Cao, Nermin Samet, Tuan-Hung VU, Matthieu Cord
 venue: CVPR
-venue_long: CVPR
+venue_long: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
 year: 2026
 month: 6
 code_url: https://github.com/valeoai/DrivoR

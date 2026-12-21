@@ -7,7 +7,7 @@ category: [limited-supervision, zero shot]
 authors: Monika Wysoczańska, Michaël Ramamonjisoa, Tomasz Trzciński, Oriane Siméoni
 authors_internship: <u>Monika Wysoczańska</u>, Michaël Ramamonjisoa, Tomasz Trzciński, Oriane Siméoni
 venue: WACV
-venue_long: Winter Conference on Applications of Computer Vision (WACV)
+venue_long: IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
 year: 2024
 month: 1
 code_url: https://github.com/wysoczanska/clip-diy

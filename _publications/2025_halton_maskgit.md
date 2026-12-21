@@ -6,7 +6,7 @@ hide: false
 category: [Image Synthesis]
 authors: Victor Besnier, Mickael Chen, David Hurych, Eduardo Valle and Matthieu Cord
 venue: ICLR
-venue_long: The International Conference on Learning Representations (ICLR)
+venue_long: International Conference on Learning Representations (ICLR)
 year: 2025
 month: 04
 code_url: https://github.com/valeoai/Halton-MaskGIT

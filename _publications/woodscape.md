@@ -1,12 +1,13 @@
 ---
 layout: publication
 title: "WoodScape: A multi-task, multi-camera fisheye dataset for autonomous driving"
-image: assets/img/publications/woodscape/woodscape.png
+image: assets/img/publications/woodscape/woodscape.webp
+og_image: assets/img/publications/woodscape/woodscape.png
 hide: false
 category: [multi-sensor, 3d-perception, driving]
 authors: Senthil Yogamani, Ciarán Hughes, Jonathan Horgan, Ganesh Sistu, Padraig Varley, Derek O'Dea, Michal Uricár, Stefan Milz, Martin Simon, Karl Amende, Christian Witt, Hazem Rashed, Sumanth Chennupati, Sanjaya Nayak, Saquib Mansoor, Xavier Perrotton, Patrick Pérez
 venue: ICCV
-venue_long: International Conference on Computer Vision
+venue_long: IEEE/CVF International Conference on Computer Vision (ICCV)
 year: 2019
 month: 10
 code_url: https://github.com/valeoai/WoodScape

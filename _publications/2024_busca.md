@@ -6,7 +6,7 @@ hide: false
 category: [2D Tracking, Multi-target tracking, Online, pose]
 authors: Lorenzo Vaquero, Yihong Xu, Xavier Alameda-Pineda, Víctor M. Brea, Manuel Mucientes
 venue: ECCV
-venue_long: European Conference on Computer Vision
+venue_long: European Conference on Computer Vision (ECCV)
 year: 2024
 month: 10
 code_url: https://github.com/lorenzovaquero/BUSCA

@@ -6,7 +6,7 @@ hide: false
 category: [perception]
 authors: Simon de Moreau, Andrei Bursuc, Hafid El-Idrissi, Fabien Moutarde
 venue: CVPR
-venue_long: IEEE/CVF Conference on Computer Vision and Pattern Recognition
+venue_long: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
 year: 2026
 month: 6
 code_url:

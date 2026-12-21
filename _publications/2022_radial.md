@@ -6,7 +6,7 @@ hide: false
 category: [multi-sensor]
 authors: Julien Rebut, Arthur Ouaknine, Waqas Malik, and Patrick Pérez
 venue: CVPR
-venue_long: Computer Vision and Pattern Recognition
+venue_long: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
 year: 2022
 month: 6
 code_url: https://github.com/valeoai/RADIal

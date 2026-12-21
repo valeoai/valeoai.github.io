@@ -6,7 +6,7 @@ hide: false
 category: [open-vocabulary, zero-shot, domain-adaptation, limited-supervision, generalization, foundation]
 authors: Yasser Benigmim, Mohammad Fahes, Tuan-Hung Vu, Andrei Bursuc, Raoul de Charette
 venue: ICCV
-venue_long: International Conference on Computer Vision
+venue_long: IEEE/CVF International Conference on Computer Vision (ICCV)
 year: 2025
 month: 10
 code_url: https://github.com/yasserben/FLOSS

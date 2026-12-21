@@ -6,7 +6,7 @@ hide: false
 category: [limited-supervision, foundation]
 authors: Efstathios Karypidis, Ioannis Kakogeorgiou, Spyros Gidaris, and Nikos Komodakis
 venue: CVPR
-venue_long: Computer Vision and Pattern Recognition (CVPR)
+venue_long: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
 year: 2025
 month: 6
 code_url: https://github.com/Sta8is/FUTURIST
@@ -22,7 +22,7 @@ abstract: "Semantic future prediction is important for autonomous systems naviga
 <!-- Simple call of authors -->
 <!-- <h3 align="center"> {{page.authors}} </h3> -->
 <!-- Alternatively you can add links to author pages -->
-<p class="pub-authors"> <a href="https://archimedesai.gr/en/researchers/stathis-karypidis">Efstathios Karypidis</a>&nbsp;&nbsp; <a href="https://scholar.google.com/citations?user=B_dKcz4AAAAJ">Ioannis Kakogeorgiou</a>&nbsp;&nbsp; <a href="https://gidariss.github.io/&hl=en">Spyros Gidaris</a>&nbsp;&nbsp; <a href="https://www.csd.uoc.gr/~komod/">Nikos Komodakis</a></p>
+<p class="pub-authors"> <a href="https://archimedesai.gr/en/researchers/stathis-karypidis">Efstathios Karypidis</a>&nbsp;&nbsp; <a href="https://scholar.google.com/citations?user=B_dKcz4AAAAJ">Ioannis Kakogeorgiou</a>&nbsp;&nbsp; <a href="https://gidariss.github.io/">Spyros Gidaris</a>&nbsp;&nbsp; <a href="https://www.csd.uoc.gr/~komod/">Nikos Komodakis</a></p>
 
 
 <p class="pub-venue">{{page.venue}} {{page.year}}</p>

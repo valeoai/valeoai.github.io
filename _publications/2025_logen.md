@@ -1,13 +1,13 @@
 ---
 layout: publication
 title: "LOGen: Toward Lidar Object Generation by Point Diffusion"
-image: assets/img/publications/2025_logen/merged.gif
+image: assets/img/publications/2025_logen/merged.webp
 hide: false
 category: [3d-perception,multi-sensor,deep learning]
 authors: Ellington Kirby, Mickaël Chen, Renaud Marlet, Nermin Samet
 authors_internship: <u>Ellington Kirby</u>, Mickaël Chen, Renaud Marlet, Nermin Samet
 venue: BMVC
-venue_long: BMVC
+venue_long: British Machine Vision Conference (BMVC)
 year: 2025
 month: 11
 code_url: https://github.com/valeoai/LOGen

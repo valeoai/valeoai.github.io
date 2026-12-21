@@ -7,7 +7,7 @@ category: [explainability, driving]
 authors: Paul Jacob, Éloi Zablocki, Hédi Ben-Younes, Mickaël Chen, Patrick Pérez, Matthieu Cord
 authors_internship: <u>Paul Jacob</u>, Éloi Zablocki, Hédi Ben-Younes, Mickaël Chen, Patrick Pérez, Matthieu Cord
 venue: ECCV
-venue_long: European Conference on Computer Vision
+venue_long: European Conference on Computer Vision (ECCV)
 year: 2022
 month: 10
 code_url: https://github.com/valeoai/STEEX 

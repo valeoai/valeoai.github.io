@@ -6,7 +6,7 @@ hide: false
 category: [reliability, deep-learning]
 authors: Adrien Cortés*, Rémi Rehm, and Victor Letzelter*
 venue: ICML
-venue_long: International Conference on Machine Learning
+venue_long: International Conference on Machine Learning (ICML)
 year: 2025
 month: 07
 code_url: https://github.com/Victorletzelter/timeMCL

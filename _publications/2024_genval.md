@@ -7,7 +7,7 @@ category: [reliability, generalization, robustness, domain-adaptation, foundatio
 authors: Thibaut Loiseau, Tuan-Hung Vu, Mickael Chen, Patrick Pérez, Matthieu Cord
 authors_internship: <u>Thibaut Loiseau</u>, Tuan-Hung Vu, Mickael Chen, Patrick Pérez, Matthieu Cord
 venue: ECCV
-venue_long: European Conference on Computer Vision
+venue_long: European Conference on Computer Vision (ECCV)
 year: 2024
 month: 10
 code_url: https://github.com/valeoai/GenVal

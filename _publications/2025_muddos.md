@@ -6,7 +6,7 @@ hide: false
 category: [3d-perception, generalization, driving, domain-adaptation, distillation]
 authors: Björn Michele, Alexandre Boulch, Gilles Puy, Tuan-Hung Vu, Renaud Marlet, Nicolas Courty
 venue: BMVC
-venue_long: The British Machine Vision Conference
+venue_long: British Machine Vision Conference (BMVC)
 year: 2025
 month: 11
 code_url: https://github.com/valeoai/muddos
@@ -25,7 +25,7 @@ abstract: "Semantic segmentation networks trained under full supervision for one
 <a href="https://boulch.eu/">Alexandre Boulch</a> &nbsp;&nbsp; 
 <a href="https://sites.google.com/site/puygilles/">Gilles Puy</a> &nbsp;&nbsp; 
 <a href="https://tuanhungvu.github.io/">Tuan-Hung Vu</a> &nbsp;&nbsp; 
-<a href="http://imagine.enpc.fr/~marletr/">Renaud Marlet</a> &nbsp;&nbsp; 
+<a href="https://imagine.enpc.fr/~marletr/">Renaud Marlet</a> &nbsp;&nbsp; 
 <a href="https://people.irisa.fr/Nicolas.Courty/">Nicolas Courty</a></p>
 
 

@@ -1,7 +1,8 @@
 ---
 layout: publication
 title: "Unsupervised Object Localization in the Era of Self-Supervised ViTs: A Survey"
-image: assets/img/publications/2024_unsup_obj_loc_survey/unsup_obj_loc_survey.PNG
+image: assets/img/publications/2024_unsup_obj_loc_survey/unsup_obj_loc_survey.webp
+og_image: assets/img/publications/2024_unsup_obj_loc_survey/unsup_obj_loc_survey.PNG
 hide: false
 category: [limited-supervision, survey, unsupervised]
 authors: Oriane Siméoni, Éloi Zablocki, Spyros Gidaris, Gilles Puy, Patrick Pérez
