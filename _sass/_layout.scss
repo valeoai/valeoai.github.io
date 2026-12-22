@@ -26,6 +26,13 @@ body.sticky-bottom-footer {
   max-width: $max-content-width;
 }
 
+// Overview pages (`wide: true`), plus the header and footer of every page.
+#navbar .container,
+footer .container,
+body.wide .container {
+  max-width: $max-content-width-wide;
+}
+
 // Profile
 .profile {
   img {

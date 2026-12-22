@@ -1,4 +1,5 @@
 ---
+wide: true
 layout: page
 permalink: /repositories/
 title: Code & Data

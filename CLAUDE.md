@@ -51,12 +51,14 @@ bundle exec jekyll build
 - **`_includes/`** — Reusable HTML partials.
 - **`_sass/`** — Theme styles. Global theme color is set via `--global-theme-color` in `_sass/_themes.scss`.
 - **`_plugins/`** — Custom Ruby plugins: `external-posts.rb` (external blog post ingestion), `hideCustomBibtex.rb` (filters internal bibtex keywords from output), `repo-stars.rb` (fetches stars, description and language of `github_repos` at build time via GraphQL and builds the Code & Data cards; needs `GITHUB_TOKEN`, which the deploy workflow passes, else the banner shows `stars_fallback` and the cards use the snapshot in `_data/repo_info.yml`).
+- **`_plugins/related-papers.rb`** — picks the three "Related papers" of each paper page from shared `category` tags and authors.
 - **`assets/`** — Static files (images, PDFs, JS, CSS). PDFs for publications go in `assets/pdf/`.
 
 ### Key Configuration
 
 `_config.yml` is the central configuration file. Important sections:
 - **Scholar settings** (`scholar:`) — controls publication rendering, author highlighting (via `last_name`/`first_name` arrays), bibliography source, and bibtex filters.
+- **Page width** — `max_width` (800px) for posts and paper pages, `max_width_wide` (1080px) for the header, footer and pages with `wide: true` in their front matter.
 - **Author limit** — `max_author_limit: 10` truncates author lists with a "show more" toggle.
 - **ImageMagick** — generates 480/800/1400px WebP variants, only for the folders in `imagemagick.input_directories` (images shown via `_includes/figure.html` on the home page: `assets/img/home/`, `assets/img/research/`). Adding all of `assets/img/` makes deploys minutes slower for nothing.
 - **Collections** — `news`, `posts`, `projects`, `publications` each have their own output paths.

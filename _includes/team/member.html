@@ -13,6 +13,8 @@
       <span class="member-name">{{ full_name }}</span>
     </a>
     <span class="member-role">{{ member[1].position }}</span>
+    {%- assign person = member[1] %}
+    {% include team/links.html person=person name=full_name %}
   {% else %}
     {%- assign now_clean = member[1].alumni_now | remove_first: 'now at ' | remove_first: 'now ' | strip -%}
     <a class="alumni-name" href="{{ member[1].url }}" target="_blank">{{ full_name }}</a>

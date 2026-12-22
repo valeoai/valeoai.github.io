@@ -13,11 +13,11 @@
   let activeAxis = 'all';
   let searchTerm = '';
 
-  // On phones the full list is very long: collapse all but the three most
+  // On phones the full list is very long: collapse all but the two most
   // recent years. Any filter or search ignores the collapsing.
   const phone = window.matchMedia('(max-width: 575px)');
   const yearOf = m => m.dataset.yearMarker;
-  const collapsed = new Set(yearMarkers.slice(3).map(yearOf));
+  const collapsed = new Set(yearMarkers.slice(2).map(yearOf));
   const toggles = [];
 
   function buildToggles() {

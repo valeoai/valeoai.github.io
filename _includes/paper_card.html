@@ -1,0 +1,17 @@
+{%- comment -%} Paper card (home page, Research page). Parameter: entry = a publication. {%- endcomment -%}
+{%- assign entry = include.entry -%}
+<a class="selected-card" href="{% if entry.blog_url %}{{ entry.blog_url }}{% else %}{{ entry.permalink | relative_url }}{% endif %}"
+   {% if entry.blog_url %}target="_blank" rel="noopener"{% endif %}>
+  {%- if entry.image %}
+  <div class="selected-thumb">
+    <img src="{% if entry.image contains '://' %}{{ entry.image }}{% else %}{{ entry.image | relative_url }}{% endif %}" alt="{{ entry.title | escape }}" loading="lazy">
+  </div>
+  {%- endif %}
+  <div class="selected-body">
+    <div class="selected-venue">
+      <span>{{ entry.venue }} {{ entry.year }}</span>
+      {%- if entry.award %}<span class="selected-award">{{ entry.award }}</span>{%- endif %}
+    </div>
+    <div class="selected-title">{{ entry.title }}</div>
+  </div>
+</a>

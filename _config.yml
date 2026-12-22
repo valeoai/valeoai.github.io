@@ -57,6 +57,7 @@ footer_fixed: false
 
 # Dimensions
 max_width: 800px
+max_width_wide: 1080px # header, footer and pages with `wide: true`
 
 # TODO: add layout settings (single page vs. multi-page)
 

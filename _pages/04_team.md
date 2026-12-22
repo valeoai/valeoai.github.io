@@ -1,4 +1,5 @@
 ---
+wide: true
 layout: page
 title: Team
 permalink: /team/

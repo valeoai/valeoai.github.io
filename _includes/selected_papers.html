@@ -12,25 +12,7 @@
 
   <div class="selected-grid">
     {% for entry in featured %}
-    <a class="selected-card" href="{% if entry.blog_url %}{{ entry.blog_url }}{% else %}{{ entry.permalink | relative_url }}{% endif %}"
-       {% if entry.blog_url %}target="_blank" rel="noopener"{% endif %}>
-      {%- if entry.image -%}
-      <div class="selected-thumb">
-        {% if entry.image contains '://' -%}
-        <img src="{{ entry.image }}" alt="{{ entry.title | escape }}" loading="lazy">
-        {%- else -%}
-        <img src="{{ entry.image | relative_url }}" alt="{{ entry.title | escape }}" loading="lazy">
-        {%- endif %}
-      </div>
-      {%- endif -%}
-      <div class="selected-body">
-        <div class="selected-venue">
-          <span>{{ entry.venue }} {{ entry.year }}</span>
-          {%- if entry.award %}<span class="selected-award">{{ entry.award }}</span>{%- endif %}
-        </div>
-        <div class="selected-title">{{ entry.title }}</div>
-      </div>
-    </a>
+    {% include paper_card.html entry=entry %}
     {% endfor %}
   </div>
 </div>

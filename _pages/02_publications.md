@@ -1,4 +1,5 @@
 ---
+wide: true
 layout: default
 title: Publications
 permalink: /publications/
@@ -14,7 +15,7 @@ seo_description: Peer-reviewed publications from the valeo.ai research team — 
   <div class="filter-chips" role="group" aria-label="Filter by research axis">
     <button type="button" class="chip is-active" data-axis="all">All</button>
     {% for axis in site.data.axes -%}
-    <button type="button" class="chip" data-axis="{{ axis.slug }}">{{ axis.long_label }}</button>
+    <button type="button" class="chip" data-axis="{{ axis.slug }}">{{ axis.label }}</button>
     {% endfor -%}
   </div>
   <input type="search" class="search-input" placeholder="Search title, author, venue…" aria-label="Search publications" data-publications-search>

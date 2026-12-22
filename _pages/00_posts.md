@@ -1,4 +1,5 @@
 ---
+wide: true
 layout: default
 title: Posts
 permalink: /posts/

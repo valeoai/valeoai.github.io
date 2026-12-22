@@ -1,4 +1,5 @@
 ---
+wide: true
 layout: default
 title: Research
 permalink: /research/
@@ -52,19 +53,15 @@ seo_description: The valeo.ai research axes — perception and 3D scene understa
 
   {% if recent_pubs.size > 0 %}
   <div class="axis-recent">
-    <h3 class="axis-recent-title">Recent key works</h3>
-    <ul class="axis-recent-list">
+    <div class="axis-recent-head">
+      <h3 class="axis-recent-title">Recent key works</h3>
+      <a class="axis-more" href="{{ '/publications/' | relative_url }}#axis={{ axis.slug }}">See all papers in this axis →</a>
+    </div>
+    <div class="selected-grid">
       {% for pub in recent_pubs %}
-      <li>
-        <a href="{% if pub.blog_url %}{{ pub.blog_url }}{% else %}{{ pub.permalink | relative_url }}{% endif %}"
-           {% if pub.blog_url %}target="_blank" rel="noopener"{% endif %}>
-          <span class="recent-title">{{ pub.title }}</span>
-        </a>
-        <span class="recent-meta">{{ pub.venue }} {{ pub.year }}{% if pub.award %} · <span class="recent-award">{{ pub.award }}</span>{% endif %}</span>
-      </li>
+      {% include paper_card.html entry=pub %}
       {% endfor %}
-    </ul>
-    <a class="axis-more" href="{{ '/publications/' | relative_url }}#axis={{ axis.slug }}">See all papers in this axis →</a>
+    </div>
   </div>
   {% endif %}
 </section>

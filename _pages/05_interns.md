@@ -1,4 +1,5 @@
 ---
+wide: true
 layout: default
 title: Internships
 permalink: /interns/

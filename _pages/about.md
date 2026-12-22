@@ -1,4 +1,5 @@
 ---
+wide: true
 layout: about
 title:
 permalink: /

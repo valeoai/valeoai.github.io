@@ -5,6 +5,7 @@
 
 // Dimensions
 $max-content-width: {{ site.max_width }};
+$max-content-width-wide: {{ site.max_width_wide }};
 
 @import
   "variables",
