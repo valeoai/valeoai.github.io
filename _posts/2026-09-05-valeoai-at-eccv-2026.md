@@ -14,7 +14,7 @@ World Models](https://human-motion-world-model.github.io/) and [UNCV: Workshop o
 
 We are also proud to celebrate multiple [outstanding reviewer awards](https://eccv.ecva.net/Conferences/2026/ProgramCommittee#outstanding-reviewer) for current team members (Alexandre, Andrei, Quan, Nermin, Stathis, Tetiana, Yihong) and alumni (Gilles, Björn). Congrats to all!
 
-The team will be at ECCV to present these works, exchange ideas, and share our exciting ongoing research. We look forward to seeing you in Denver!
+The team will be at ECCV to present these works, exchange ideas, and share our exciting ongoing research. We look forward to seeing you in Malmö!
 
 <!-- ![valeo.ai papers at CVPR 2026]({{ site.baseurl }}/assets/img/posts/2026_cvpr_valeoai_papers.png){:height="100%" width="100%"} -->
 

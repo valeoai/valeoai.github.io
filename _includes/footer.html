@@ -1,29 +1,18 @@
-    {% if site.footer_fixed %}
-    <footer class="fixed-bottom" aria-label="Site footer">
-      <div class="container mt-0">
-        &copy; Copyright {{ site.time | date: '%Y' }} {{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}. {{ site.footer_text }}
-        {%- if site.impressum_path -%}
-        <a href="{{ site.url }}{{ site.baseurl }}{{ site.impressum_path }}">Impressum</a>.
-        {%- endif -%}
-        {%- if site.last_updated -%}
-        Last updated: {{ "now" | date: '%B %d, %Y' }}.
-        {%- endif %}
-      </div>
-    </footer>
-    {%- else -%}
     <footer class="sticky-bottom mt-5" aria-label="Site footer">
-      <div class="container">
-        {%- if site.footer_copyright -%}
-        &copy; Copyright {{ site.time | date: '%Y' }} {{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}. {{ site.footer_text }}
-        {%- else -%}
-        {{ site.footer_text }}
-        {%- endif -%}
-        {%- if site.impressum_path -%}
-        <a href="{{ site.url }}{{ site.baseurl }}{{ site.impressum_path }}">Impressum</a>.
-        {%- endif -%}
-        {%- if site.last_updated -%}
-        Last updated: {{ "now" | date: '%B %d, %Y' }}.
-        {%- endif %}
+      <div class="container footer-grid">
+        <div>
+          <strong>valeo.ai</strong><br>
+          <a href="https://goo.gl/maps/LPCmZTD1GZo36qWU6" target="_blank" rel="noopener">100 rue de Courcelles, 75017 Paris, France</a>
+        </div>
+        <nav aria-label="Footer">
+          <a href="{{ '/team/' | relative_url }}#contact">Contact</a>
+          <a href="{{ '/interns/' | relative_url }}#open-positions">Internships</a>
+          <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+          <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}" target="_blank" rel="noopener"><i class="ai ai-google-scholar" aria-hidden="true"></i> Scholar</a>
+          <a href="https://twitter.com/{{ site.twitter_username }}" target="_blank" rel="noopener"><i class="fab fa-twitter" aria-hidden="true"></i> X</a>
+          {%- if site.impressum_path %}
+          <a href="{{ site.impressum_path | relative_url }}">Impressum</a>
+          {%- endif %}
+        </nav>
       </div>
     </footer>
-    {%- endif %}

@@ -8,7 +8,7 @@ github_users:
 # summed over all of `github_repos` at build time by _plugins/repo-stars.rb
 # (needs GITHUB_TOKEN, which the deploy workflow passes); `stars_fallback` is
 # shown when that fetch is not possible (e.g. a local build without a token).
-stars_fallback: 11870
+stars_fallback: 12097
 
 # Datasets released by the team, counted in the banner (names appear on hover).
 datasets:

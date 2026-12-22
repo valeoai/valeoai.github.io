@@ -9,6 +9,7 @@ venue: preprint
 venue_long: preprint
 year: 2026
 month: 9
+added: 2026-09-19
 code_url: https://github.com/astra-vision/SSC-Priors
 paper_url: https://arxiv.org/abs/2609.17413
 blog_url:

@@ -9,6 +9,7 @@ venue: NeurIPS
 venue_long: Advances in Neural Information Processing Systems (NeurIPS)
 year: 2026
 month: 12
+added: 2026-10-06
 code_url:
 paper_url: https://hal.science/hal-05633506
 blog_url:

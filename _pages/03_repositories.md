@@ -2,7 +2,7 @@
 layout: page
 permalink: /repositories/
 title: Code & Data
-description: "As part of our commitment to transparency and open research, explore our codes, models, weights, and datasets. Official GitHub account: <a href='https://github.com/valeoai/'>github.com/valeoai</a>."
+description: "As part of our commitment to transparency and open research, explore our code, models, weights, and datasets. Official GitHub account: <a href='https://github.com/valeoai/'>github.com/valeoai</a>."
 nav: true
 nav_order: 3
 ---
@@ -107,6 +107,8 @@ nav_order: 3
   function updateArrows() {
     var atStart = strip.scrollLeft <= 1;
     var atEnd   = strip.scrollLeft + strip.clientWidth >= strip.scrollWidth - 1;
+    wrap.classList.toggle('at-start', atStart);
+    wrap.classList.toggle('at-end', atEnd);
     if (left)  left.classList.toggle('is-disabled', atStart);
     if (right) right.classList.toggle('is-disabled', atEnd);
   }
@@ -133,9 +135,20 @@ nav_order: 3
 
 {% if site.data.repositories.github_repos %}
 <h2 class="repos-section-title">All open-source releases</h2>
-<div class="repositories repo-grid">
-  {% for repo in site.data.repositories.github_repos %}
-    {% include repository/repo.html repository=repo %}
+<div class="publications-toolbar">
+  <div class="filter-chips" role="group" aria-label="Filter by research axis">
+    <button type="button" class="chip is-active" data-axis="all">All</button>
+    {% for axis in site.data.axes -%}
+    <button type="button" class="chip" data-axis="{{ axis.slug }}">{{ axis.label }}</button>
+    {% endfor -%}
+  </div>
+  <input type="search" class="search-input" placeholder="Search name, topic, paper…" aria-label="Search repositories" data-repos-search>
+</div>
+<div class="repositories repo-grid" data-repos-root>
+  {% for card in site.data.repositories.cards %}
+    {% include repository/repo.html card=card %}
   {% endfor %}
 </div>
+<p data-repos-none hidden>No repository matches your filters.</p>
+<script src="{{ '/assets/js/repos-filter.js' | relative_url }}" defer></script>
 {% endif %}

@@ -9,6 +9,7 @@ venue: preprint
 venue_long: preprint
 year: 2026
 month: 11
+added: 2026-11-30
 code_url: https://github.com/valeoai/argus
 paper_url: https://arxiv.org/abs/2611.37876
 blog_url: https://valeoai.github.io/Argus/

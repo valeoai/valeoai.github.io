@@ -12,6 +12,9 @@ html {
 }
 
 body {
+  // MDBootstrap sets Roboto 300 on body; restore the site font.
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-weight: 400;
   font-size: 1rem;
   line-height: 1.65;
   letter-spacing: -0.005em;
@@ -673,11 +676,12 @@ h1.page-title,
     }
 
     img.axis, img {
-      height: 160px;
+      // Same ratio as the axis images, so nothing is cropped.
+      height: auto;
+      aspect-ratio: 4 / 3;
       object-fit: cover;
       border-radius: 0;
       border: 0;
-      aspect-ratio: auto;
       max-width: 100%;
     }
 
@@ -785,9 +789,44 @@ h1.page-title,
   }
 }
 
+// Latest papers (homepage): deliberately small, one line per paper
+.latest-papers {
+  margin: -1rem 0 2.5rem 0;
+  padding: 0.75rem 1rem;
+  border-left: 2px solid var(--global-divider-color);
+  font-size: 0.875rem;
+
+  h3 {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--global-text-color-light);
+    margin: 0 0 0.5rem 0;
+  }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { margin: 0.25rem 0; }
+  a { color: var(--global-text-color); }
+  a:hover { color: var(--global-theme-color); text-decoration: none; }
+  span {
+    color: var(--global-text-color-light);
+    font-size: 0.8125rem;
+    white-space: nowrap;
+    margin-left: 0.375rem;
+  }
+}
+
 // News
 .news {
   margin-bottom: 2.5rem;
+
+  // Show every item: no inner scroll box.
+  .table-responsive {
+    max-height: none;
+    overflow-y: visible;
+  }
+
 
   table {
     th, td {
@@ -811,9 +850,10 @@ h1.page-title,
     }
     td {
       color: var(--global-text-color);
+      font-weight: 400;
     }
     a.news-title, a {
-      color: var(--global-text-color);
+      color: var(--global-theme-color);
       text-decoration: none;
       border-bottom: 1px solid transparent;
       transition: border-color 0.15s ease, color 0.15s ease;
@@ -823,6 +863,15 @@ h1.page-title,
         text-decoration: none;
       }
     }
+  }
+}
+
+// Phones: date above the text instead of a narrow second column.
+@media (max-width: 576px) {
+  .news table {
+    th, td { display: block; width: auto; padding-left: 0; padding-right: 0; }
+    th { padding-bottom: 0; }
+    td { padding-top: 0.125rem; }
   }
 }
 
@@ -996,9 +1045,21 @@ footer.sticky-bottom {
   border-top: 1px solid var(--global-divider-color);
   padding-top: 40px;
   padding-bottom: 40px;
-  font-size: 0.9rem;
-  .container {
-    text-align: center;
+  font-size: 0.875rem;
+  color: var(--global-text-color-light);
+
+  .footer-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem 2rem;
+    line-height: 1.6;
+  }
+  strong { color: var(--global-text-color); font-weight: 600; }
+  nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
+  a {
+    color: var(--global-text-color-light);
+    &:hover { color: var(--global-theme-color); text-decoration: none; }
   }
 }
 
@@ -1120,6 +1181,8 @@ html[data-theme='dark'] .code-banner .code-banner-value {
     right: 0;
     background: linear-gradient(to left, var(--global-bg-color), transparent);
   }
+  &.at-start::before,
+  &.at-end::after { display: none; }
 }
 
 .featured-repo-arrow {
@@ -1348,16 +1411,28 @@ html[data-theme='dark'] .code-banner .code-banner-value {
     &:hover { text-decoration: none; }
   }
 
-  .repo-stats {
-    // NOTE: do NOT set display here — the theme layer toggles
-    // .repo-img-light vs .repo-img-dark via display:none/block and
-    // we must not override its specificity (the whole dual-image
-    // swap breaks if both are forced to display:block).
-    img {
-      width: 100%;
-      height: auto;
-      max-width: 100%;
-    }
+  &[hidden] { display: none; }
+
+  .repo-name {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--global-theme-color);
+    overflow-wrap: anywhere;
+
+    span { font-weight: 400; color: var(--global-text-color-light); }
+    i { color: var(--global-text-color-light); }
+  }
+  .repo-desc {
+    font-size: 0.8125rem;
+    line-height: 1.45;
+    margin-top: 0.375rem;
+  }
+  .repo-meta {
+    display: flex;
+    gap: 1rem;
+    font-size: 0.75rem;
+    color: var(--global-text-color-light);
+    margin-top: 0.5rem;
   }
 }
 
@@ -1527,6 +1602,11 @@ article>.team {
 }
 @media (max-width: 480px) {
   article>.team { grid-template-columns: repeat(2, 1fr); }
+}
+
+.team-contact {
+  margin: 3rem 0 1rem 0;
+  td, th { font-weight: 400; }
 }
 
 article>h2.alumni {
@@ -1763,8 +1843,28 @@ article>h2.alumni {
 
 
 .publication {
+  // Centered, like the authors, venue, links and section headings below it.
   h1 {
-    text-align: left;
+    text-align: center;
+  }
+
+  .publication-teaser + .publication-teaser { margin-top: 1.25rem; }
+
+  .bibtex-wrap { position: relative; }
+  pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .bibtex-wrap pre { padding-right: 4.75rem; }
+  .bibtex-copy {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    font-size: 0.75rem;
+    padding: 0.2rem 0.6rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 6px;
+    background: var(--global-card-bg-color);
+    color: var(--global-text-color);
+    cursor: pointer;
+    &:hover { border-color: var(--global-theme-color); color: var(--global-theme-color); }
   }
 
   img {
@@ -1900,6 +2000,23 @@ article>h2.alumni {
 
   li.year-marker {
     list-style: none;
+  }
+
+  // Phones: older years are collapsed by publications-filter.js.
+  .year-toggle {
+    all: unset;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    &:focus-visible { outline: 2px solid var(--global-theme-color); }
+    &::after { content: '−'; }
+    &[aria-expanded='false']::after { content: attr(data-count) ' papers  +'; }
+  }
+
+  // Phones: the thumbnail is stacked above the title.
+  @media (max-width: 575px) {
+    li.pub-entry .preview { margin-bottom: 0.75rem; }
   }
 
   ol.bibliography {

@@ -9,6 +9,7 @@ venue: preprint
 venue_long: preprint
 year: 2026
 month: 12
+added: 2026-12-15
 code_url: https://github.com/valeoai/Reins
 paper_url: https://arxiv.org/abs/2612.22840
 blog_url: https://valeoai.github.io/Reins/

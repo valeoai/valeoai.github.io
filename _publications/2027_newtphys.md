@@ -9,6 +9,7 @@ venue: ICLR
 venue_long: International Conference on Learning Representations (ICLR)
 year: 2027
 month: 4
+added: 2026-12-18
 code_url: https://github.com/astra-vision/NewtPhys
 paper_url: https://arxiv.org/abs/2606.03986
 blog_url: https://astra-vision.github.io/NewtPhys

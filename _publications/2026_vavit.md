@@ -9,6 +9,7 @@ venue: WACV
 venue_long: IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
 year: 2027
 month: 1
+added: 2026-10-15
 code_url: https://github.com/valeoai/VaViT
 paper_url: https://arxiv.org/abs/2605.31177
 blog_url:

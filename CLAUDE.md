@@ -50,7 +50,7 @@ bundle exec jekyll build
 - **`_layouts/`** — Page templates (notably `bib.html` for publication entry rendering).
 - **`_includes/`** — Reusable HTML partials.
 - **`_sass/`** — Theme styles. Global theme color is set via `--global-theme-color` in `_sass/_themes.scss`.
-- **`_plugins/`** — Custom Ruby plugins: `external-posts.rb` (external blog post ingestion), `hideCustomBibtex.rb` (filters internal bibtex keywords from output), `repo-stars.rb` (sums the GitHub stars of `github_repos` at build time via GraphQL; needs `GITHUB_TOKEN`, which the deploy workflow passes, else the banner shows `stars_fallback`).
+- **`_plugins/`** — Custom Ruby plugins: `external-posts.rb` (external blog post ingestion), `hideCustomBibtex.rb` (filters internal bibtex keywords from output), `repo-stars.rb` (fetches stars, description and language of `github_repos` at build time via GraphQL and builds the Code & Data cards; needs `GITHUB_TOKEN`, which the deploy workflow passes, else the banner shows `stars_fallback` and the cards use the snapshot in `_data/repo_info.yml`).
 - **`assets/`** — Static files (images, PDFs, JS, CSS). PDFs for publications go in `assets/pdf/`.
 
 ### Key Configuration
@@ -68,4 +68,5 @@ Edit `_bibliography/references.bib`. Author self-highlighting is configured via 
 When adding a new paper page under `_publications/` (e.g., `2026_foo.md`):
 - Always create the matching teaser image folder at `assets/img/publications/<year>_<slug>/` (even if empty — the user will drop the image in later).
 - If the paper has a `code_url`, add the corresponding `owner/repo` entry to `_data/repositories.yml` so it shows up on the repositories page.
+- Set `added: YYYY-MM-DD` (the day the page is added): the home page's "Latest papers" list shows the four most recent.
 - For project/website pages, use the existing `blog_url` field — do NOT introduce a `website_url` field.

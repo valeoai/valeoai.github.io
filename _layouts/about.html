@@ -25,7 +25,7 @@ layout: default
         {% include figure.html
            path=profile_image_path
            class="img-fluid rounded hero-img"
-           alt=page.profile.image -%}
+           alt="The valeo.ai team" -%}
       </div>
     {% endif %}
   </section>
@@ -84,6 +84,7 @@ layout: default
     {% if page.news %}
       {% include news.html %}
     {% endif %}
+    {% include latest_papers.html %}
 
     {% comment %} ---------- FEATURED WORK ---------- {% endcomment %}
     {% if page.selected_papers %}

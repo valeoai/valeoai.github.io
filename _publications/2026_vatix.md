@@ -9,6 +9,7 @@ venue: ECCV Workshop
 venue_long: ECCV Workshop
 year: 2026
 month: 9
+added: 2026-09-05
 code_url: https://github.com/valeoai/VATIX
 paper_url: https://arxiv.org/abs/2608.28404
 blog_url: https://valeoai.github.io/VATIX/

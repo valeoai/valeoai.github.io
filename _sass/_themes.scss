@@ -34,6 +34,7 @@
 }
 
 html[data-theme='dark'] {
+
   --global-bg-color: #{$surface-dark-bg};
   --global-code-bg-color: #{$code-bg-color-dark};
   --global-text-color: #{$surface-dark-text};
@@ -46,6 +47,14 @@ html[data-theme='dark'] {
   --global-distill-app-color: #{$surface-dark-text};
   --global-divider-color: #{$surface-dark-border};
   --global-card-bg-color: #{$surface-dark-card};
+
+  // Partner logos are dark-on-transparent: give them a light plate.
+  .partner-logo img {
+    background: #f4f4f5;
+    border-radius: 6px;
+    padding: 4px 10px;
+    box-sizing: content-box;
+  }
 
   .fa-sun {
     padding-left: 10px;

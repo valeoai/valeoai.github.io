@@ -9,6 +9,7 @@ venue: preprint
 venue_long: preprint
 year: 2026
 month: 12
+added: 2026-12-17
 code_url: https://github.com/valeoai/tail2drive
 paper_url: https://arxiv.org/abs/2612.29206
 blog_url: https://valeoai.github.io/tail2drive/

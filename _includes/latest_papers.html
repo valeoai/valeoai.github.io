@@ -1,0 +1,15 @@
+{%- comment -%}
+  Discreet "Latest papers" list on the home page: the publications most
+  recently added to the site, from their `added: YYYY-MM-DD` front matter.
+{%- endcomment -%}
+{%- assign latest = site.publications | where: 'hide', false | where_exp: 'p', 'p.added' | sort: 'added' | reverse | slice: 0, 4 -%}
+{%- if latest.size > 0 %}
+<section class="latest-papers" aria-label="Latest papers added">
+  <h3>Latest papers</h3>
+  <ul>
+    {%- for p in latest %}
+    <li><a href="{{ p.permalink | relative_url }}">{{ p.title }}</a> <span>{{ p.venue }} {{ p.year }}</span></li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endif %}

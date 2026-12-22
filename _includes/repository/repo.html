@@ -1,30 +1,22 @@
-{%- assign repo_url = include.repository | split: '/' -%}
 {%- comment -%}
-  Case-insensitive match: GitHub URLs are case-preserved but
-  case-insensitive, so valeoai/WoodScape and valeoai/woodscape
-  point to the same repo. The trailing "/" on both sides keeps
-  valeoai/xmuda from matching a valeoai/xmuda_journal code_url.
+  One card of the "All open-source releases" grid. `card` is prepared by
+  _plugins/repo-stars.rb (live GitHub data, or the _data/repo_info.yml snapshot).
 {%- endcomment -%}
-{%- assign needle = "github.com/" | append: include.repository | append: "/" | downcase -%}
-{%- assign matched_pub = nil -%}
-{%- for p in site.publications -%}
-  {%- assign pub_code_url = p.code_url | append: "/" | downcase -%}
-  {%- if p.hide != true and pub_code_url contains needle -%}
-    {%- assign matched_pub = p -%}
-    {%- break -%}
-  {%- endif -%}
-{%- endfor -%}
-
-<div class="repo">
-  <a class="repo-link" href="https://github.com/{{ include.repository }}" target="_blank" rel="noopener">
-    <div class="repo-stats">
-      <img loading="lazy" decoding="async" class="repo-img-light" alt="{{ include.repository }} stats" src="https://github-readme-stats.vercel.app/api/pin/?username={{ repo_url.first }}&repo={{ repo_url.last }}&theme={{ site.repo_theme_light }}&hide_border=true&bg_color=00000000">
-      <img loading="lazy" decoding="async" class="repo-img-dark" alt="{{ include.repository }} stats" src="https://github-readme-stats.vercel.app/api/pin/?username={{ repo_url.first }}&repo={{ repo_url.last }}&theme={{ site.repo_theme_dark }}&hide_border=true&bg_color=00000000">
+{%- assign card = include.card -%}
+<div class="repo" data-axes="{{ card.axes }}" data-search="{{ card.repo | downcase }} {{ card.description | downcase | escape }} {{ card.paper_title | downcase | escape }}">
+  <a class="repo-link" href="https://github.com/{{ card.repo }}" target="_blank" rel="noopener">
+    <div class="repo-name"><i class="fab fa-github" aria-hidden="true"></i> <span>{{ card.owner }}/</span>{{ card.name }}</div>
+    {%- if card.description != "" %}
+    <div class="repo-desc">{{ card.description | escape | truncate: 140 }}</div>
+    {%- endif %}
+    <div class="repo-meta">
+      {%- if card.stars %}<span title="GitHub stars">★ {{ card.stars }}</span>{% endif -%}
+      {%- if card.language != "" %}<span>{{ card.language }}</span>{% endif -%}
     </div>
   </a>
-  {%- if matched_pub -%}
-  <a class="repo-paper-tag" href="{{ matched_pub.permalink | relative_url }}" title="Go to paper page">
-    From <em>{{ matched_pub.title | strip_html | truncate: 60 }}</em> &middot; {{ matched_pub.venue }} {{ matched_pub.year }}
+  {%- if card.paper_url %}
+  <a class="repo-paper-tag" href="{{ card.paper_url | relative_url }}" title="Go to paper page">
+    From <em>{{ card.paper_title | strip_html | truncate: 60 }}</em> &middot; {{ card.paper_venue }} {{ card.paper_year }}
   </a>
-  {%- endif -%}
+  {%- endif %}
 </div>

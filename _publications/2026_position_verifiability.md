@@ -9,6 +9,7 @@ venue: NeurIPS
 venue_long: Advances in Neural Information Processing Systems (NeurIPS)
 year: 2026
 month: 12
+added: 2026-10-06
 code_url: https://github.com/giddyyupp/position-enforce-verifiability
 paper_url: https://arxiv.org/abs/2609.35854
 blog_url:

@@ -13,6 +13,31 @@
   let activeAxis = 'all';
   let searchTerm = '';
 
+  // On phones the full list is very long: collapse all but the three most
+  // recent years. Any filter or search ignores the collapsing.
+  const phone = window.matchMedia('(max-width: 575px)');
+  const yearOf = m => m.dataset.yearMarker;
+  const collapsed = new Set(yearMarkers.slice(3).map(yearOf));
+  const toggles = [];
+
+  function buildToggles() {
+    yearMarkers.forEach(marker => {
+      const year = yearOf(marker);
+      const heading = marker.querySelector('.year-header');
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'year-toggle';
+      btn.textContent = year;
+      btn.dataset.count = entries.filter(e => e.dataset.year === year).length;
+      btn.addEventListener('click', () => {
+        if (!collapsed.delete(year)) collapsed.add(year);
+        apply();
+      });
+      heading.replaceChildren(btn);
+      toggles.push([btn, year]);
+    });
+  }
+
   function getUrlAxis() {
     const params = new URLSearchParams(window.location.hash.slice(1));
     const axis = params.get('axis');
@@ -31,13 +56,20 @@
 
   function apply() {
     let visibleCount = 0;
+    if (phone.matches && !toggles.length) buildToggles();
+    const collapsing = phone.matches && activeAxis === 'all' && !searchTerm;
+    toggles.forEach(([btn, year]) => {
+      btn.setAttribute('aria-expanded', String(!(collapsing && collapsed.has(year))));
+      btn.disabled = !collapsing;
+    });
     entries.forEach(li => {
       const axes = (li.dataset.axes || '').split(/\s+/).filter(Boolean);
       const searchHaystack = li.dataset.search || '';
       const axisMatch = activeAxis === 'all' || axes.includes(activeAxis);
       const searchMatch = !searchTerm || searchHaystack.includes(searchTerm);
       const visible = axisMatch && searchMatch;
-      li.hidden = !visible;
+      li.dataset.match = visible;
+      li.hidden = !visible || (collapsing && collapsed.has(li.dataset.year));
       if (visible) visibleCount += 1;
     });
 
@@ -47,7 +79,7 @@
       let node = marker.nextElementSibling;
       let anyVisible = false;
       while (node && node !== nextMarker) {
-        if (node.classList.contains('pub-entry') && !node.hidden) {
+        if (node.classList.contains('pub-entry') && node.dataset.match === 'true') {
           anyVisible = true;
           break;
         }
@@ -74,6 +106,8 @@
       apply();
     });
   }
+
+  phone.addEventListener('change', apply);
 
   // Init from URL
   activeAxis = getUrlAxis();

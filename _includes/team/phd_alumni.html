@@ -11,7 +11,7 @@
 {%- else -%}
   {%- assign phd_role = member[1].position -%}
 {%- endif -%}
-{%- assign phd_role_clean = phd_role | remove: 'PhD Student W/' | remove: 'PhD student W/' | remove: 'PhD Student w/' | strip -%}
+{%- assign phd_role_clean = phd_role | remove: 'PhD student,' | strip -%}
 
 {%- assign now_clean = member[1].alumni_now | remove_first: 'now at ' | remove_first: 'now ' | strip -%}
 

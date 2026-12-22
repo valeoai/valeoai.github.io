@@ -3,7 +3,7 @@
 <figure>
 
   <picture>
-    {% if site.imagemagick.enabled %}
+    {% if site.imagemagick.enabled and img_path != include.path %}
     {% for i in site.imagemagick.widths -%}
       <source 
         class="responsive-img-srcset"

@@ -9,6 +9,7 @@ venue: preprint
 venue_long: preprint
 year: 2026
 month: 12
+added: 2026-12-14
 code_url:
 paper_url: https://arxiv.org/abs/2612.17896
 blog_url:

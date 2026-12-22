@@ -4,7 +4,7 @@ title: "V-GIFT: Boosting Visual Instruction Tuning with Self-Supervised Guidance
 image: assets/img/publications/2026_vgift/vgift.png
 hide: false
 category: [multimodal, instruction tuning, self-supervision, foundation]
-authors: Sophia Sirko-Galouchenko, Monika Wysoczanska, Andrei Bursuc, Nicolas Thome, Spyros Gidaris
+authors: Sophia Sirko-Galouchenko, Monika Wysoczańska, Andrei Bursuc, Nicolas Thome, Spyros Gidaris
 venue: NeurIPS
 venue_long: Advances in Neural Information Processing Systems (NeurIPS)
 year: 2026

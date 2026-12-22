@@ -1,0 +1,169 @@
+# Snapshot of the GitHub data shown on the /repositories/ cards (2026-12-22).
+# Used when _plugins/repo-stars.rb cannot fetch live data (no GITHUB_TOKEN).
+"valeoai/woodscape": { stars: 729, language: "Python", description: "The repository containing tools and information about the WoodScape dataset." }
+"opendrivelab/worldengine": { stars: 559, language: "Python", description: "WorldEngine: Towards the Era of Post-Training for Autonomous Driving" }
+"vita-epfl/unitraj": { stars: 495, language: "Python", description: "A Unified Framework for scalable Vehicle Trajectory Prediction, ECCV 2024" }
+"valeoai/advent": { stars: 395, language: "Python", description: "Adversarial Entropy Minimization for Domain Adaptation in Semantic Segmentation" }
+"valeoai/drivor": { stars: 319, language: "Python", description: "[CVPR2026] DrivoR: an end-to-end driving model by driving on registers" }
+"valeoai/halton-maskgit": { stars: 291, language: "Python", description: "[ICLR2025] Halton Scheduler for Masked Generative Image Transformer" }
+"wysoczanska/clip_dinoiser": { stars: 289, language: "Jupyter Notebook", description: "Official implementation of 'CLIP-DINOiser: Teaching CLIP a few DINO tricks' paper." }
+"valeoai/franca": { stars: 288, language: "Python", description: "Official code of Franca: Nested Matryoshka Clustering for Scalable Visual Representation Learning" }
+"valeoai/radial": { stars: 268, language: "Jupyter Notebook", description: "[CVPR 2022] RADIAl: Raw High-Definition Radar for Multi-Task Learning" }
+"valeoai/lost": { stars: 265, language: "Python", description: "Pytorch implementation of LOST unsupervised object discovery method  " }
+"paulcouairon/jafar": { stars: 245, language: "Jupyter Notebook", description: "[NeurIPS 2025] Official code for JAFAR: Jack up Any Feature at Any Resolution" }
+"valeoai/poco": { stars: 227, language: "Python", description: "[CVPR 2022] POCO: Point Convolution for Surface Reconstruction" }
+"nv-nguyen/nope": { stars: 220, language: "Python", description: "[CVPR 2024] PyTorch implementation of NOPE: Novel Object Pose Estimation from a Single Image" }
+"valeoai/slidr": { stars: 213, language: "Python", description: "Official PyTorch implementation of \"Image-to-Lidar Self-Supervised Distillation for Autonomous Driving Data\"" }
+"valeoai/xmuda": { stars: 203, language: "Python", description: "Cross-Modal Unsupervised Domain Adaptationfor 3D Semantic Segmentation" }
+"valeoai/zs3": { stars: 193, language: "Python", description: "Zero-Shot Semantic Segmentation" }
+"aboulch/convpoint": { stars: 190, language: "C++", description: "" }
+"zelaki/eqvae": { stars: 186, language: "Python", description: "[ICML'25] EQ-VAE: Equivariance Regularized Latent Space for Improved Generative Image Modeling." }
+"sta8is/dino-foresight": { stars: 184, language: "Python", description: "[NeurIPS 2025] Official Implementation of DINO-Foresight: Looking into the Future with DINO" }
+"valeoai/also": { stars: 182, language: "Python", description: "ALSO: Automotive Lidar Self-supervision by Occupancy estimation" }
+"valeoai/occany": { stars: 182, language: "Python", description: "[CVPR 2026] OccAny: Generalized Unconstrained Urban 3D Occupancy. The first Unified Framework for Generalized 3D Occupancy Prediction. Supports SAM2/SAM3, MUSt3R & Depth Anything 3. " }
+"valeoai/videoactionmodel": { stars: 175, language: "Jupyter Notebook", description: "VaViM and VaVAM: Autonomous Driving through Video Generative Modeling (official repository)." }
+"valeoai/confidnet": { stars: 173, language: "Python", description: "Addressing Failure Prediction by Learning Model Confidence" }
+"vita-epfl/rap": { stars: 167, language: "Python", description: "[ICLR 26] RAP: 3D Rasterization Augmented End-to-End Planning" }
+"valeoai/v-max": { stars: 158, language: "Python", description: "Plug-and-play extension of the Waymax simulator." }
+"valeoai/pointbev": { stars: 142, language: "Python", description: "Official implementation of PointBeV: A Sparse Approach to BeV Predictions" }
+"valeoai/bf3s": { stars: 137, language: "Python", description: "Boosting Few-Shot Visual Learning with Self-Supervision" }
+"valeoai/carrada_dataset": { stars: 132, language: "Jupyter Notebook", description: "" }
+"zelaki/redi": { stars: 129, language: "Python", description: "[NeurIPS'25 Spotlight] Boosting Generative Image Modeling via Joint Image-Feature Synthesis" }
+"astra-vision/poda": { stars: 125, language: "Python", description: "[ICCV 2023] New framework: Domain adaptation using a single prompt. Main contribution: Prompt-driven Instance Normalization (PIN)" }
+"valeoai/naf": { stars: 122, language: "Python", description: "Official Implementation of NAF: Zero-Shot Feature Upsampling via Neighborhood Attention Filtering" }
+"vobecant/pop3d": { stars: 122, language: "Python", description: "Source code for NeurIPS paper \"POP-3D: Open-Vocabulary 3D Occupancy Prediction from Images\"" }
+"valeoai/dada": { stars: 118, language: "Python", description: "Depth-aware Domain Adaptation in Semantic Segmentation" }
+"valeoai/flot": { stars: 105, language: "Python", description: "FLOT: Scene Flow Estimation by Learned Optimal Transport on Point Clouds" }
+"valeoai/rangevit": { stars: 104, language: "Python", description: "" }
+"valeoai/obow": { stars: 95, language: "Python", description: "" }
+"astra-vision/lidpm": { stars: 90, language: "Python", description: "[IV 2025, Oral] Official code of \"LiDPM: Rethinking Point Diffusion for Lidar Scene Completion\"" }
+"vita-epfl/rdm": { stars: 88, language: "Python", description: "" }
+"valeoai/bevcontrast": { stars: 80, language: "Python", description: "BEVContrast: Self-Supervision in BEV Space for Automotive Lidar Point Clouds - Official PyTorch implementation" }
+"valeoai/rainbow-iqn-apex": { stars: 80, language: "Python", description: "Distributed Rainbow-IQN for Atari" }
+"valeoai/gaussrender": { stars: 80, language: "Python", description: "[ICCV 2025] GaussRender: Learning 3D Occupancy with Gaussian Rendering (official repository)" }
+"gkakogeorgiou/spot": { stars: 79, language: "Python", description: "[CVPR 2024 Highlight] :dog: SPOT: Self-Training with Patch-Order Permutation for Object-Centric Learning with Autoregressive Transformers" }
+"valeoai/found": { stars: 78, language: "Python", description: "PyTorch code for Unsupervised Object Localization: Observing the Background to Discover Objects" }
+"valeoai/alpine": { stars: 75, language: "Python", description: "Official implementation of \"Clustering is back: Reaching state-of-the-art LiDAR instance segmentation without training\"" }
+"valeoai/awesome-unsupervised-object-localization": { stars: 74, language: "", description: "Curated list of awesome works on unsupervised object localization in 2D images. " }
+"gkakogeorgiou/attmask": { stars: 74, language: "Python", description: "[ECCV 2022] What to Hide from Your Students: Attention-Guided Masked Image Modeling" }
+"valeoai/mvrss": { stars: 72, language: "Python", description: "[ICCV 2021] Multi-View Radar Semantic Segmentation" }
+"valeoai/scenariomax": { stars: 71, language: "Python", description: "Extension of ScenarioNet to support Waymax/V-Max and GPUDrive format" }
+"valeoai/scalr": { stars: 70, language: "Python", description: "PyTorch code and models for ScaLR image-to-lidar distillation method" }
+"valeoai/waffleiron": { stars: 69, language: "Python", description: "" }
+"facebookresearch/ssdd": { stars: 68, language: "Jupyter Notebook", description: "Official implementation for SSDD Single-Step Diffusion Decoder for Efficient Image Tokenization." }
+"valeoai/lightconvpoint": { stars: 66, language: "Python", description: "" }
+"victorletzelter/timemcl": { stars: 65, language: "Python", description: "Winner-takes-all for Multivariate Probabilistic Time Series Forecasting" }
+"valeoai/learningbycheating": { stars: 61, language: "Python", description: "Driving in CARLA using model-free deep reinforcement learning" }
+"vobecant/driveandsegment": { stars: 59, language: "JavaScript", description: "" }
+"astra-vision/densemtl": { stars: 58, language: "Python", description: "Cross-task Attention Mechanism for Dense Multi-task Learning (WACV 2023)" }
+"nicolas-dufour/cad": { stars: 57, language: "Python", description: "Code for \"Don’t drop your samples! Coherence-aware training benefits Conditional diffusion\" CVPR 2024 Highlight" }
+"astra-vision/famix": { stars: 56, language: "Python", description: "[CVPR 2024] Domain generalization by interpolating original feature styles with styles obtained using random descriptions in natural language" }
+"paulcouairon/diffcut": { stars: 53, language: "Jupyter Notebook", description: "[NeurIPS 2024] Official code for DiffCut: Catalyzing Zero-Shot Semantic Segmentation with Diffusion Features and Recursive Normalized Cut" }
+"mshukor/xl-vlms": { stars: 51, language: "Jupyter Notebook", description: "XL-VLMs: General Repository for eXplainable Large Vision Language Models" }
+"valeoai/fkaconv": { stars: 50, language: "Python", description: "" }
+"valeoai/lord": { stars: 52, language: "Python", description: "Official implementation of Lord of the Rigs: One Tokenizer to Drive Them All" }
+"sta8is/futurist": { stars: 48, language: "Jupyter Notebook", description: "[CVPR 2025]  Advancing Semantic Future Prediction through Multimodal Visual Sequence Transformers" }
+"sirkosophia/dip": { stars: 48, language: "Python", description: "Official implementation of DIP: Unsupervised Dense In-Context Post-training of Visual Representations" }
+"valeoai/lara": { stars: 47, language: "Python", description: "[CoRL 2022] LaRa: Latents and Rays for Multi-Camera Bird’s-Eye-View Semantic Segmentation" }
+"lorenzovaquero/busca": { stars: 46, language: "Python", description: "[ECCV 2024] BUSCA: \"Lost and Found: Overcoming Detector Failures in Online Multi-Object Tracking\"" }
+"raphaelsulzer/dgnn": { stars: 45, language: "Python", description: "[SGP 2021] Scalable Surface Reconstruction with Delaunay-Graph Neural Networks" }
+"youngxiao13/posecontrast": { stars: 45, language: "Python", description: "(3DV 2021 oral) PyTorch implementation of paper \"PoseContrast: Class-Agnostic Object Viewpoint Estimation in the Wild with Pose-Aware Contrastive Learning\"" }
+"ensta-u2is-ai/ldu": { stars: 43, language: "Python", description: "[ECCV2022] Latent Discriminant deterministic Uncertainty" }
+"valeoai/genval": { stars: 42, language: "Jupyter Notebook", description: "Reliability in Semantic Segmentation: Can We Use Synthetic Data? (ECCV 2024)" }
+"astra-vision/prolip": { stars: 41, language: "Shell", description: "[WACV 2026] An extremely simple method for validation-free efficient adaptation of CLIP-like VLMs that is robust to the learning rate." }
+"vita-epfl/mad-world-model-code": { stars: 41, language: "Python", description: "Official implementation of MAD: Motion Appearance Decoupling for efficient Driving World Models." }
+"valeoai/xmuda_journal": { stars: 40, language: "Python", description: "[TPAMI] Cross-modal Learning for Domain Adaptation in 3D Semantic Segmentation" }
+"waltersimoncini/fungivision": { stars: 40, language: "Python", description: "Library implementation of \"No Train, all Gain: Self-Supervised Gradients Improve Deep Frozen Representations\"" }
+"raphaelsulzer/dsrv-data": { stars: 39, language: "Python", description: "[ICPR 2022] Data, code and pretrained models for Deep Surface Reconstruction from Point Clouds with Visibility Information" }
+"valeoai/saluda": { stars: 39, language: "Python", description: "Public repository for the 3DV 2024 spotlight paper \"SALUDA: Surface-based Automotive Lidar Unsupervised Domain Adaptation\"." }
+"valeoai/toad": { stars: 41, language: "Python", description: "Official implementation for TOAD: Test-Time Trajectory Optimization for Autonomous Driving" }
+"yasserben/floss": { stars: 37, language: "Jupyter Notebook", description: "[ICCV 2025] FLOSS: Plug-in Training-free and label-free text template selection that boosts OVSS methods" }
+"davidpicard/pom": { stars: 37, language: "Python", description: "official implementation of the Polynomial Mixer" }
+"valeoai/r3dpa": { stars: 37, language: "Python", description: "[ICRA'26] Official implementation of R3DPA : Leveraging 3D Representation Alignment and RGB Pretrained Priors for LiDAR Scene Generation" }
+"abc-125/segad": { stars: 36, language: "Python", description: "Valeo Anomaly Dataset (VAD)" }
+"valeoai/obsnet": { stars: 35, language: "Python", description: "" }
+"valeoai/3dgenz": { stars: 35, language: "Python", description: "Public repository of the 3DV 2021 paper \"Generative Zero-Shot Learning for Semantic Segmentation of 3D Point Clouds\"" }
+"nasosger/mutor": { stars: 35, language: "Python", description: "[NeurIPS '25] Multi-Token Prediction Needs Registers" }
+"wysoczanska/clip-diy": { stars: 34, language: "Jupyter Notebook", description: "Official implementation of the WACV 2024 paper CLIP-DIY" }
+"huyvvo/bib": { stars: 32, language: "Python", description: "[ECCV 2022] Official Python implementation of BiB: Active Learning Strategies for Weakly-Supervised Object Detection." }
+"valeoai/pcam": { stars: 31, language: "Python", description: "" }
+"valeoai/semanticpalette": { stars: 30, language: "Python", description: "Semantic Palette: Guiding Scene Generation with Class Proportions" }
+"nerminsamet/seedal": { stars: 29, language: "Python", description: "[ICCV-23] Official implementation of SeedAL for seeding active learning for 3D semantic segmentation" }
+"valeoai/ttyd": { stars: 28, language: "Python", description: "Public repository for the ECCV 2024 paper \"Train Till You Drop: Towards Stable and Robust Source-free Unsupervised 3D Domain Adaptation\"." }
+"valeoai/needrop": { stars: 28, language: "Python", description: "NeeDrop: Self-supervised Shape Representation from Sparse Point Clouds using Needle Dropping" }
+"valeoai/3d-human-pose-shape-estimation-from-lidar": { stars: 28, language: "", description: "" }
+"valeoai/pictura": { stars: 26, language: "", description: "Official repository of Pictura" }
+"valeoai/vatix": { stars: 26, language: "Python", description: "[ECCVW] How Far Can 5,500 Hours of Driving Take You? A Scaling Law Analysis of Video Diffusion Models" }
+"valeoai/repa-g": { stars: 25, language: "Jupyter Notebook", description: "[NeurIPS'26] Official Repository of  \"REPA-G: Test-Time Conditioning with Representation-Aligned Visual Features\"" }
+"valeoai/occfeat": { stars: 24, language: "", description: "" }
+"valeoai/mtaf": { stars: 24, language: "Python", description: "Multi-Target Adversarial Frameworks for Domain Adaptation in Semantic Segmentation" }
+"smsd75/mosic": { stars: 24, language: "Python", description: "This repo contains the official implementation of ICCV 2025 paper \"MoSiC: Optimal-Transport Motion Trajectory for Dense Self-Supervised Learning" }
+"astra-vision/ssc-priors": { stars: 24, language: "Python", description: "[ICIP 2026] Official code of \"SSC-Priors: Exploring Semantic and Visibility Priors to Boost Lidar Semantic Scene Completion\"" }
+"valeoai/mf_awta": { stars: 23, language: "Python", description: "[ICRA2025] This is official implementation for annealed Winner-Takes-All loss in <Annealed Winner-Takes-All for Motion Forecasting>." }
+"mshukor/ima-lmms": { stars: 23, language: "Python", description: "[NeurIPS2024] Official code for (IMA) Implicit Multimodal Alignment: On the Generalization of Frozen LLMs to Multimodal Inputs" }
+"valeoai/bravo_challenge": { stars: 22, language: "Python", description: "BRAVO Challenge Toolkit and Evaluation Code" }
+"valeoai/steex": { stars: 21, language: "Python", description: "[ECCV 2022] STEEX: Steering Counterfactual Explanations with Semantics" }
+"huyvvo/lod": { stars: 21, language: "C", description: "[NeurIPS 2021] Official Matlab implementation of LOD: Large-Scale Unsupervised Object Discovery." }
+"sirkosophia/v-gift": { stars: 20, language: "Python", description: "[NeurIPS 2026] V-GIFT: Boosting Visual Instruction Tuning with Self-Supervised Guidance. Official implementation." }
+"valeoai/esl": { stars: 19, language: "Python", description: "ESL: Entropy-guided Self-supervised Learning for Domain Adaptation in Semantic Segmentation" }
+"sta8is/re2pix": { stars: 19, language: "Python", description: "[ECCV 2026] Official Implementation of Representations Before Pixels: Semantics-Guided Hierarchical Video Prediction" }
+"ryosuke-yamada/lam3c": { stars: 19, language: "Python", description: "CVPR2026 (main)" }
+"sirkosophia/where-opd": { stars: 19, language: "Python", description: "Where-OPD: Spatially Guided On-Policy Self-Distillation of MLLMs with Synthetic Scenes. Official implementation." }
+"valeoai/octet": { stars: 18, language: "Python", description: "[CVPR 2023] OCTET: Object-aware Counterfactual Explanations" }
+"pgodet/star_flow": { stars: 18, language: "Python", description: "STaRFlow: A SpatioTemporal Recurrent Cell for Lightweight Multi-Frame Optical Flow Estimation" }
+"valeoai/regents": { stars: 18, language: "Python", description: "[ECCV Workshop W-CODA 2024] Official code for ReGentS" }
+"victorletzelter/lora-mcl": { stars: 18, language: "Python", description: "Multiple Choice Learning of Low Rank Adapters for Language Modeling" }
+"astra-vision/stablemtl": { stars: 19, language: "Python", description: "[CVPR 2026] Official repository of \"StableMTL: Repurposing Latent Diffusion Models for Multi-Task Learning from Partially Annotated Synthetic Datasets\"" }
+"valeoai/diffhpe": { stars: 17, language: "Python", description: "Official code of \"DiffHPE: Robust, Coherent 3D Human Pose Lifting with Diffusion\"" }
+"valeoai/pafuse": { stars: 17, language: "Python", description: "Official repository of PAFUSE" }
+"valeoai/mfeval": { stars: 17, language: "Python", description: "[ICRA2024] Towards Motion Forecasting with Real-World Perception Inputs: Are End-to-End Approaches Competitive? This is the official implementation of the evaluation protocol proposed in this work for motion forecasting models with real-world perception inputs." }
+"palanglois/vasad": { stars: 17, language: "", description: "VASAD: a Volume and Semantic dataset for Building Reconstruction from Point Clouds" }
+"ctu-vras/let-it-flow": { stars: 17, language: "Python", description: "3D Scene Flow Estimation" }
+"valeoai/muddos": { stars: 17, language: "Python", description: "Public repository of the BMVC 2025 paper \"Improving Multimodal Distillation for 3D Semantic Segmentation under Domain Shift\"" }
+"valeoai/muhdi": { stars: 17, language: "Python", description: "Official PyTorch implementation of \"Multi-Head Distillation for Continual Unsupervised Domain Adaptation in Semantic Segmentation\"" }
+"amaia-cardiel/driv_ex": { stars: 17, language: "Python", description: "[ACL Findings 2026] Official implementation of the paper \"DRIV-EX: Counterfactual Explanations for Driving LLMs\"" }
+"valeoai/reins": { stars: 29, language: "Python", description: "Reins Harness for agentic autonomous driving " }
+"valeoai/unit": { stars: 16, language: "Python", description: "UNIT: Unsupervised Online Instance Segmentation through Time - Official PyTorch implementation" }
+"seamie6/superquadricocc": { stars: 16, language: "Python", description: "[WACV 2027] SuperQuadricOcc: Real-Time Self-Supervised Semantic Occupancy Estimation with Superquadric Volume Rendering" }
+"valeoai/vavit": { stars: 16, language: "Python", description: "[WACV 2027] PyTorch code and models for VaViT" }
+"f-barto/lidartouch": { stars: 15, language: "Python", description: "" }
+"simondemoreau/led": { stars: 15, language: "Python", description: "LED : Light Enhanced Depth Estimation at Night" }
+"zelaki/coredi": { stars: 15, language: "Python", description: "[ECCV'26] Coevolving Representations in Joint Image-Feature Diffusion" }
+"valeoai/losc": { stars: 16, language: "Python", description: "[3DV 2026, Oral] Official PyTorch implementation of LOSC: LiDAR Open-voc Segmentation Consolidator" }
+"valeoai/logen": { stars: 15, language: "Python", description: "Official Repository of \"LOGen: Towards LiDAR Object Generation by Point Diffusion\"" }
+"valeoai/sfrik": { stars: 14, language: "Python", description: "Official code for \"Self-supervised learning with rotation-invariant kernels\"" }
+"valeoai/cab": { stars: 14, language: "Python", description: "[CVPR WAD 2022] Raising context awareness in motion forecasting" }
+"valeoai/joli": { stars: 16, language: "Python", description: "JoLI: Boosting Driving World Models with LiDAR Supervision. Official implementation" }
+"valeoai/moca": { stars: 13, language: "Python", description: "MOCA: Self-supervised Representation Learning by Predicting Masked Online Codebook Assignments" }
+"valeoai/llm_wrapper": { stars: 12, language: "Python", description: "[ICLR 2025] Official implementation of the paper \"LLM-wrapper: Black-Box Semantic-Aware Adaptation of Vision-Language Models for Referring Expression Comprehension\" " }
+"valeoai/beef": { stars: 12, language: "Python", description: "[PR 2022] Driving Behavior Explanation with Multi-level Fusion" }
+"huyvvo/osd": { stars: 12, language: "HTML", description: "[CVPR 2019] Official Matlab implementation of OSD: Unsupervised image matching and object discovery as optimization." }
+"2ailesb/neural-parametric-solver": { stars: 12, language: "Python", description: "Code for \"Learning a neural solver for Parametric PDE to Enhance Physics-Informed Methods\", poster at ICLR 2025. " }
+"valeoai/argus": { stars: 15, language: "Python", description: "Official code of Argus: From Rasterized-Camera Self-Play to Real-Camera Driving" }
+"victorletzelter/code-rmcl": { stars: 10, language: "Python", description: "Code for associated with the NeurIPS23 publication 'Resilient Multiple Choice Learning: A learned scoring scheme with application to audio scene analysis'." }
+"victorletzelter/annealed_mcl": { stars: 10, language: "Python", description: "Annealed Multiple Choice Learning: Overcoming limitations of Winner-takes-all with annealing (NeurIPS 2024)" }
+"valeoai/valeo4cast": { stars: 10, language: "Python", description: "The official implementation of valeo4cast, the winning solution to the \"Unified Detection, Tracking and Forecasting\" Argoverse 2 challenge at CVPR WAD 2024" }
+"itsakk/geps": { stars: 10, language: "Python", description: "GEPS: Boosting Generalization in Parametric PDE Neural Solvers through Adaptive Conditioning" }
+"valeoai/igloss": { stars: 10, language: "Python", description: "[NeurIPS 2026] Official PyTorch implementation of IGLOSS Image Generation for Lidar Open-vocabulary Semantic Segmentation" }
+"valeoai/peft-ipa": { stars: 10, language: "Python", description: "Official Implementation for IPA" }
+"ymontmarin/adamsrt": { stars: 9, language: "Python", description: "Spherical Perspective on Learning with Batch Norm - New optimization schemes" }
+"valeoai/sp4asc": { stars: 9, language: "Python", description: "" }
+"huyvvo/rosd": { stars: 9, language: "C", description: "[ECCV 2020] Official Matlab implementation of rOSD: Toward unsupervised, multi-object discovery in large-scale image collections." }
+"victorletzelter/voronoiwta": { stars: 9, language: "Python", description: "Official code of the ICML24 paper: \"Winner-takes-all learners are geometry-aware conditional density estimators\"" }
+"giannifranchi/deeplabv3-superpixelmix": { stars: 8, language: "Python", description: "" }
+"giannifranchi/tradi_tracking_dnn_weights": { stars: 8, language: "Python", description: "" }
+"cedricrommel/manipose": { stars: 8, language: "Python", description: "Official code of \"ManiPose: Manifold-Constrained Multi-Hypothesis 3D Human Pose Estimation\"" }
+"valeoai/bownet": { stars: 7, language: "", description: "Learning Representations by Predicting Bags of Visual Words" }
+"vobecant/dummynet": { stars: 5, language: "Python", description: "Official implementation of paper \"Artificial Dummies for Urban Dataset Augmentation\"" }
+"valeoai/quest": { stars: 5, language: "Python", description: "" }
+"toddlerdiffusion/code": { stars: 5, language: "Python", description: "Official Code for Toddler Diffusion" }
+"lcalem/diva": { stars: 4, language: "Python", description: "Code for paper \"Diverse Probabilistic Trajectory Forecasting with Admissibility Constraints\", ICPR 2022" }
+"leonzheng2/efficient-butterfly": { stars: 3, language: "Python", description: "Code for reproducible research - Efficient identification of butterfly sparse matrix factorizations" }
+"kzaleskaa/icm": { stars: 3, language: "Python", description: "[CVPR 2026] Attention, May I Have Your Decision? Localizing Generative Choices in Diffusion Models" }
+"astra-vision/newtphys": { stars: 3, language: "HTML", description: "" }
+"giddyyupp/pre-act": { stars: 2, language: "Python", description: "[NeurIPS 2026] Official code for Progressive Risk Estimation for Accident Anticipation" }
+"giddyyupp/position-enforce-verifiability": { stars: 2, language: "Python", description: "[NeurIPS 2026] Official code for Position: Let’s Strengthen Verifiability If We Can’t Enforce Reproducibility" }
+"valeoai/tail2drive": { stars: 18, language: "Python", description: "Tail2Drive: a collaborative benchmark for long-tail driving in CARLA" }
+"valeoai/valeo_near_field": { stars: 1, language: "Python", description: "[ICCVW 2025] - Valeo Near-Field: a novel dataset for pedestrian intent detection" }
+"eiglerl/meta-judge": { stars: 0, language: "Python", description: "" }
+"valeoai/huligen": { stars: 0, language: "", description: "official repository of \"HuLiGen: Human LiDAR Generation from Parametric Body Models\"" }

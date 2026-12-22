@@ -33,7 +33,7 @@ nav_order: 1
 {% endfor %}
 </div>
 
-<h2>PhD students</h2>
+<h2>PhD students and pre-docs</h2>
 <div class="team">
 {% for name in phd_students %}
   {% assign member = "" | split: ',' | push: name | push: site.data.team[name] %}
@@ -41,9 +41,7 @@ nav_order: 1
 {% endfor %}
 </div>
 
-<br>
-<br>
-<table>
+<table id="contact" class="team-contact">
   <tr>
     <th>Human Resource Partner</th>
     <td><a href="mailto:levent.eker@valeo.com">Levent Eker</a></td>

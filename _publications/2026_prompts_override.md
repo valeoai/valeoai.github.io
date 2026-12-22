@@ -10,6 +10,7 @@ venue: NeurIPS
 venue_long: Advances in Neural Information Processing Systems (NeurIPS)
 year: 2026
 month: 12
+added: 2026-10-02
 code_url:
 paper_url: https://arxiv.org/abs/2604.21911
 blog_url: https://pegah-kh.github.io/projects/prompts-override-vision/
