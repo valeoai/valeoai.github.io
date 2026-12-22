@@ -154,6 +154,7 @@
 "giannifranchi/tradi_tracking_dnn_weights": { stars: 8, language: "Python", description: "" }
 "cedricrommel/manipose": { stars: 8, language: "Python", description: "Official code of \"ManiPose: Manifold-Constrained Multi-Hypothesis 3D Human Pose Estimation\"" }
 "valeoai/bownet": { stars: 7, language: "", description: "Learning Representations by Predicting Bags of Visual Words" }
+"lounesmd/jepath": { stars: 6, language: "Python", description: "JEPath: a world model for first-person navigation" }
 "vobecant/dummynet": { stars: 5, language: "Python", description: "Official implementation of paper \"Artificial Dummies for Urban Dataset Augmentation\"" }
 "valeoai/quest": { stars: 5, language: "Python", description: "" }
 "toddlerdiffusion/code": { stars: 5, language: "Python", description: "Official Code for Toddler Diffusion" }
