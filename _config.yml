@@ -66,7 +66,7 @@ max_width: 800px
 # Display links to the page with a preview object on social media.
 serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: true # Include Schema.org JSON-LD (WebSite + per-paper ScholarlyArticle)
-og_image: /assets/img/vai_cropped.jpg # The site-wide (default for all links) Open Graph preview image
+og_image: /assets/img/home/vai_cropped.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Social integration
@@ -211,7 +211,7 @@ plugins:
 # Sitemap settings
 defaults:
   - scope:
-      path: "assets/**/*.*"
+      path: "assets"
     values:
       sitemap: false
 
@@ -220,6 +220,7 @@ defaults:
 # -----------------------------------------------------------------------------
 
 jekyll-minifier:
+  compress_javascript: false # one Node process per inline script: ~1 min per build for a few KB
   exclude: ['robots.txt', "assets/other/potree/*"]
   uglifier_args:
     harmony: true
@@ -287,8 +288,11 @@ imagemagick:
     - 480
     - 800
     - 1400
+  # Only the images shown through _includes/figure.html (home page) need resized
+  # variants. Listing all of assets/img/ made >1000 unused files per build.
   input_directories:
-    - assets/img/
+    - assets/img/home/
+    - assets/img/research/
   input_formats:
     - ".jpg"
     - ".jpeg"

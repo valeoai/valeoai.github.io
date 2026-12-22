@@ -58,7 +58,7 @@ bundle exec jekyll build
 `_config.yml` is the central configuration file. Important sections:
 - **Scholar settings** (`scholar:`) — controls publication rendering, author highlighting (via `last_name`/`first_name` arrays), bibliography source, and bibtex filters.
 - **Author limit** — `max_author_limit: 10` truncates author lists with a "show more" toggle.
-- **ImageMagick** — auto-generates responsive WebP images from `assets/img/` at 480/800/1400px widths.
+- **ImageMagick** — generates 480/800/1400px WebP variants, only for the folders in `imagemagick.input_directories` (images shown via `_includes/figure.html` on the home page: `assets/img/home/`, `assets/img/research/`). Adding all of `assets/img/` makes deploys minutes slower for nothing.
 - **Collections** — `news`, `posts`, `projects`, `publications` each have their own output paths.
 
 ## Adding Publications

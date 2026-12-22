@@ -9,7 +9,7 @@ seo_description: valeo.ai is an international research team in Paris working on 
 description: valeo.ai is an international research team based in Paris, working at the intersection of computer vision, AI, and autonomous driving. We publish at top venues (see our <a href='/publications'>papers</a>), release <a href='/repositories'>open-source code</a>, collaborate with leading academic labs, and shape the AI future of Valeo.<br>The team is led by Director <a href='https://cord.isir.upmc.fr/' target='_blank'>Matthieu Cord</a> and Deputy Director <a href='https://abursuc.github.io/' target='_blank'>Andrei Bursuc</a>.
 
 profile:
-  image: vai_cropped.jpg
+  image: home/vai_cropped.jpg
   image_date: # Date of the picture
   image_circular: false # crops the image to make it circular
   address: >
