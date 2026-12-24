@@ -15,30 +15,20 @@ $max-content-width-wide: {{ site.max_width_wide }};
   "distill"
 ;
 
-/* Academic partners – centered 3-col grid (wraps to 2, then 1) */
+/* Academic partners: one compact row, then 3 and 2 columns on smaller screens */
 .partners-list {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.5rem;
-  margin: 1rem 0 2.5rem 0;
-  justify-items: stretch;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 1.25rem 1rem;
+  margin: 0 0 1rem 0;
 }
 
 @media (max-width: 900px) {
-  .partners-list { grid-template-columns: repeat(2, 1fr); }
-  /* odd partner count → last row has 1 card; center it */
-  .partners-list .partner-block:last-child:nth-child(odd) {
-    grid-column: 1 / -1;
-    justify-self: center;
-    max-width: 50%;
-  }
+  .partners-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 @media (max-width: 520px) {
-  .partners-list { grid-template-columns: 1fr; }
-  .partners-list .partner-block:last-child:nth-child(odd) {
-    max-width: none;
-  }
+  .partners-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 .partner-block {
@@ -46,31 +36,21 @@ $max-content-width-wide: {{ site.max_width_wide }};
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: 0.75rem;
-  padding: 1.25rem 1rem;
-  border: 1px solid var(--global-divider-color);
-  border-radius: 12px;
-  background: var(--global-card-bg-color);
-  transition: border-color 0.15s ease, box-shadow 0.15s ease;
-}
-
-.partner-block:hover {
-  border-color: var(--global-theme-color);
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+  gap: 0.5rem;
 }
 
 .partner-logo {
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 52px;
+  height: 44px;
   margin: 0;
   width: 100%;
   flex-shrink: 0;
 }
 
 .partner-logo img {
-  max-height: 44px;
+  max-height: 36px;
   max-width: 80%;
   height: auto;
   width: auto;
@@ -78,17 +58,17 @@ $max-content-width-wide: {{ site.max_width_wide }};
   display: block;
 }
 
-.partner-logo .epfl-logo { max-height: 30px; }
-.partner-logo .enpc-logo { max-height: 48px; }
-.partner-logo .ubs-logo  { max-height: 44px; }
-.partner-logo .polytechnique-logo { max-height: 50px; }
+.partner-logo .epfl-logo { max-height: 24px; }
+.partner-logo .enpc-logo { max-height: 42px; }
+.partner-logo .ubs-logo  { max-height: 36px; }
+.partner-logo .polytechnique-logo { max-height: 42px; }
 
 .partner-names {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 0.125rem;
-  font-size: 0.95rem;
+  font-size: 0.875rem;
 }
 
 .partner-names a {

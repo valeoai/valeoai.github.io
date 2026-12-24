@@ -9,6 +9,7 @@ layout: default
   <section class="home-hero">
     {%- assign hero_heading = page.heading | default: page.motto | default: site.title -%}
     <h1 class="visually-hidden">{{ hero_heading }}</h1>
+    <div class="home-hero-text">
     {%- if page.motto %}
     <p class="home-hero-motto">{{ page.motto }}</p>
     {%- endif %}
@@ -18,7 +19,8 @@ layout: default
       {%- if trimmed != "" -%}
     <p class="home-hero-lede">{{ trimmed }}</p>
       {%- endif -%}
-    {%- endfor -%}
+    {%- endfor %}
+    </div>
     {% if page.profile and page.profile.image %}
       {%- assign profile_image_path = page.profile.image | prepend: 'assets/img/' -%}
       <div class="home-hero-image">
