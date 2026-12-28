@@ -34,5 +34,10 @@
     {% include scripts/masonry.html %}
     {% include scripts/misc.html %}
     {% include scripts/mathjax.html %}
+
+    <!-- Fetch internal pages when their link is hovered, so that they open faster (Chrome, Edge) -->
+    <script type="speculationrules">
+    {"prefetch": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"href_matches": "/assets/*"}}, {"not": {"href_matches": "/*.xml"}}]}, "eagerness": "moderate"}]}
+    </script>
   </body>
 </html>

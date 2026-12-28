@@ -91,12 +91,20 @@
     if (noResults) noResults.hidden = visibleCount !== 0;
   }
 
+  // Soft fade when a filter is picked (not while typing in the search box).
+  function fade() {
+    if (!root.animate || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    root.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 250, easing: 'ease-out' });
+  }
+
   chips.forEach(chip => {
     chip.addEventListener('click', () => {
+      if (chip.dataset.axis === activeAxis) return;
       activeAxis = chip.dataset.axis;
       chips.forEach(c => c.classList.toggle('is-active', c === chip));
       setUrlAxis(activeAxis);
       apply();
+      fade();
     });
   });
 

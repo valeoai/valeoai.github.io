@@ -892,7 +892,38 @@ body.wide {
   box-shadow: none;
   border-bottom: 1px solid var(--global-divider-color);
   background-color: var(--global-bg-color);
-  opacity: 0.95;
+
+  // Frosted: the page shows through, blurred, when it scrolls under the bar.
+  // (Every browser with color-mix also has backdrop-filter. No `or` in the test:
+  // the CSS minifier drops the space after it, which makes the rule invalid.)
+  @supports (color: color-mix(in srgb, red 50%, transparent)) {
+    background-color: color-mix(in srgb, var(--global-bg-color) 82%, transparent);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+  }
+}
+
+// Thin line under the hovered and the current menu entry.
+@media (min-width: 576px) {
+  .navbar.navbar-light .navbar-nav .nav-link {
+    position: relative;
+
+    &::after {
+      content: '';
+      position: absolute;
+      left: 0.5rem;
+      right: 0.5rem;
+      bottom: 0.2rem;
+      height: 2px;
+      border-radius: 1px;
+      background: currentColor;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.2s ease;
+    }
+    &:hover::after, &:focus-visible::after { transform: scaleX(1); }
+  }
+  .navbar.navbar-light .nav-item.active > .nav-link::after { transform: scaleX(1); }
 }
 .navbar .dropdown-menu {
   background-color: var(--global-bg-color);
@@ -1867,6 +1898,16 @@ article>h2.alumni {
     text-align: center;
   }
 
+  .back-link {
+    display: table;
+    margin-bottom: 1.25rem;
+    & + h1 { margin-top: 0; }
+    font-size: 0.875rem;
+    color: var(--global-text-color-light);
+    transition: color 0.15s ease;
+    &:hover { color: var(--global-theme-color); text-decoration: none; }
+  }
+
   .publication-teaser { margin: 1.5rem 0; }
 
   // Justified text leaves uneven gaps, mostly on phones.
@@ -2049,18 +2090,20 @@ article>h2.alumni {
     font-weight: 600;
     letter-spacing: 0.1em;
     text-transform: uppercase;
-    margin-top: 2.5rem;
+    margin-top: 2rem;
     margin-bottom: 1rem;
-    padding-bottom: 0.5rem;
+    padding: 0.5rem 0;
     border-bottom: 1px solid var(--global-divider-color);
-    position: sticky;
-    top: 56px;
     background: var(--global-bg-color);
-    z-index: 2;
   }
 
+  // Stays below the menu bar while its papers scroll by. The <li> has to be the
+  // sticky one: a heading inside it could not move out of its own box.
   li.year-marker {
     list-style: none;
+    position: sticky;
+    top: 59px;
+    z-index: 2;
   }
 
   // Phones: older years are collapsed by publications-filter.js.
@@ -2498,4 +2541,25 @@ html.transition *:after {
   transform: scale(3); /* Adjust the scale value as needed */
   cursor: none;
   z-index: 10; /* Higher z-index to bring the image to the front */
+}
+
+// Soft cross-fade between pages; the menu bar stays in place. Browsers without
+// cross-document view transitions simply load the next page.
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+}
+#navbar { view-transition-name: navbar; }
+::view-transition-group(*) { animation-duration: 0.15s; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.15s; }
+::view-transition-old(navbar) { display: none; }
+::view-transition-new(navbar) { animation: none; }
+
+// "Reduce motion" setting: no transition or animation anywhere.
+@media (prefers-reduced-motion: reduce) {
+  html *, html *::before, html *::after,
+  html.transition *, html.transition *::before, html.transition *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
