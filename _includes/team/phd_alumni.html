@@ -16,7 +16,7 @@
 {%- assign now_clean = member[1].alumni_now | remove_first: 'now at ' | remove_first: 'now ' | strip -%}
 
 <div class="member {{ member[1].position }}">
-  <a class="alumni-name" href="{{ member[1].url }}" target="_blank">{{ full_name }}</a>
+  {% if member[1].url %}<a class="alumni-name" href="{{ member[1].url }}" target="_blank" rel="noopener">{{ full_name }}</a>{% else %}<span class="alumni-name">{{ full_name }}</span>{% endif %}
   <div class="alumni-sub">
     {% if phd_role_clean != "" %}{{ phd_role_clean }}, {% endif %}Defense {{ member[1].phd_defense }}
   </div>

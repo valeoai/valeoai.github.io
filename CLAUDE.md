@@ -38,6 +38,7 @@ bundle exec jekyll build
 - **`_bibliography/references.bib`** — Single BibTeX file that auto-generates the publications page. Custom bibtex keywords (`abbr`, `abstract`, `arxiv`, `pdf`, `code`, `video`, `blog`, `poster`, `slides`, `website`, `preview`, `live_demo`, `award`) control which buttons appear per entry. These keywords are filtered from rendered output via `filtered_bibtex_keywords` in `_config.yml`.
 - **`_data/`** — YAML data files driving structured content:
   - `team.yml` — team member profiles (rendered by `_pages/04_team.md`)
+    Photos go in `assets/img/team/` as JPEG, about 480 px on the short side (they are shown at 150 px).
   - `interns.yml` — intern listings (rendered by `_pages/05_interns.md`)
   - `coauthors.yml` — co-author metadata for auto-linking in publications
   - `repositories.yml` — GitHub repos/users displayed on the repositories page, plus the `datasets` list and `stars_fallback` used by the stats banner at the top of that page

@@ -30,7 +30,7 @@ nav_order: 1
 <div class="team">
 {% for name in core_members %}
   {% assign member = "" | split: ',' | push: name | push: site.data.team[name] %}
-  {% include team/member.html member=member %}
+  {% include team/member.html member=member index=forloop.index0 %}
 {% endfor %}
 </div>
 
@@ -38,24 +38,25 @@ nav_order: 1
 <div class="team">
 {% for name in phd_students %}
   {% assign member = "" | split: ',' | push: name | push: site.data.team[name] %}
-  {% include team/member.html member=member %}
+  {% include team/member.html member=member index=forloop.index0 %}
 {% endfor %}
 </div>
 
-<table id="contact" class="team-contact">
-  <tr>
-    <th>Human Resource Partner</th>
-    <td><a href="mailto:levent.eker@valeo.com">Levent Eker</a></td>
-  </tr>
-  <tr>
-    <th>Research &amp; Innovation Project Manager</th>
-    <td><a href="mailto:serkan.odabas@valeo.com">Serkan Odabas</a></td>
-  </tr>
-  <tr>
-    <th>Location</th>
-    <td><a href="https://goo.gl/maps/LPCmZTD1GZo36qWU6">100 rue de Courcelles, Paris</a></td>
-  </tr>
-</table>
+<h2 id="contact">Contact</h2>
+<dl class="team-contact">
+  <div>
+    <dt>Human Resource Partner</dt>
+    <dd><a href="mailto:levent.eker@valeo.com">Levent Eker</a></dd>
+  </div>
+  <div>
+    <dt>Research &amp; Innovation Project Manager</dt>
+    <dd><a href="mailto:serkan.odabas@valeo.com">Serkan Odabas</a></dd>
+  </div>
+  <div>
+    <dt>Location</dt>
+    <dd><a href="https://goo.gl/maps/LPCmZTD1GZo36qWU6">100 rue de Courcelles, Paris</a></dd>
+  </div>
+</dl>
 
 <!-- display Alumni in their data listing order -->
 <!-- could not manage to sort by alumni_date since Liquid does not allow modifying object w/o use of a plugin -->

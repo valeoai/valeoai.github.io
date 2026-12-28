@@ -7,6 +7,7 @@
     scholar: https://scholar.google.com/citations?user=n_C2h-QAAAAJ&hl=en
     url: https://llvictorll.github.io/
     github: https://github.com/llvictorll
+    linkedin: https://www.linkedin.com/in/victor-besnier-6b5ab9151/
     twitter: https://twitter.com/victorbesnier1
     bluesky: # no account
 
@@ -18,6 +19,7 @@
     url: https://www.boulch.eu/
     scholar: https://scholar.google.com/citations?user=iJ3qFGAAAAAJ&hl=en
     github: https://github.com/aboulch
+    linkedin: https://www.linkedin.com/in/alexandre-boulch-0464b71b/
     twitter: https://twitter.com/AlexandreBoulch
     bluesky: https://bsky.app/profile/alexandreboulch.bsky.social
 
@@ -29,16 +31,18 @@
     url: https://abursuc.github.io/
     scholar: https://scholar.google.com/citations?user=HTfERCsAAAAJ&hl=en
     github: https://github.com/abursuc/
+    linkedin: https://www.linkedin.com/in/andrei-bursuc-05b6058/
     twitter: https://twitter.com/abursuc
     bluesky: https://bsky.app/profile/abursuc.bsky.social
 
 "Cao":
    firstname: Anh-Quan
    position: Research Scientist
-   profilepic: anh-quan_cao.png
+   profilepic: anh-quan_cao.jpg
    url: https://anhquancao.github.io/
    scholar: https://scholar.google.com/citations?user=ygOSeCQAAAAJ
    github: https://github.com/anhquancao
+   linkedin: https://www.linkedin.com/in/anh-quan-cao-558a95bb/
    twitter: https://twitter.com/AnhQuanCAO
    bluesky: https://bsky.app/profile/anhquancao.bsky.social
 
@@ -49,6 +53,7 @@
     bib_firstname: ["Amaia", "A."]
     url: https://scholar.google.com/citations?user=QKdN4SAAAAAJ
     github: https://github.com/Amaia-CARDIEL
+    linkedin: https://www.linkedin.com/in/amaia-cardiel-a63489aa/
 
 "Cord":
     firstname: Matthieu
@@ -57,6 +62,7 @@
     bib_firstname: ["Matthieu", "M."]
     url: https://cord.isir.upmc.fr/
     scholar: https://scholar.google.fr/citations?user=SpAotDcAAAAJ&hl=en
+    linkedin: https://www.linkedin.com/in/matthieu-cord-a690791b/
     twitter: https://twitter.com/quobbe
     bluesky: # no account
 
@@ -76,6 +82,7 @@
     scholar: https://scholar.google.fr/citations?user=ZhKRoS0AAAAJ 
     url: https://salmag98.github.io
     github: https://github.com/SalmaG98
+    linkedin: https://www.linkedin.com/in/salmagalaaoui/
 
 "Gidaris":
     firstname: Spyros
@@ -85,21 +92,23 @@
     scholar: https://scholar.google.fr/citations?user=7atfg7EAAAAJ&hl=en
     url: https://gidariss.github.io/
     github: https://github.com/gidariss
+    linkedin: https://www.linkedin.com/in/spyros-gidaris-22ba2a145/
     twitter: https://twitter.com/SpyrosGidaris
     bluesky: https://bsky.app/profile/spyrosgidaris.bsky.social
 
 "Hurych":
     firstname: David
     position: Research Scientist
-    profilepic: david_hurych.png
+    profilepic: david_hurych.jpg
     bib_firstname: ["David", "D."]
     scholar: https://scholar.google.cz/citations?user=XY1PVwYAAAAJ&hl=en
+    linkedin: https://www.linkedin.com/in/david-hurych-1b862b82/
     url: https://scholar.google.cz/citations?user=XY1PVwYAAAAJ&hl=en
 
 "Hubler":
     firstname: Marion
     position: Pre-doc
-    profilepic: marion_hubler.png
+    profilepic: marion_hubler.jpg
     bib_firstname: ["Marion", "M."]
 
 "Kirby":
@@ -118,6 +127,7 @@
     profilepic: marc_lafon.jpg
     url: https://marclafon.github.io/
     github: https://github.com/MarcLafon
+    linkedin: https://www.linkedin.com/in/marclafon/
 
 "Lequeux":
     firstname: Marlone
@@ -125,6 +135,7 @@
     profilepic: marlone_lequeux.jpg
     bib_firstname: ["Marlone", "M."]
     github: https://github.com/MarloneLequeux
+    linkedin: https://www.linkedin.com/in/marlone-lequeux-b38791255/
 
 "Letzelter":
     firstname: Victor
@@ -147,6 +158,7 @@
     bib_firstname: ["Renaud", "R."]
     url: https://imagine.enpc.fr/~marletr/
     scholar: https://scholar.google.fr/citations?user=2rclwh4AAAAJ&hl=en
+    linkedin: https://www.linkedin.com/in/renaud-marlet-9914ab/
 
 "Martyniuk":
     firstname: Tetiana
@@ -168,8 +180,9 @@
    url: https://lounesmd.github.io/
    scholar: https://scholar.google.com/citations?user=kc24FRMAAAAJ
    github: https://github.com/LounesMD
+   linkedin: https://www.linkedin.com/in/lounesmeddahi/
    twitter: https://twitter.com/Lounes_Meddahi
-   profilepic: lounes_meddahi.png
+   profilepic: lounes_meddahi.jpg
 
 "Chambon":
     firstname: Loïck
@@ -201,10 +214,11 @@
 "Ramzi":
   firstname: Elias
   position: Research Scientist
-  profilepic: elias_ramzi.png
+  profilepic: elias_ramzi.jpg
   url: https://elias-ramzi.github.io/
   scholar: https://scholar.google.com/citations?user=mbfTD_UAAAAJ
   github: https://github.com/elias-ramzi
+  linkedin: https://www.linkedin.com/in/elias-ramzi-220394132/
 
 "Romac":
     firstname: Clément
@@ -214,6 +228,7 @@
     url: https://clementromac.github.io/
     scholar: https://scholar.google.fr/citations?user=L7YK6t0AAAAJ
     github: https://github.com/ClementRomac
+    linkedin: https://www.linkedin.com/in/clement-romac/
     twitter: https://twitter.com/ClementRomac
 
 "Samet":
@@ -224,6 +239,7 @@
     url: https://nerminsamet.github.io/
     scholar: https://scholar.google.com/citations?user=kEVeHU0AAAAJ
     github: https://github.com/nerminsamet
+    linkedin: https://www.linkedin.com/in/nermin-samet-a70007156/
     twitter: https://twitter.com/nemka_
     bluesky: # no account
 
@@ -248,6 +264,7 @@
     url: https://nsereyjol.github.io/
     scholar: https://scholar.google.com/citations?user=9Mr--hUAAAAJ
     github: https://github.com/nsereyjol
+    linkedin: https://www.linkedin.com/in/sereyjol-garros-nicolas/
     twitter: https://twitter.com/sg_nicolas
     bluesky: # no account
     
@@ -259,6 +276,7 @@
     url: https://scholar.google.com/citations?user=3ac3PQMAAAAJ
     scholar: https://scholar.google.com/citations?user=3ac3PQMAAAAJ
     github: https://github.com/sirkosophia
+    linkedin: https://www.linkedin.com/in/sophia-sirko-galouchenko/
     twitter: https://twitter.com/sophia_sirko
     bluesky: https://bsky.app/profile/ssirko.bsky.social
 
@@ -282,6 +300,7 @@
     url: https://wysoczanska.github.io/
     scholar: https://scholar.google.com/citations?user=yPLe7GUAAAAJ
     github: https://github.com/wysoczanska
+    linkedin: https://www.linkedin.com/in/monika-wysocza%C5%84ska-7b2645134/
     twitter: https://twitter.com/mkwysoczanska
     
 "Xu":
@@ -292,6 +311,7 @@
     scholar: https://scholar.google.fr/citations?user=vMLRRVkAAAAJ&hl=en
     url: https://scholar.google.fr/citations?user=vMLRRVkAAAAJ&hl=en
     github: https://github.com/yihongXU
+    linkedin: https://www.linkedin.com/in/yihong-xu-326285109/
     twitter: https://twitter.com/XuYihong666
     bluesky: # no account
 
@@ -303,6 +323,7 @@
     url: https://yuan-yin.github.io/
     scholar: https://scholar.google.com/citations?user=ynep174AAAAJ
     github: https://github.com/yuan-yin
+    linkedin: https://www.linkedin.com/in/yuan-yin-nn/
     twitter: https://twitter.com/yuanyinnn
     bluesky: https://bsky.app/profile/yuanyinnn.bsky.social
 
@@ -313,6 +334,7 @@
     bib_firstname: ["Éloi", "É."]
     scholar: https://scholar.google.fr/citations?hl=en&user=dOkbUmEAAAAJ&hl=en
     github: https://github.com/eloiz
+    linkedin: https://www.linkedin.com/in/eloi-zablocki/
     twitter: https://twitter.com/EloiZablocki
     bluesky: https://bsky.app/profile/eloizablocki.bsky.social
     url: https://eloiz.github.io
