@@ -153,6 +153,7 @@
 "giannifranchi/deeplabv3-superpixelmix": { stars: 8, language: "Python", description: "" }
 "giannifranchi/tradi_tracking_dnn_weights": { stars: 8, language: "Python", description: "" }
 "cedricrommel/manipose": { stars: 8, language: "Python", description: "Official code of \"ManiPose: Manifold-Constrained Multi-Hypothesis 3D Human Pose Estimation\"" }
+"sta8is/ladrive": { stars: 8, language: "Python", description: "Official Code Implementation of LaDrive: End-to-End Driving Can Be Simpler Than You Think with World-Action Models" }
 "valeoai/bownet": { stars: 7, language: "", description: "Learning Representations by Predicting Bags of Visual Words" }
 "lounesmd/jepath": { stars: 6, language: "Python", description: "JEPath: a world model for first-person navigation" }
 "vobecant/dummynet": { stars: 5, language: "Python", description: "Official implementation of paper \"Artificial Dummies for Urban Dataset Augmentation\"" }
